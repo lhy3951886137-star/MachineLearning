@@ -1,0 +1,228 @@
+[
+  {
+    "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153",
+    "metadata": {
+      "_id": "6af554439cb2c908e77065a9",
+      "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153",
+      "private": false,
+      "tags": [
+        "region:us"
+      ],
+      "downloads": 31,
+      "likes": 0,
+      "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153",
+      "author": "s1ghhh",
+      "sha": "1c8ab440697d184e6faf9de4a6519716c61e0d61",
+      "lastModified": "2026-11-12T05:54:54.000Z",
+      "gated": false,
+      "disabled": false,
+      "config": {},
+      "siblings": [
+        {
+          "rfilename": ".gitattributes"
+        },
+        {
+          "rfilename": "checkpoints/steps_5000_pytorch_model.pt"
+        },
+        {
+          "rfilename": "config.yaml"
+        },
+        {
+          "rfilename": "dataset_statistics.json"
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-11-12T05:53:07.000Z",
+      "usedStorage": 7174309850
+    },
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254",
+    "metadata": {
+      "_id": "6af55b8343f7e1b2bcfcc154",
+      "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254",
+      "private": false,
+      "tags": [
+        "region:us"
+      ],
+      "downloads": 32,
+      "likes": 0,
+      "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254",
+      "author": "s1ghhh",
+      "sha": "4f7ff5a39691d80bc807b4904c7dd17c82e26f69",
+      "lastModified": "2026-11-12T06:25:46.000Z",
+      "gated": false,
+      "disabled": false,
+      "config": {},
+      "siblings": [
+        {
+          "rfilename": ".gitattributes"
+        },
+        {
+          "rfilename": "checkpoints/steps_5000_pytorch_model.pt"
+        },
+        {
+          "rfilename": "config.yaml"
+        },
+        {
+          "rfilename": "dataset_statistics.json"
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-11-12T06:24:03.000Z",
+      "usedStorage": 7174309850
+    },
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112",
+    "metadata": {
+      "_id": "6af6111031c5730ba724423c",
+      "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112",
+      "private": false,
+      "tags": [
+        "safetensors",
+        "region:us"
+      ],
+      "downloads": 0,
+      "likes": 0,
+      "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112",
+      "author": "s1ghhh",
+      "sha": "bf4fa633a9b910de514b2f52a34bb7264a076ff8",
+      "lastModified": "2026-11-12T19:19:33.000Z",
+      "gated": false,
+      "disabled": false,
+      "config": {},
+      "siblings": [
+        {
+          "rfilename": ".gitattributes"
+        },
+        {
+          "rfilename": "1199/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "1199/metadata.pt"
+        },
+        {
+          "rfilename": "1199/model.safetensors"
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-11-12T19:18:40.000Z",
+      "usedStorage": 7473094403
+    },
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505",
+    "metadata": {
+      "_id": "6af639084547d894d4afbd8a",
+      "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505",
+      "private": false,
+      "tags": [
+        "safetensors",
+        "region:us"
+      ],
+      "downloads": 0,
+      "likes": 0,
+      "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505",
+      "author": "s1ghhh",
+      "sha": "21129447a787785d87ea4dbe786419ba6c68fbd5",
+      "lastModified": "2026-11-13T05:24:11.000Z",
+      "gated": false,
+      "disabled": false,
+      "config": {},
+      "siblings": [
+        {
+          "rfilename": ".gitattributes"
+        },
+        {
+          "rfilename": "10000/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "10000/metadata.pt"
+        },
+        {
+          "rfilename": "10000/model.safetensors"
+        },
+        {
+          "rfilename": "10000_resume/metadata.pt"
+        },
+        {
+          "rfilename": "10000_resume/optimizer.pt"
+        },
+        {
+          "rfilename": "5000/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "5000/metadata.pt"
+        },
+        {
+          "rfilename": "5000/model.safetensors"
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-11-12T22:09:12.000Z",
+      "usedStorage": 28420033488
+    },
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237",
+    "metadata": {
+      "_id": "6af78abf458566ddfc1a9826",
+      "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237",
+      "private": false,
+      "tags": [
+        "safetensors",
+        "region:us"
+      ],
+      "downloads": 0,
+      "likes": 0,
+      "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237",
+      "author": "s1ghhh",
+      "sha": "606a3b470928e0cfe9fad4d3cfdcfc9864a0ac5e",
+      "lastModified": "2026-11-14T11:06:55.000Z",
+      "gated": false,
+      "disabled": false,
+      "config": {},
+      "siblings": [
+        {
+          "rfilename": ".gitattributes"
+        },
+        {
+          "rfilename": "10000/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "10000/metadata.pt"
+        },
+        {
+          "rfilename": "10000/model.safetensors"
+        },
+        {
+          "rfilename": "20000/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "20000/metadata.pt"
+        },
+        {
+          "rfilename": "20000/model.safetensors"
+        },
+        {
+          "rfilename": "30000/assets/physical-intelligence/libero/norm_stats.json"
+        },
+        {
+          "rfilename": "30000/metadata.pt"
+        },
+        {
+          "rfilename": "30000/model.safetensors"
+        }
+      ],
+      "spaces": [],
+      "createdAt": "2026-11-13T22:10:07.000Z",
+      "usedStorage": 22419283569
+    },
+    "error": "HTTP Error 404: Not Found"
+  }
+]

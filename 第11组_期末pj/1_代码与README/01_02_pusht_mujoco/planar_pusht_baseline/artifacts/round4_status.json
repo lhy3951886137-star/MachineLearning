@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "pid": 2108477,
+  "running": {},
+  "completed_training": [
+    "D1_rgb_cnn_s42",
+    "D3_keypoint_cnn_s42",
+    "D3_predicted_keypoint_dp_s42",
+    "D1C_rgb_cnn_cont_s42",
+    "D2_rgb_cnn_neargoal_s42"
+  ],
+  "planned_training_models": 5,
+  "physical_gpus": [
+    4,
+    7
+  ],
+  "final_test_used": true,
+  "started_utc": "2026-11-04T07:39:43.688861+00:00",
+  "updated_utc": "2026-11-07T09:32:03.841726+00:00",
+  "reason": "Registered staged Diffusion round complete: frozen paired final tests, statistics, and original-run videos saved",
+  "agent_continuation_required": false,
+  "planned_training_tasks": [
+    "D1_rgb_cnn_s42",
+    "D3_keypoint_cnn_s42",
+    "D3_predicted_keypoint_dp_s42",
+    "D1C_rgb_cnn_cont_s42",
+    "D2_rgb_cnn_neargoal_s42"
+  ],
+  "geometry_development_gate_passed": true,
+  "recovery_training_started": true,
+  "exploratory_recovery_data_gain_passed": false,
+  "final_evaluations_completed": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C_last",
+    "D2_last"
+  ],
+  "final_evaluations_planned": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C_last",
+    "D2_last"
+  ],
+  "final_summary": "/home/catlab/pusht_act_20261101/round4_dp_20261104/artifacts/final_summary.json"
+}

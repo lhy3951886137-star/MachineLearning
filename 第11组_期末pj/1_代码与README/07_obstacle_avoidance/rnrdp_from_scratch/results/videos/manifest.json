@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 261116000,
+    "path": "results/videos/RNRDP_scratch_official_state/seed_261116000.mp4",
+    "frames": 65,
+    "fps": 20.0,
+    "sha256": "58e64c0d49b446e04a9bbab87f9b8b338beb2bbc66afb823ca43a0603a353116"
+  },
+  {
+    "seed": 261116001,
+    "path": "results/videos/RNRDP_scratch_official_state/seed_261116001.mp4",
+    "frames": 39,
+    "fps": 20.0,
+    "sha256": "d02b45340252f5f246b045a74efa97aacd786e791fd7c24812a8ccd9a5e06936"
+  },
+  {
+    "seed": 261116002,
+    "path": "results/videos/RNRDP_scratch_official_state/seed_261116002.mp4",
+    "frames": 85,
+    "fps": 20.0,
+    "sha256": "47017350d23e7287bc521a59811ee8415160402e598ae5a3606e58cd2646e4b8"
+  }
+]

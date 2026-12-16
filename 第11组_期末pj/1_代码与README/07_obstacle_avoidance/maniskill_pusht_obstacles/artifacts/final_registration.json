@@ -1,0 +1,12 @@
+{
+  "status": "registered",
+  "source_manifests": [
+    "artifacts/rl_source_manifest.json",
+    "artifacts/distillation_source_manifest.json",
+    "artifacts/correction_source_manifest.json",
+    "artifacts/final_source_manifest.json"
+  ],
+  "protocol_sha256": "2a0155df26a63954af0a7324c6869586010b6b68bfb4e6b1a616288d32aac8d1",
+  "required_before_execution": "All training genuinely complete; teacher and recovery quality PASS; all selected model SHAs frozen before unsealing",
+  "registered_beijing": "2026-11-16T16:20:59.360887+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "7a750d23e3d7b1d726a50897439672c365e577fcca3f8b2ac7cc42a0335eca22",
+  "files": {
+    "common.py": "6023c6c8aa89615f1c7c10106af79229c95de870580f4b8316fc9b94c756db9c",
+    "legacy_control.py": "f202fa3c6638120e7f29c7c52f344d716b22de5cb049931ffe3664fc94545c89",
+    "official_ppo.py": "5dfe109c10b0f3a4244af91797485ca403d6bdefc5576fa63ce8a430dfae21f3",
+    "obstacle_env.py": "391f2595ea7635a16552e132319930ff7cab81a8a02606b99bbe93ffdec87ce8",
+    "env_factory.py": "993954679c86840e7177a986211d92cf8f7def44fc84dd8080ef60e4a78c776c",
+    "train_ppo.py": "a3c5c995580a7472dbf0c5b156d6ac6bc0c5e08ec1c226051d77cacd49b350d7",
+    "run_pipeline.py": "804ce2fbc9173bb339c5ccc66941fb9527bfc680efdcb38f99764408031391ea",
+    "vendor/official_ppo.pt": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+    "vendor/physx_library_receipt.json": "4af469e1d350d5a5d919736ad8781474e50d4ab84f947b8bc3098145e511f2dc",
+    "vendor/physx/libPhysXGpu_64.so": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706",
+    "vendor/wheel_manifest.json": "e3e68ae99ff143bf99d29b0df8f4d6c4b81265e022960379014b0914f29b772f",
+    "vendor/original_demo_source/mani_skill/agents/controllers/utils/kinematics.py": "7f7a90a7c898e27a629618cbcc2b536d25feb9c8743c9e46b4882b8a39917e96"
+  },
+  "registered_beijing": "2026-11-16T15:40:17.590718+08:00"
+}

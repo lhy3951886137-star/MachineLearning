@@ -1,0 +1,12 @@
+{
+  "recorded_before_continuation_beijing": "2026-11-16T11:17:38.540871+08:00",
+  "base_source_revisions": {
+    "1300000-1300006": 0,
+    "1300007-1300014": 1,
+    "1300015-1300049": 2
+  },
+  "finetune_source_revision": 2,
+  "actor_physics_controller_and_protocol_identical": true,
+  "changes_only_read_only_reset_validation": true,
+  "current_source_manifest_sha256": "a9f88852003076b6fc1547f9cfc79a64f3cdf735b7bc2935d71eccc357a54b1e"
+}

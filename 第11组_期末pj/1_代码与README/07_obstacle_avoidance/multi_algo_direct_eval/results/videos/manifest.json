@@ -1,0 +1,83 @@
+[
+  {
+    "policy": "official_PPO_pose_original",
+    "seed": 261116000,
+    "path": "results/videos/official_PPO_pose_original/seed_261116000.mp4",
+    "frames": 30,
+    "fps": 20.0,
+    "sha256": "75901b3390b835bc3fcb9511029677977831bfa5cc150a3511e37bd4e332b245",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "official_PPO_pose_original",
+    "seed": 261116001,
+    "path": "results/videos/official_PPO_pose_original/seed_261116001.mp4",
+    "frames": 45,
+    "fps": 20.0,
+    "sha256": "c6b07303002ba70c8ccb37831eea52bcf76cbeaf603e1ed81c724be01f9ac97f",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "official_PPO_pose_original",
+    "seed": 261116002,
+    "path": "results/videos/official_PPO_pose_original/seed_261116002.mp4",
+    "frames": 201,
+    "fps": 20.0,
+    "sha256": "41303144bdf0fdd663f46911fd9c807203038c24f6cbb81fea99acbd9c09b595",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "ACT_UACT_proposal_C0",
+    "seed": 261116000,
+    "path": "results/videos/ACT_UACT_proposal_C0/seed_261116000.mp4",
+    "frames": 201,
+    "fps": 20.0,
+    "sha256": "cd460dfdc54400c98482b170258ac2372b625d26ff34926027f1b387ca6b9024",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "ACT_UACT_proposal_C0",
+    "seed": 261116001,
+    "path": "results/videos/ACT_UACT_proposal_C0/seed_261116001.mp4",
+    "frames": 201,
+    "fps": 20.0,
+    "sha256": "e45102792064af1dfda38633d80a30d8bfdb2c1a546a6dc74e42f7cafc9c1441",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "ACT_UACT_proposal_C0",
+    "seed": 261116002,
+    "path": "results/videos/ACT_UACT_proposal_C0/seed_261116002.mp4",
+    "frames": 201,
+    "fps": 20.0,
+    "sha256": "e7583d48dc2f3e448eac58816b4ea0ba74d3f32264486da7e0551f7c8bdea604",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "RAIN_original",
+    "seed": 261116000,
+    "path": "results/videos/RAIN_original/seed_261116000.mp4",
+    "frames": 36,
+    "fps": 20.0,
+    "sha256": "41f8544a3869db4e151ad87aab07079c64b733c8bdfd87a5c832cf8ec33ab6c7",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "RAIN_original",
+    "seed": 261116001,
+    "path": "results/videos/RAIN_original/seed_261116001.mp4",
+    "frames": 201,
+    "fps": 20.0,
+    "sha256": "8f687263951d0661af5244e636d52b8205f70b2d1efc91b0bb779dcda7d77653",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  },
+  {
+    "policy": "RAIN_original",
+    "seed": 261116002,
+    "path": "results/videos/RAIN_original/seed_261116002.mp4",
+    "frames": 31,
+    "fps": 20.0,
+    "sha256": "b8270d31f99bc35e0e73118f2a715d436f71b1bf5c27f908fc2691bb00ede21e",
+    "selection": "fixed first three test seeds; same-run recorded frames"
+  }
+]

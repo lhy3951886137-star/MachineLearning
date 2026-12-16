@@ -1,0 +1,35 @@
+{
+  "commit": "e1030c9395e77af033161db065e9cb30467aa400",
+  "files": [
+    {
+      "name": "repo.tar.gz",
+      "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/tarball/e1030c9395e77af033161db065e9cb30467aa400",
+      "bytes": 756769,
+      "sha256": "e86db5a809ac84441612240eb0072948ac76fc55080fef90df92f649deddfa04"
+    },
+    {
+      "name": "download_ms3_data.sh",
+      "url": "https://raw.githubusercontent.com/zhuoqun-chen/rnrdp/e1030c9395e77af033161db065e9cb30467aa400/scripts/download/download_ms3_data.sh",
+      "bytes": 109,
+      "sha256": "a3679f411ecd873d5f29c9118393bd55408848589aa142c0c615d6edf8c08d5a"
+    },
+    {
+      "name": "requirements-ms3.txt.in",
+      "url": "https://raw.githubusercontent.com/zhuoqun-chen/rnrdp/e1030c9395e77af033161db065e9cb30467aa400/requirements-ms3.txt.in",
+      "bytes": 206,
+      "sha256": "1346eabaa948e0400b242ad4de25c4d2ce20b464498a80811b2d4b02295b7354"
+    },
+    {
+      "name": "process_ms3_data.sh",
+      "url": "https://raw.githubusercontent.com/zhuoqun-chen/rnrdp/e1030c9395e77af033161db065e9cb30467aa400/scripts/process_ms3_data.sh",
+      "bytes": 546,
+      "sha256": "6e3ffc50dba96846cec361f5f83e2601fbfafd9b783e7d00a6253bb26e64e49c"
+    },
+    {
+      "name": "hf_pusht_tree.json",
+      "url": "https://huggingface.co/api/datasets/haosulab/ManiSkill_Demonstrations/tree/d674485bbffdd533914e52d272fdda34c0515608/demos/PushT-v1/rl?recursive=false&expand=false",
+      "bytes": 3464,
+      "sha256": "fa9c5fccce9436f7f94542bdf2a933521f93a100361c6d5497165cabcc16009f"
+    }
+  ]
+}

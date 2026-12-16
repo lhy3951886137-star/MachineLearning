@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "c2c2f2d481608353efba7cc1997ce3bac89fc5b0c81d8bb6051fbb111c27e26b",
+  "data_manifest_sha256": "0adc0b9ce81af218a5f78f8d6e22f2f601cfdbfc8ad1daac7746f8eab471025f",
+  "files": {
+    "finetune_data.py": "0d00977af6080d3703cca0649d5465ed53ffac6bf707a4ee8675f2c30786340f",
+    "finetune_model.py": "8dbf803350edbc38000da915221de751dae5086e180de6bf40379151e0ff88ec",
+    "register_finetune.py": "5b5ca08d3def52c55f2a3892d674513d1586cb5bdca1394ccd3f15c50f020a03",
+    "audit_finetune.py": "2407b36f02031ef18b45d8953104eca0f5c2013ffbf4fb443e920de3041b0be6",
+    "train_finetune.py": "763354c16fe29be022afdf296aebf986d2cad0b3be6c1b12fed206d59ed4abf9",
+    "run_finetune_stage.py": "807208195f5ba13e60eea891134d31272f82eda3497ab3792b93546e18dc83b0",
+    "monitor_finetune.py": "f108606a684cc1a5954f752415526f8104f613940324977c3c146dc74431d6ca"
+  }
+}

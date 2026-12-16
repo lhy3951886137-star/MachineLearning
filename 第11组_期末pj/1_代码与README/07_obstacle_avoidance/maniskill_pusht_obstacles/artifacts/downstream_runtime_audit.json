@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "branches": {
+    "official": {
+      "finite_continuous_deployment": true,
+      "initial_physics_RGB_equal_to_PPO": true,
+      "recorded_controls": 3000
+    },
+    "transfer": {
+      "finite_continuous_deployment": true,
+      "initial_physics_RGB_equal_to_PPO": true,
+      "recorded_controls": 3000
+    }
+  },
+  "episodes": 80,
+  "optimizer_updates": 0,
+  "source_seeds": [
+    2297000,
+    2297001,
+    2297002,
+    2297003,
+    2297004,
+    2297005,
+    2297006,
+    2297007,
+    2297008,
+    2297009,
+    2297010,
+    2297011,
+    2297012,
+    2297013,
+    2297014,
+    2297015,
+    2297016,
+    2297017,
+    2297018,
+    2297019
+  ],
+  "excluded_from_training_development_final": true,
+  "replay_prefix_controls": 40,
+  "replay_state_max_abs_error": 0.0,
+  "replay_physics_max_abs_error": 0.0,
+  "checked_beijing": "2026-11-16T16:23:19.499614+08:00"
+}

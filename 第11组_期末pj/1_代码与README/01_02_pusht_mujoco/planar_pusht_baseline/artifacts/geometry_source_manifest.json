@@ -1,0 +1,12 @@
+{
+  "files": {
+    "geometry_model.py": "0ec79e9f6a2d033f94167c845d02c6473a466a1b2025b4c71658072122cfb105",
+    "register_geometry.py": "5ed4e44d6c77635a03442556154f9dedb012e222355991f2fbdc0a22b12c3033",
+    "audit_geometry.py": "bdbf08db3248013face008da0bd97a3aa8c1801c003049bb6f0d8f38950d9450",
+    "train_geometry.py": "cc13d3601aa3c2d64666e9a3cf7286b368a609a7f7dcb51e2712f235139ea216",
+    "run_geometry_stage.py": "56dde371251afe7e04999897bf745de69b125e0729be811f831fbabd183de4d2",
+    "monitor_geometry.py": "883bba8e77cb6cfd03525550465c94919254d566775ffca0c41e2509a86e735a"
+  },
+  "geometry_protocol_sha256": "03a8dc6531f9013003bf25455e854cacb9afc53c22b60a7a2b900d86c2e52731",
+  "stage1_source_manifest_sha256": "aa4e588bd11c6ce6284e0059ac7a6e2098e10dc8636fae9dc5633cb22395d21e"
+}

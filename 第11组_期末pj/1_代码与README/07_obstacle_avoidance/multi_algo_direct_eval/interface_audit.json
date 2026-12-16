@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "optimizer_updates": 0,
+  "reference": "Author's unmodified scripts.evaluate_rain.rollout on fixed observation histories",
+  "adapter_sha256": "e69bb1d25489b05d007e4507fc6fc499d536cafb2687faa893c1b6270407dca9",
+  "results": [
+    {
+      "policy": "ACT_UACT_proposal_C0",
+      "replay": 0,
+      "steps": 32,
+      "maximum_action_error": 4.172325134277344e-07,
+      "same_refinement_choices": true
+    },
+    {
+      "policy": "ACT_UACT_proposal_C0",
+      "replay": 1,
+      "steps": 32,
+      "maximum_action_error": 2.980232238769531e-07,
+      "same_refinement_choices": true
+    },
+    {
+      "policy": "RAIN_original",
+      "replay": 0,
+      "steps": 32,
+      "maximum_action_error": 4.76837158203125e-07,
+      "same_refinement_choices": true
+    },
+    {
+      "policy": "RAIN_original",
+      "replay": 1,
+      "steps": 32,
+      "maximum_action_error": 5.662441253662109e-07,
+      "same_refinement_choices": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "models": {
+    "base": {
+      "checkpoint": "runs/base/best.pt",
+      "checkpoint_sha256": "5733f62814f381bc3159a2a52aef525613dab4b36fe7e3db066463401ac6ed00",
+      "actor_content_sha256": "5d5f255eae5ac0c18fe28b55f5ceb2255a000bef5fd7183fe7bd883025f8a112",
+      "selected_step": 3000
+    },
+    "finetune": {
+      "checkpoint": "runs/finetune/best.pt",
+      "checkpoint_sha256": "a941476073ca850b83b2e0a65c07418b2a62ec0b3d4fba1e8ce9386bda66b644",
+      "actor_content_sha256": "c07bddf854d30a1d81ead883fccfdb76eeaac559fc93fd4155bde17ad93ce1ba",
+      "selected_step": 500
+    }
+  },
+  "frozen_beijing": "2026-11-16T10:59:47.454134+08:00",
+  "protocol_sha256": "0cb75dac7a70fa6234bfd8d17cda741e0f74f73a937545764d0e81a7770bb28b",
+  "controllers_frozen": true
+}

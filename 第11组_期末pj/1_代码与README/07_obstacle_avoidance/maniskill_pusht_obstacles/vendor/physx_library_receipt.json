@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/sapien-sim/physx-precompiled/releases/download/105.1-physx-5.3.1.patch0/linux-so.zip",
+  "release_tag": "105.1-physx-5.3.1.patch0",
+  "bytes": 77938378,
+  "sha256": "167a01aad7381afef963b89169968c289e7b653880a7a823c116d87ee5c00fc6",
+  "upstream_digest": null,
+  "note": "Downloaded from official GitHub release redirect, range size and complete ZIP CRC verified; SHA records received bytes. Metadata API rate-limited.",
+  "files": [
+    {
+      "name": "libPhysXGpu_64.so",
+      "bytes": 236705440
+    }
+  ],
+  "library_sha256": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706"
+}

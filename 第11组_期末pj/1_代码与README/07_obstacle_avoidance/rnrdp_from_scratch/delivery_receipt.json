@@ -1,0 +1,33 @@
+{
+  "path": "rnrdp_delivery.tar.gz",
+  "bytes": 53024263,
+  "sha256": "fa89e20bae82471da2daad9485ee10a68fa13174cdaa023961b39bc55d767c78",
+  "audit": {
+    "status": "PASS",
+    "training_updates": 100000,
+    "selected_iteration": 90000,
+    "final_obstacle_episodes": 100,
+    "paired_initial_layouts_match_previous_evaluation": true,
+    "weights_unchanged_during_final_evaluation": true,
+    "optimizer_updates_during_final_test": 0,
+    "training_and_evaluation_sources_unchanged": true,
+    "native_validation_and_obstacle_test_seeds_disjoint": true,
+    "demonstration_observation_semantics_error": 4.6961940824985504e-07,
+    "videos_checked": 3,
+    "trained_inference_audit": {
+      "status": "PASS",
+      "initial_weights_match_random_seed_reconstruction": true,
+      "trained_weights_differ_from_initial_weights": true,
+      "maximum_trained_action_error_vs_unmodified_official_rollout": 0.0,
+      "fixed_observation_actions_compared": 80,
+      "weights_unchanged_during_interface_audit": true,
+      "deployed_fingerprint": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742"
+    },
+    "finished_beijing": "2026-11-16T22:22:33.600900+08:00"
+  },
+  "result": {
+    "success_rate": 0.35,
+    "collision_rate": 0.26,
+    "timeout_rate": 0.39
+  }
+}

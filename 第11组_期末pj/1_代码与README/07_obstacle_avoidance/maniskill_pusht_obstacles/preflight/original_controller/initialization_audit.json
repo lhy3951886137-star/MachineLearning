@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "original_inputs": 31,
+  "extended_inputs": 43,
+  "action_dim": 3,
+  "zero_column_extension_max_error": 0.0,
+  "optimizer_updates": 0,
+  "official_sha256": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340"
+}

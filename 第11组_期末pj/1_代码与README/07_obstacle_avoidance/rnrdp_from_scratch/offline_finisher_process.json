@@ -1,0 +1,17 @@
+{
+  "pid": 94097,
+  "command": [
+    "/usr/bin/python3",
+    "/home/catlab/rnrdp_from_scratch_20261116/offline_finisher.py"
+  ],
+  "start_new_session": true,
+  "stdin": "/dev/null",
+  "log": "/home/catlab/rnrdp_from_scratch_20261116/logs/offline_finisher.log",
+  "started_beijing": "2026-11-16T21:42:58.228534+08:00",
+  "training_restarted": false,
+  "offline_environment": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "WANDB_MODE": "offline"
+  }
+}

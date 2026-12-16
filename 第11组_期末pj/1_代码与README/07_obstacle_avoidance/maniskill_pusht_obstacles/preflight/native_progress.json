@@ -1,0 +1,13 @@
+{
+  "completed": 100,
+  "total": 100,
+  "latest": {
+    "seed": 2300099,
+    "success_once": 0,
+    "success_at_end": 0,
+    "maximum_coverage": 0.36000001430511475,
+    "final_coverage": 0.0
+  },
+  "updated_beijing": "2026-11-16T15:23:45.181715+08:00",
+  "physical_gpu": 2
+}

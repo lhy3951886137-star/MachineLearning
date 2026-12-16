@@ -1,0 +1,22 @@
+{
+  "variant": "mask",
+  "steps": 8000,
+  "demos": 100,
+  "val_demos": 20,
+  "batch_size": 32,
+  "chunk_size": 16,
+  "lr": 0.0001,
+  "lr_backbone": 1e-05,
+  "kl_weight": 10,
+  "phase_weight": 0.25,
+  "seed": 42,
+  "resume": false,
+  "state_dim": 19,
+  "action_dim": 7,
+  "physical_gpu": "1",
+  "input_channels_per_camera": 3,
+  "train_frames": 9590,
+  "validation_frames": 1940,
+  "parameters": 17662216,
+  "checkpoint_selection": "validation prior XYZ L1 + phase_weight * phase CE"
+}

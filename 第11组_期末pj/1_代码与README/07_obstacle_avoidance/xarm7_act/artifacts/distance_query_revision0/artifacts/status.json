@@ -1,0 +1,18 @@
+{
+  "status": "needs_attention",
+  "stage": "independent_layout_evaluation",
+  "completed_training": [
+    "base",
+    "finetune"
+  ],
+  "registered_training": [
+    "base",
+    "finetune"
+  ],
+  "running": {},
+  "updated_beijing": "2026-11-16T11:09:02.002215+08:00",
+  "implementation_revision": 1,
+  "pid": 46661,
+  "error": "AssertionError('evaluate_base exited 1; see /home/catlab/xarm7_act_20261116/logs/evaluate_base.log; outputs retained')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/catlab/xarm7_act_20261116/run_pipeline.py\", line 74, in <module>\n    try:main()\n        ^^^^^^\n  File \"/home/catlab/xarm7_act_20261116/run_pipeline.py\", line 67, in main\n    if not item.get('alias_of') and not (ROOT/'evaluation'/label/'complete.json').exists():one('evaluate_'+label,['evaluate.py','--label',label],'independent_layout_evaluation')\n                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/catlab/xarm7_act_20261116/run_pipeline.py\", line 31, in one\n    code=child.wait();update(running={});assert code==0,f'{task} exited {code}; see {log}; outputs retained'\n                                                ^^^^^^^\nAssertionError: evaluate_base exited 1; see /home/catlab/xarm7_act_20261116/logs/evaluate_base.log; outputs retained\n"
+}

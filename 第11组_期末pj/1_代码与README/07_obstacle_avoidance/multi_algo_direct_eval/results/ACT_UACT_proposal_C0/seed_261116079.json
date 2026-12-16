@@ -1,0 +1,15 @@
+{
+  "policy": "ACT_UACT_proposal_C0",
+  "seed": 261116079,
+  "success": 0,
+  "collision": 1,
+  "robot_collision": 0,
+  "tee_collision": 1,
+  "steps": 7,
+  "maximum_coverage": 0.20848484337329865,
+  "final_coverage": 0.20848484337329865,
+  "peak_obstacle_impulse_Ns": 0.7770572900772095,
+  "timeout": 0,
+  "initial_state_sha256": "2150782109313ea3bb9842c35c78cd2056526f10d04bc3ba055cb428dd63ac1c",
+  "optimizer_updates": 0
+}

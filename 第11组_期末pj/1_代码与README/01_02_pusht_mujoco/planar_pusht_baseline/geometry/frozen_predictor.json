@@ -1,0 +1,27 @@
+{
+  "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D3_keypoint_cnn_s42/best.pt",
+  "checkpoint_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+  "validation": {
+    "mean_world_px": 0.3781087100505829,
+    "p95_world_px": 0.8830362945795059,
+    "median_world_px": 0.32157522439956665,
+    "per_keypoint_mean_world_px": [
+      0.34652644395828247,
+      0.4505928158760071,
+      0.47078192234039307,
+      0.32250648736953735,
+      0.40886127948760986,
+      0.35290446877479553,
+      0.34079983830451965,
+      0.3097287118434906,
+      0.40027743577957153
+    ],
+    "frames": 2816,
+    "episodes": 21,
+    "epoch": 102,
+    "step": 32946,
+    "checkpoint_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593"
+  },
+  "accepted": true,
+  "external_weights": false
+}

@@ -1,0 +1,192 @@
+{
+  "observed_beijing": "2026-11-16T16:38:00.320468+08:00",
+  "ssh_confirmed": true,
+  "status": "running",
+  "stage": "obstacle_PPO",
+  "physical_gpu": 2,
+  "gpu2": "2, GPU-989993aa-ac9e-9cf6-376e-dc9680ad2bea, 00000000:40:00.0, 19948, 12293, 47",
+  "running": {
+    "task": "obstacle_PPO",
+    "pid": 68282,
+    "log": "/home/catlab/maniskill_pusht_obstacles_20261116/logs/obstacle_PPO.log",
+    "physical_gpu": 2
+  },
+  "coordinator_pid": 68273,
+  "processes": [
+    {
+      "pid": 68273,
+      "ppid": 1,
+      "command": "/home/catlab/maniskill_pusht_obstacles_20261116/.venv/bin/python run_pipeline.py",
+      "status": "sleeping",
+      "cpu_seconds": 0.54,
+      "cpu_seconds_since_previous": 0.0,
+      "age_seconds": 1194.258101940155
+    },
+    {
+      "pid": 68282,
+      "ppid": 68273,
+      "command": "/home/catlab/maniskill_pusht_obstacles_20261116/.venv/bin/python train_ppo.py",
+      "status": "running",
+      "cpu_seconds": 1420.3200000000002,
+      "cpu_seconds_since_previous": 113.13000000000034,
+      "age_seconds": 1183.4682989120483
+    }
+  ],
+  "registered_training": [
+    "ppo",
+    "ACT_official",
+    "ACT_transfer",
+    "ACT_official_corrected",
+    "ACT_transfer_corrected"
+  ],
+  "completed_training": [],
+  "skipped_training": [],
+  "completed_stage_markers": [],
+  "actual_current_optimizer_updates": {
+    "ppo": 8352,
+    "ACT_official": 0,
+    "ACT_transfer": 0,
+    "ACT_official_corrected": 0,
+    "ACT_transfer_corrected": 0
+  },
+  "training": {
+    "ppo": {
+      "progress": {
+        "stage": "obstacle_PPO",
+        "environment_steps": 2326528,
+        "target_environment_steps": 20971520,
+        "iteration": 71,
+        "total_iterations": 640,
+        "optimizer_updates": 8352,
+        "policy_loss": 0.005692222555808257,
+        "value_loss": 35.67836719751358,
+        "entropy": -2.9601793996989727,
+        "approximate_kl": 0.028745776042342186,
+        "train_success_last256": 0.02734375,
+        "train_collision_last256": 0.2578125,
+        "best_development": {
+          "step": 0,
+          "n": 40,
+          "success": 0.625,
+          "collision": 0.3499999940395355,
+          "maximum_coverage": 0.7443939447402954,
+          "terminal_coverage": 0.720575749874115
+        },
+        "curriculum": 0.4375,
+        "elapsed_seconds": 1157.7636108398438,
+        "transitions_per_second": 2009.5017473853125,
+        "updated_beijing": "2026-11-16T16:37:56.329740+08:00",
+        "physical_gpu": 2
+      },
+      "validation": {
+        "step": 2097152,
+        "n": 40,
+        "success": 0.0,
+        "collision": 0.30000001192092896,
+        "maximum_coverage": 0.5360909700393677,
+        "terminal_coverage": 0.5075454115867615
+      },
+      "best_validation": {
+        "step": 0,
+        "n": 40,
+        "success": 0.625,
+        "collision": 0.3499999940395355,
+        "maximum_coverage": 0.7443939447402954,
+        "terminal_coverage": 0.720575749874115
+      },
+      "train_complete": null
+    },
+    "ACT_official": {
+      "progress": null,
+      "validation": null,
+      "best_validation": null,
+      "train_complete": null
+    },
+    "ACT_transfer": {
+      "progress": null,
+      "validation": null,
+      "best_validation": null,
+      "train_complete": null
+    },
+    "ACT_official_corrected": {
+      "progress": null,
+      "validation": null,
+      "best_validation": null,
+      "train_complete": null
+    },
+    "ACT_transfer_corrected": {
+      "progress": null,
+      "validation": null,
+      "best_validation": null,
+      "train_complete": null
+    }
+  },
+  "teacher_collection": null,
+  "teacher_quality": null,
+  "correction_collection": null,
+  "correction_quality": null,
+  "final_complete": null,
+  "video_progress": null,
+  "final_summary": null,
+  "final_episodes": {},
+  "logs": [
+    {
+      "path": "logs/coordinator.log",
+      "mtime_age_seconds": 1194.837626695633,
+      "bytes": 0,
+      "current_error_lines": []
+    },
+    {
+      "path": "logs/obstacle_PPO.log",
+      "mtime_age_seconds": 3.991037130355835,
+      "bytes": 51828,
+      "current_error_lines": []
+    }
+  ],
+  "freeze_audit": {
+    "status": "PASS",
+    "checked_source_entries": 24,
+    "checked_protocols": 4,
+    "mismatches": []
+  },
+  "implementation_repair": {
+    "status": "PASS",
+    "reason": "InferenceMode tensors leaked into mutable physics state and masked actions. Validation must use no_grad around environment stepping; no learning hyperparameter change.",
+    "failed_environment_steps": 2097152,
+    "failed_iteration": 64,
+    "last_durably_logged_optimizer_updates": 7072,
+    "lost_trained_parameters": true,
+    "usable_checkpoint": "Only unchanged step0 parent; no trained checkpoint survived",
+    "next_attempt": "Restart from exact same official weights/seed with original20971520-step protocol; aborted compute separately reported, no claim of an uninterrupted run",
+    "original_protocol_sha256": "7a750d23e3d7b1d726a50897439672c365e577fcca3f8b2ac7cc42a0335eca22",
+    "archived_files": 16,
+    "updated_beijing": "2026-11-16T16:18:05.482006+08:00",
+    "implementation_revision": 1,
+    "source_changes": [
+      "train_ppo.py",
+      "obstacle_env.py"
+    ],
+    "fixes": [
+      "Use no_grad around physical evaluation, never inference tensors in mutable physics buffers",
+      "Refresh new qpos forward kinematics before sampling cube clearance; previous episode TCP cache must not affect layouts",
+      "Rebuild scene for every paired evaluation/collection replay to clear previous contact-solver warm starts",
+      "Save progress/checkpoint every PPO iteration; preserve failure checkpoint and actual executed step counter"
+    ],
+    "repaired_actor_step0_reference": {
+      "n": 40,
+      "success": 0.625,
+      "collision": 0.3499999940395355,
+      "maximum_coverage": 0.7443939447402954,
+      "terminal_coverage": 0.720575749874115
+    },
+    "invalid_old_obstacle_metrics": "Revision0 initial67.5% used stale robot-pose layout filtering; do not compare it with repaired results",
+    "protocol_unchanged": true,
+    "reward_budget_thresholds_unchanged": true,
+    "repeated_validation": "80 episodes, identical initial observations and all repeated summary values",
+    "actual_prefix_replay_state_error": 0,
+    "actual_prefix_replay_physics_error": 0,
+    "extra_aborted_environment_steps": 2097152,
+    "original_source_and_partial_attempt": "artifacts/implementation_revision0"
+  },
+  "interpretation": "GPU utilization and memory are whole-card totals and may include other users; low utilization or sleep alone is not a hang; archived revision0 logs excluded"
+}

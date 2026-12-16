@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "CPU_only": true,
+  "synthetic_metric_scaling_and_indices": true,
+  "binary_interval_extremes": true,
+  "optimizer_updates": 0,
+  "final_layouts_used": 0,
+  "checked_beijing": "2026-11-16T16:20:58.811339+08:00"
+}

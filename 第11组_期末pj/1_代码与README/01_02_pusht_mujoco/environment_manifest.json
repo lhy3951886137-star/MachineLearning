@@ -1,0 +1,27 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "C:\\Users\\LHY\\Desktop\\self\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "arch_list": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "mujoco": "3.3.7",
+  "robosuite": "1.5.2",
+  "source_sha256": {
+    "push_t_env.py": "6ee4e956b0675e3737b453cdef0c693ca33156027fdb2a566266624505275065",
+    "collect.py": "71e82e34fd71ed29b11cb8d21d37a609503b607eeb90cc40e3f89f3fc6c8867c",
+    "act_model.py": "0cacb0e5d7a515fa5f6b7f32ea637de9489d54d646560a1cf47ab5fe6f8216df",
+    "train_local.py": "b15d22f8fdea16da3b31d034167ad635a39bdf451c0f7f4979630a2ecad12fec",
+    "run_pipeline.py": "1088b6c1a32faadfce119a7e506bd2c0ee2a3437dee7fa1e49f591a8e940eb18",
+    "assets/t_block.xml": "99012aa622f6fac0ddff1d09ce0d69be65553e1d19051db83b6a00b486ede7a8",
+    "assets/pusher.xml": "fb89d90e5a743ba07b3e4614f105cd9f8fc891c5836c0e656524c319cb5ac2ef"
+  }
+}

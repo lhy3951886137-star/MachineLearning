@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "steps": 100000,
+  "start_step": 0,
+  "best_validation_success": 0.92,
+  "best_validation_coverage": 0.9434297956154922,
+  "seconds": 4676.8279999999995
+}

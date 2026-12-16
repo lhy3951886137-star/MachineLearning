@@ -1,0 +1,90 @@
+{
+  "description": "RAIN's released U-ACT proposal, no refinement; ACT-derived baseline",
+  "episodes": 100,
+  "successes": 22,
+  "success_rate": 0.22,
+  "success_wilson95": [
+    0.150012823846054,
+    0.31070353514985793
+  ],
+  "collision_rate": 0.28,
+  "collision_wilson95": [
+    0.20139685211186212,
+    0.3748802870992116
+  ],
+  "timeout_rate": 0.5,
+  "mean_maximum_coverage": 0.5479636347386986,
+  "mean_final_coverage": 0.438399999095127,
+  "batch_statistics": [
+    {
+      "wall_seconds": 7.2134268209920265,
+      "inference_batch_mean_ms": 1.2323920484050177,
+      "inference_batch_p95_ms": 8.639784963452257,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116267008
+    },
+    {
+      "wall_seconds": 6.717724336020183,
+      "inference_batch_mean_ms": 1.1952336810645647,
+      "inference_batch_p95_ms": 8.908778862678446,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116339200
+    },
+    {
+      "wall_seconds": 6.345116838987451,
+      "inference_batch_mean_ms": 1.1637967321439646,
+      "inference_batch_p95_ms": 8.690252073574811,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116411392
+    },
+    {
+      "wall_seconds": 6.6788009669980966,
+      "inference_batch_mean_ms": 1.161943610641174,
+      "inference_batch_p95_ms": 8.653399493778124,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116483584
+    },
+    {
+      "wall_seconds": 6.595214652013965,
+      "inference_batch_mean_ms": 1.1650657004793175,
+      "inference_batch_p95_ms": 8.676955496775918,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116555776
+    },
+    {
+      "wall_seconds": 6.782945899001788,
+      "inference_batch_mean_ms": 1.1261250122333877,
+      "inference_batch_p95_ms": 8.482459158403799,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116627968
+    },
+    {
+      "wall_seconds": 6.663095238967799,
+      "inference_batch_mean_ms": 1.1411703369230963,
+      "inference_batch_p95_ms": 8.535542467143387,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116664320
+    },
+    {
+      "wall_seconds": 6.574668812972959,
+      "inference_batch_mean_ms": 1.15046479011653,
+      "inference_batch_p95_ms": 8.655334502691403,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116700672
+    },
+    {
+      "wall_seconds": 6.442682392022107,
+      "inference_batch_mean_ms": 1.1493391104158945,
+      "inference_batch_p95_ms": 8.615371264750138,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116737024
+    },
+    {
+      "wall_seconds": 6.531898100976832,
+      "inference_batch_mean_ms": 1.1450704757589847,
+      "inference_batch_p95_ms": 8.659394315327518,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 116773376
+    }
+  ]
+}

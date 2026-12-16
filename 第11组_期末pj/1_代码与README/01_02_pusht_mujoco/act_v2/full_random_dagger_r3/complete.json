@@ -1,0 +1,817 @@
+{
+  "source_checkpoint": "act_v2\\runs\\full_random_state_act_v3\\latest.pt",
+  "target": 80,
+  "collected": 80,
+  "attempted": 180,
+  "policy_solved_without_help": 23,
+  "triggers": 156,
+  "reason_counts": {
+    "stalled": 100,
+    "late_no_progress": 23,
+    "orbit_regressed": 11
+  },
+  "total_frames": 72968,
+  "seconds": 291.34399999998277,
+  "episodes": [
+    {
+      "index": 0,
+      "file": "dagger_0000.npz",
+      "seed": 30700003,
+      "frames": 330,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 361,
+      "sha256": "d072d3a4a3e35e07e753f2db048f44f2b8e130e2fe079d4e5237e88f71217638"
+    },
+    {
+      "index": 1,
+      "file": "dagger_0001.npz",
+      "seed": 30700004,
+      "frames": 1317,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 422,
+      "sha256": "3d4b0d3dbaeca008fd73f2908da191296221efb52b327d284430d1bb6bebf911"
+    },
+    {
+      "index": 2,
+      "file": "dagger_0002.npz",
+      "seed": 30700005,
+      "frames": 320,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1029,
+      "sha256": "2c26c3083a04090fd80f65e694cfe073eb39aed98cb3a6f41ff03dedb3a17ff6"
+    },
+    {
+      "index": 3,
+      "file": "dagger_0003.npz",
+      "seed": 30700006,
+      "frames": 826,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 741,
+      "sha256": "c51659ac0fb51fcb09a163ce8eaadc2ee633dc15af96af560cda25a7f63756b1"
+    },
+    {
+      "index": 4,
+      "file": "dagger_0004.npz",
+      "seed": 30700007,
+      "frames": 1121,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "dc0081d57a5ff68cc8246efac5e9e59669da9241d9abe0bf3793bdb35e8ebe63"
+    },
+    {
+      "index": 5,
+      "file": "dagger_0005.npz",
+      "seed": 30700008,
+      "frames": 1125,
+      "partition": "train",
+      "trigger_reason": "orbit_regressed",
+      "trigger_step": 1216,
+      "sha256": "6f9ed760008b1c442c3d7da2a75f999a9846bd1e2860a4e681569b52f51a09ad"
+    },
+    {
+      "index": 6,
+      "file": "dagger_0006.npz",
+      "seed": 30700011,
+      "frames": 1689,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 700,
+      "sha256": "886daff7f07f0f6eb1cda4875d09adf6f12c4d459ac5f1f26674304691cffff6"
+    },
+    {
+      "index": 7,
+      "file": "dagger_0007.npz",
+      "seed": 30700013,
+      "frames": 412,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 610,
+      "sha256": "3202cf1f9d49623490303486582870c9c42154de41c6d7f47e7d478595e00acd"
+    },
+    {
+      "index": 8,
+      "file": "dagger_0008.npz",
+      "seed": 30700014,
+      "frames": 1847,
+      "partition": "train",
+      "trigger_reason": "orbit_regressed",
+      "trigger_step": 1269,
+      "sha256": "8b922cd5c767783375125e9c1ca0decac8663d0897dc4f171a86825137051247"
+    },
+    {
+      "index": 9,
+      "file": "dagger_0009.npz",
+      "seed": 30700017,
+      "frames": 924,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "965ef83f2de4d5570cd52d16e8700c21b2196643aa3ca5231299f3c7b6385ab2"
+    },
+    {
+      "index": 10,
+      "file": "dagger_0010.npz",
+      "seed": 30700020,
+      "frames": 291,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1090,
+      "sha256": "637552d3300b2e34771f2709c953467aca5f65905ffa10dfa57296dd24da45fa"
+    },
+    {
+      "index": 11,
+      "file": "dagger_0011.npz",
+      "seed": 30700021,
+      "frames": 246,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 817,
+      "sha256": "006f213dda88f4342398fc7789d1a8d23759b71bf775a68fc36c277f050fbea6"
+    },
+    {
+      "index": 12,
+      "file": "dagger_0012.npz",
+      "seed": 30700022,
+      "frames": 1094,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 659,
+      "sha256": "67a0bfbb56c133cd0bb04c0359a36b6db368ea2240eea3b8478871c155c9c498"
+    },
+    {
+      "index": 13,
+      "file": "dagger_0013.npz",
+      "seed": 30700024,
+      "frames": 416,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 492,
+      "sha256": "29830b3e3e49997f70032657dd81809abfe6b9ffc362c6717647450b97070ca8"
+    },
+    {
+      "index": 14,
+      "file": "dagger_0014.npz",
+      "seed": 30700026,
+      "frames": 129,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 854,
+      "sha256": "debd049be5e95038cbd76ce3551dfd5827f297c1cad5d89b7dc21081f18f7c34"
+    },
+    {
+      "index": 15,
+      "file": "dagger_0015.npz",
+      "seed": 30700028,
+      "frames": 877,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 558,
+      "sha256": "db2caf2444e147a08e1d7b6554ffa9a7a3e27e9635129bdbe722f493e28ba466"
+    },
+    {
+      "index": 16,
+      "file": "dagger_0016.npz",
+      "seed": 30700029,
+      "frames": 808,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "8112cbccca54c4143a90154f75f7827023d791f8f1998c8fc7cddbc2b757fbc2"
+    },
+    {
+      "index": 17,
+      "file": "dagger_0017.npz",
+      "seed": 30700030,
+      "frames": 1601,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 398,
+      "sha256": "8f56e333d20bfe3480371909e96db6dcb969c4bc7a7e40cecd58c08bd206b689"
+    },
+    {
+      "index": 18,
+      "file": "dagger_0018.npz",
+      "seed": 30700031,
+      "frames": 866,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 413,
+      "sha256": "c7eda0bcb186d9ce440a2fa324c42eeba8b171d84aa744f99c26f345f0ffefe0"
+    },
+    {
+      "index": 19,
+      "file": "dagger_0019.npz",
+      "seed": 30700032,
+      "frames": 507,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 775,
+      "sha256": "830596e65a91c4f1ae3b713adb4b8be26cc8d8afefd39a55a7e6491e1b437e50"
+    },
+    {
+      "index": 20,
+      "file": "dagger_0020.npz",
+      "seed": 30700033,
+      "frames": 644,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 359,
+      "sha256": "5a56a9bec01e780988ef6130261980cebead25344fca9c09b8c0f0ffc3b51871"
+    },
+    {
+      "index": 21,
+      "file": "dagger_0021.npz",
+      "seed": 30700034,
+      "frames": 1409,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 700,
+      "sha256": "827a6f19cdcaa62e824ca35db3c9463b78d09f52e7bfb23611c8c0ca282a8927"
+    },
+    {
+      "index": 22,
+      "file": "dagger_0022.npz",
+      "seed": 30700035,
+      "frames": 2076,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 1248,
+      "sha256": "7502a0ea4f5d194732411345ebf01f6a29af6f98ec4ff1cf0e03bb595e816535"
+    },
+    {
+      "index": 23,
+      "file": "dagger_0023.npz",
+      "seed": 30700036,
+      "frames": 1597,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "24ed7a1eae7d1a880e7e22a7dea59df41369b15528f7cd4e2a31ef78cddaed33"
+    },
+    {
+      "index": 24,
+      "file": "dagger_0024.npz",
+      "seed": 30700037,
+      "frames": 1050,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 605,
+      "sha256": "c779a44031b67f250366994fbdc1ed72ef0e715f8c871d66b49c78316b46dac0"
+    },
+    {
+      "index": 25,
+      "file": "dagger_0025.npz",
+      "seed": 30700039,
+      "frames": 1175,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 966,
+      "sha256": "547ce54017b3de91247d34f6ad8db90c68083ce546594059f34b9a390a7e4f72"
+    },
+    {
+      "index": 26,
+      "file": "dagger_0026.npz",
+      "seed": 30700040,
+      "frames": 184,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 542,
+      "sha256": "39be476fd2ec61659d4d146fe2c546f40468f5af900760628b643fc72244bdfc"
+    },
+    {
+      "index": 27,
+      "file": "dagger_0027.npz",
+      "seed": 30700041,
+      "frames": 865,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 549,
+      "sha256": "ea751c283529e65eef709245c52b7c183bfd8f0424f231990e0b6b67201ed1f7"
+    },
+    {
+      "index": 28,
+      "file": "dagger_0028.npz",
+      "seed": 30700043,
+      "frames": 845,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 379,
+      "sha256": "8b32085dc4dce096eb8aa8771cccebb7703a6d0b088d26bf9b1a0559345bf4fa"
+    },
+    {
+      "index": 29,
+      "file": "dagger_0029.npz",
+      "seed": 30700044,
+      "frames": 42,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 562,
+      "sha256": "dca3f211615eae266aa6cff055bf2e7fb4a578891c80b9c70469082199de1711"
+    },
+    {
+      "index": 30,
+      "file": "dagger_0030.npz",
+      "seed": 30700045,
+      "frames": 1087,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "566addda5642589e95a4419f220b4f81707067dd9b9f7c864e72ee6f14c7b80d"
+    },
+    {
+      "index": 31,
+      "file": "dagger_0031.npz",
+      "seed": 30700046,
+      "frames": 1123,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "cfa68fb9ea2d3752cef78705569ea8ce32c6cf797af535c7162d2fd5b005f345"
+    },
+    {
+      "index": 32,
+      "file": "dagger_0032.npz",
+      "seed": 30700047,
+      "frames": 163,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 747,
+      "sha256": "9464ab4281edebe5fb16f43ebc8a0e6c77f935592c1a07fa4a402c0390f0fae0"
+    },
+    {
+      "index": 33,
+      "file": "dagger_0033.npz",
+      "seed": 30700050,
+      "frames": 408,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 969,
+      "sha256": "c6cdd371dcd000568a5e0f5e171bc47a31d587fdc1a5246074f6e53fa0e52103"
+    },
+    {
+      "index": 34,
+      "file": "dagger_0034.npz",
+      "seed": 30700051,
+      "frames": 352,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 750,
+      "sha256": "06bb2643404672355cc103a4324cf03d08af8ef593f3bbf664edaffceba0e0b7"
+    },
+    {
+      "index": 35,
+      "file": "dagger_0035.npz",
+      "seed": 30700052,
+      "frames": 143,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 820,
+      "sha256": "e5ef1a5466dc8210495fe3c061e9060e02cf4b72a382570af69c877f0a283a04"
+    },
+    {
+      "index": 36,
+      "file": "dagger_0036.npz",
+      "seed": 30700053,
+      "frames": 799,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 716,
+      "sha256": "5e9017c206bd679a06cf16d4af87634c30c1f79ebd6b5dd156b2dc7dd1f1cb2f"
+    },
+    {
+      "index": 37,
+      "file": "dagger_0037.npz",
+      "seed": 30700054,
+      "frames": 1400,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "51fb7fd45e185744492a9188325d1cb09ad39fce8620674da22dfd85b682237e"
+    },
+    {
+      "index": 38,
+      "file": "dagger_0038.npz",
+      "seed": 30700056,
+      "frames": 138,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1239,
+      "sha256": "4a1c04cd1b6e36f9b0360e6814a6693012a6b08d368cf19f9e6e332d5ff67a79"
+    },
+    {
+      "index": 39,
+      "file": "dagger_0039.npz",
+      "seed": 30700057,
+      "frames": 1386,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "e234eff23c48b8271b066782bb98d6576ee4a2914129463b38391a6dfcbde125"
+    },
+    {
+      "index": 40,
+      "file": "dagger_0040.npz",
+      "seed": 30700058,
+      "frames": 1700,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "befb9d112853f1acf800f89723e88cf559c3be7b1394404cbb83142d00c1798a"
+    },
+    {
+      "index": 41,
+      "file": "dagger_0041.npz",
+      "seed": 30700059,
+      "frames": 1172,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 1162,
+      "sha256": "ee538a9ae7613c32f11467e032861a9b37cc4d2132626e573d0ca5f5c4ab0c6c"
+    },
+    {
+      "index": 42,
+      "file": "dagger_0042.npz",
+      "seed": 30700060,
+      "frames": 242,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 968,
+      "sha256": "4491bdac23a32af873e956ec5f92ba7678dd78b665e51e26ee2aa923ece5b2c8"
+    },
+    {
+      "index": 43,
+      "file": "dagger_0043.npz",
+      "seed": 30700061,
+      "frames": 542,
+      "partition": "train",
+      "trigger_reason": "orbit_regressed",
+      "trigger_step": 1400,
+      "sha256": "b0f6a1cb640f2cfe8bf2dacb86047d7efeb645ed3b29831fa1e5e10bc5429969"
+    },
+    {
+      "index": 44,
+      "file": "dagger_0044.npz",
+      "seed": 30700062,
+      "frames": 1239,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 402,
+      "sha256": "7d415b6e4fcee28b182ea73948ad44e4ddc3c19cfec8701aa009664bf5c1a3f9"
+    },
+    {
+      "index": 45,
+      "file": "dagger_0045.npz",
+      "seed": 30700064,
+      "frames": 877,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 852,
+      "sha256": "b4c95b20cdb68ab393ce43328c1acfc82f6448f4f19e0ed647acd8dfd165dc8b"
+    },
+    {
+      "index": 46,
+      "file": "dagger_0046.npz",
+      "seed": 30700065,
+      "frames": 2051,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "118eead9bf67281422e837d0ecf077ddfdcf2d64e3786106ada195c6dbd153ec"
+    },
+    {
+      "index": 47,
+      "file": "dagger_0047.npz",
+      "seed": 30700066,
+      "frames": 738,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 716,
+      "sha256": "b7be3b6c7be466ea9ccec7656978c0e0e0ab0fed99d940f585325a913a7ae109"
+    },
+    {
+      "index": 48,
+      "file": "dagger_0048.npz",
+      "seed": 30700067,
+      "frames": 404,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1018,
+      "sha256": "5ac450952a5d9e026e25d2ff18277b6388a31ea61e0c2f198a59d373ed297d61"
+    },
+    {
+      "index": 49,
+      "file": "dagger_0049.npz",
+      "seed": 30700068,
+      "frames": 591,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 722,
+      "sha256": "b5ffee4f054d869a2d4a1ac62ce5dfe3e91559c668ccf098314c1749fa41738c"
+    },
+    {
+      "index": 50,
+      "file": "dagger_0050.npz",
+      "seed": 30700069,
+      "frames": 337,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 726,
+      "sha256": "121fa2653ce9046775edaaac2e7a57bfe40ef1d7b816b4e7dfc1660a0725c151"
+    },
+    {
+      "index": 51,
+      "file": "dagger_0051.npz",
+      "seed": 30700070,
+      "frames": 1992,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 1191,
+      "sha256": "904ec4a852b51c0856c51770a30700f7dd4be1f9bb395dae59c8cf76e84c6392"
+    },
+    {
+      "index": 52,
+      "file": "dagger_0052.npz",
+      "seed": 30700071,
+      "frames": 951,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 513,
+      "sha256": "fc3d1a2fefa30cd0fe31766c1cbc4d2ba5c3e998307f2fa96763dad18f0de710"
+    },
+    {
+      "index": 53,
+      "file": "dagger_0053.npz",
+      "seed": 30700072,
+      "frames": 848,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 570,
+      "sha256": "320016b8abea22aadb38a3a7ff9f1ac21753a0b31e5c3bbf21319120627bbd60"
+    },
+    {
+      "index": 54,
+      "file": "dagger_0054.npz",
+      "seed": 30700073,
+      "frames": 1952,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "d55e3cc7aea69283755ef90f554057375b04fb26cc5239b7ba8f5dd0c8793ef1"
+    },
+    {
+      "index": 55,
+      "file": "dagger_0055.npz",
+      "seed": 30700074,
+      "frames": 798,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 478,
+      "sha256": "322da6db838681d9678180bfd9f168dfb6101d281eb7d84d27b675015301268b"
+    },
+    {
+      "index": 56,
+      "file": "dagger_0056.npz",
+      "seed": 30700076,
+      "frames": 215,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 920,
+      "sha256": "a8468bead0511f9c1ad6ac18f5c79dca7bf46995b1ec5fe473827cf3d240da5e"
+    },
+    {
+      "index": 57,
+      "file": "dagger_0057.npz",
+      "seed": 30700077,
+      "frames": 1018,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 867,
+      "sha256": "e0d60d8bdf871282f879a652380fda2f1928b241fdb48ddf53f80b08a0ea8648"
+    },
+    {
+      "index": 58,
+      "file": "dagger_0058.npz",
+      "seed": 30700078,
+      "frames": 688,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "9780ab768331d507178175d1e05349e3e5e6eeb069319bd8df17d2e10fd78d16"
+    },
+    {
+      "index": 59,
+      "file": "dagger_0059.npz",
+      "seed": 30700079,
+      "frames": 34,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 567,
+      "sha256": "339e509ec8994c9c53b70b265624d74c8e7f2292533ca9b111f3d32b263de13a"
+    },
+    {
+      "index": 60,
+      "file": "dagger_0060.npz",
+      "seed": 30700080,
+      "frames": 871,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "f551a85348f3d48059dbc141ec49972baa84169461a304c0899eeb1f74cac979"
+    },
+    {
+      "index": 61,
+      "file": "dagger_0061.npz",
+      "seed": 30700081,
+      "frames": 699,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 407,
+      "sha256": "e9278f6daee415de7aecbb456d61b02309350708a0beeb537406b77b34f7c441"
+    },
+    {
+      "index": 62,
+      "file": "dagger_0062.npz",
+      "seed": 30700082,
+      "frames": 435,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1033,
+      "sha256": "3a4501c06e53b2a194ee364c2f2823154b7e04febb483acfae1f3934100c157c"
+    },
+    {
+      "index": 63,
+      "file": "dagger_0063.npz",
+      "seed": 30700083,
+      "frames": 1799,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 470,
+      "sha256": "10c3de959e6f84c166c3b3e0222c60089d17c0904059ad0bab1e24e6efa9ab61"
+    },
+    {
+      "index": 64,
+      "file": "dagger_0064.npz",
+      "seed": 30700084,
+      "frames": 1410,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1041,
+      "sha256": "22f2ff99236ae8ba92db8a41eef70ad1701199d65257c96ea98b4e456443fc4c"
+    },
+    {
+      "index": 65,
+      "file": "dagger_0065.npz",
+      "seed": 30700085,
+      "frames": 700,
+      "partition": "train",
+      "trigger_reason": "orbit_regressed",
+      "trigger_step": 637,
+      "sha256": "75ebd51d29deab98d40b10aa3538805fc27ee0dc2008ad8de8ca7acd96481c81"
+    },
+    {
+      "index": 66,
+      "file": "dagger_0066.npz",
+      "seed": 30700086,
+      "frames": 1686,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 675,
+      "sha256": "ed8bc99dc8de37f82e29248ffbaf3b8c9a0673670acc8de27e4a3d9739b3539c"
+    },
+    {
+      "index": 67,
+      "file": "dagger_0067.npz",
+      "seed": 30700087,
+      "frames": 1406,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 872,
+      "sha256": "3283c98dc059023194a8556c8a7eafd39bbde29e076bd67024c6b4e0cc9cef25"
+    },
+    {
+      "index": 68,
+      "file": "dagger_0068.npz",
+      "seed": 30700088,
+      "frames": 479,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1127,
+      "sha256": "e822f5a75ec6951b1e8005c4f9603e3bf5a1081b3d4275b7ebb368a788709d4e"
+    },
+    {
+      "index": 69,
+      "file": "dagger_0069.npz",
+      "seed": 30700091,
+      "frames": 930,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 611,
+      "sha256": "249671ad5938a0af3b9631dacc94f869207910a71fed1f95f0fd77c649d125cc"
+    },
+    {
+      "index": 70,
+      "file": "dagger_0070.npz",
+      "seed": 30700092,
+      "frames": 2103,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 441,
+      "sha256": "9aa228d3551b38f57f8c7e3182085d6df2ba137b7fb346e1919993d40d481ee4"
+    },
+    {
+      "index": 71,
+      "file": "dagger_0071.npz",
+      "seed": 30700093,
+      "frames": 380,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 1081,
+      "sha256": "c134a4086ae8876e51e34459b2c47ac9df3de596434597a829441111825ca66d"
+    },
+    {
+      "index": 72,
+      "file": "dagger_0072.npz",
+      "seed": 30700095,
+      "frames": 497,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 465,
+      "sha256": "90b09144a66a9218e77887a36b82dde620de320ea167bccb01d1423d918f3694"
+    },
+    {
+      "index": 73,
+      "file": "dagger_0073.npz",
+      "seed": 30700096,
+      "frames": 408,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 1156,
+      "sha256": "74bc9782772c0a0f17607003136650e20359245ee05d530e965553a2b0daa8a1"
+    },
+    {
+      "index": 74,
+      "file": "dagger_0074.npz",
+      "seed": 30700098,
+      "frames": 1510,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 988,
+      "sha256": "f67d6fa091fed19dcec6954fe716df87dcfc7edb6185827697c83d2009806657"
+    },
+    {
+      "index": 75,
+      "file": "dagger_0075.npz",
+      "seed": 30700099,
+      "frames": 818,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 797,
+      "sha256": "f85c0d30a2afd6c05c2f24c206fd231808115e2abd704ca1b35b50314cb67c05"
+    },
+    {
+      "index": 76,
+      "file": "dagger_0076.npz",
+      "seed": 30700101,
+      "frames": 763,
+      "partition": "train",
+      "trigger_reason": "stalled",
+      "trigger_step": 350,
+      "sha256": "b68abc17c24781fbd2cd4c69a7a9f390e2f5a9711b9ce613f6bf261797cada80"
+    },
+    {
+      "index": 77,
+      "file": "dagger_0077.npz",
+      "seed": 30700102,
+      "frames": 1063,
+      "partition": "train",
+      "trigger_reason": "orbit_regressed",
+      "trigger_step": 1204,
+      "sha256": "e15eb276ec3f0123da650a286e81f428d361fd410de357abad6058e06fa7ca33"
+    },
+    {
+      "index": 78,
+      "file": "dagger_0078.npz",
+      "seed": 30700103,
+      "frames": 902,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 700,
+      "sha256": "ecbf98c44244264978414fa8302179b9f2fc7397f16f8dcf4b38b03fe4a4946e"
+    },
+    {
+      "index": 79,
+      "file": "dagger_0079.npz",
+      "seed": 30700104,
+      "frames": 2088,
+      "partition": "train",
+      "trigger_reason": "late_no_progress",
+      "trigger_step": 700,
+      "sha256": "d7cd770cc260a8023cf11ed5063f71df499d8177fd9d710ddcb142df438d2f0a"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "evaluated_episodes": 80,
+  "first": {
+    "n": 40,
+    "success": 0.625,
+    "collision": 0.3499999940395355,
+    "maximum_coverage": 0.7443939447402954,
+    "terminal_coverage": 0.720575749874115
+  },
+  "second": {
+    "n": 40,
+    "success": 0.625,
+    "collision": 0.3499999940395355,
+    "maximum_coverage": 0.7443939447402954,
+    "terminal_coverage": 0.720575749874115
+  },
+  "identical_initial_states": true,
+  "mutable_physics_tensors": true,
+  "optimizer_updates": 0,
+  "learning_protocol_changed": false,
+  "checked_beijing": "2026-11-16T16:16:21.518876+08:00"
+}

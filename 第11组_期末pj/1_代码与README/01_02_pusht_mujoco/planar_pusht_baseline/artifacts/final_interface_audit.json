@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "canonical_policy_smoke_cases": [
+    {
+      "label": "A0",
+      "checkpoint_sha256": "69aed9988490ed94e300b92f67cbf229c20d16e5659497c92298c8c794cf33c0",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "A1",
+      "checkpoint_sha256": "597d1a2519a6f25b691549e6db0c8941c7e72a9886a69d66c6e5b28db4cf67b5",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "D0",
+      "checkpoint_sha256": "5c668509e311710b03f73fbf8ca7e8986224ce09337ce5ef924326ab68f28194",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "D1",
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "D3",
+      "checkpoint_sha256": "5a41d505ca73397269f39d50c84a84501f0eaf7f223f1ec208e16325075f4514",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "D1C_last",
+      "checkpoint_sha256": "69b667aa5db4af1dcdc3c91a81e166c96712aece2223125d29405962257b112c",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    },
+    {
+      "label": "D2_last",
+      "checkpoint_sha256": "a3b29df300c354d99f9817afc43cae7e4d4005cabe6176929cf67a9e68549ca0",
+      "episodes": 2,
+      "finite_actions": true,
+      "same_initial_states_and_RGB": true
+    }
+  ],
+  "smoke_seeds": [
+    940000,
+    940001
+  ],
+  "optimizer_steps": 0,
+  "final_test_accessed": false,
+  "raw_frame_alignment_verified": true,
+  "same_initial_RGB_and_state_verified": true,
+  "device_inputs_identical": true,
+  "device_action_max_abs_error_px": 0.0,
+  "parallel_evaluations_allowed": true,
+  "device7_probe_returncode": 0,
+  "allocation": "registered two-GPU queues",
+  "H264_encoder_decode_verified": true,
+  "Wilson_boundary_and_identity_interval_checks": true,
+  "visual_inputs": "causal RGB and pusher; D3 CNN predictions only",
+  "privileged_reference": "A1 true-state ACT only; no Oracle MPC deployed",
+  "protocol_sha256": "744ac377745e318d8bf2aefb651826876ba46801a29bee05d556e63c023bf527"
+}

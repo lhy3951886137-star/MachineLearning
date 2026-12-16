@@ -1,0 +1,642 @@
+{
+  "checked_at": "2026-11-16T20:19:03.091546+08:00",
+  "sources": {
+    "releases": {
+      "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/releases",
+      "ok": true,
+      "data": []
+    },
+    "tree": {
+      "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/main?recursive=1",
+      "ok": true,
+      "data": {
+        "sha": "e1030c9395e77af033161db065e9cb30467aa400",
+        "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/e1030c9395e77af033161db065e9cb30467aa400",
+        "tree": [
+          {
+            "path": ".env",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "de9bb87e15b874fa7bd6992cf42a77b7b6e36e5c",
+            "size": 55,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/de9bb87e15b874fa7bd6992cf42a77b7b6e36e5c"
+          },
+          {
+            "path": ".gitignore",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "d37830d45819582eb56ea85d1ed54876eb3a2158",
+            "size": 157,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/d37830d45819582eb56ea85d1ed54876eb3a2158"
+          },
+          {
+            "path": ".python-version",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "c8cfe3959183f8e9a50f83f54cd723f2dc9c252d",
+            "size": 5,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/c8cfe3959183f8e9a50f83f54cd723f2dc9c252d"
+          },
+          {
+            "path": ".vscode",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "75b7340ebd622d10365a3d3abc08934e1731416d",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/75b7340ebd622d10365a3d3abc08934e1731416d"
+          },
+          {
+            "path": ".vscode/settings.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "549bbb090688424a5d247c0e00127f8b9bf7ee49",
+            "size": 256,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/549bbb090688424a5d247c0e00127f8b9bf7ee49"
+          },
+          {
+            "path": "README.md",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "db2d6d6701151662f5770a3e28c6023378bd507c",
+            "size": 6417,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/db2d6d6701151662f5770a3e28c6023378bd507c"
+          },
+          {
+            "path": "assets",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "c86dd836f5888c9984a4fac52c41e296ab89e60b",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/c86dd836f5888c9984a4fac52c41e296ab89e60b"
+          },
+          {
+            "path": "assets/bars.png",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "7faea0df77b6eac7a5d698b285bb3628d1d78f75",
+            "size": 173210,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/7faea0df77b6eac7a5d698b285bb3628d1d78f75"
+          },
+          {
+            "path": "assets/rnrdp.gif",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "c44c3f50f0b81b6c7868d7889d55f302a03669cb",
+            "size": 392492,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/c44c3f50f0b81b6c7868d7889d55f302a03669cb"
+          },
+          {
+            "path": "entrypoint.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "dfa8fb752a776a576abbdfa65da897002229a522",
+            "size": 267,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/dfa8fb752a776a576abbdfa65da897002229a522"
+          },
+          {
+            "path": "install-ms2.sh",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "fad458eba189bb3d61b1bce68634f137334c819b",
+            "size": 206,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/fad458eba189bb3d61b1bce68634f137334c819b"
+          },
+          {
+            "path": "install-ms3.sh",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "67233e0f39e7fdb54a2bc16e89c80c3050f97fc8",
+            "size": 206,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/67233e0f39e7fdb54a2bc16e89c80c3050f97fc8"
+          },
+          {
+            "path": "pyproject.toml",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "77c44ea076469b91657ba5a88b256eb8ff8122b7",
+            "size": 1112,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/77c44ea076469b91657ba5a88b256eb8ff8122b7"
+          },
+          {
+            "path": "requirements-ms2.txt",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "e13a3dca9168633ed712f9f6670a231fade856b1",
+            "size": 7918,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/e13a3dca9168633ed712f9f6670a231fade856b1"
+          },
+          {
+            "path": "requirements-ms2.txt.in",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "78d6475a30f55f0e6a408021efcb785ab2e5e7c4",
+            "size": 352,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/78d6475a30f55f0e6a408021efcb785ab2e5e7c4"
+          },
+          {
+            "path": "requirements-ms3.txt",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "f2328d5ef0245fce1c092e921a81bc2d529e244d",
+            "size": 7503,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/f2328d5ef0245fce1c092e921a81bc2d529e244d"
+          },
+          {
+            "path": "requirements-ms3.txt.in",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "6794afdbad539cfae7233320eb333bd8bdb22b9c",
+            "size": 206,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/6794afdbad539cfae7233320eb333bd8bdb22b9c"
+          },
+          {
+            "path": "rnrdp",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e645f2e62dc127656b5fbf428fd869acda72b215",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/e645f2e62dc127656b5fbf428fd869acda72b215"
+          },
+          {
+            "path": "rnrdp/bc_dp_rgbd_ms2.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "1a0e184fc296b350d83eb01ff16f6b49cb501ba9",
+            "size": 37763,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/1a0e184fc296b350d83eb01ff16f6b49cb501ba9"
+          },
+          {
+            "path": "rnrdp/bc_dp_rgbd_ms3.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "70c5194fb800fb5c04d5e54e5767408054eabe7a",
+            "size": 33342,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/70c5194fb800fb5c04d5e54e5767408054eabe7a"
+          },
+          {
+            "path": "rnrdp/bc_dp_state_ms2.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "cdc63f7292c2ae52d3b779ef3fe84895284cface",
+            "size": 25002,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/cdc63f7292c2ae52d3b779ef3fe84895284cface"
+          },
+          {
+            "path": "rnrdp/bc_dp_state_ms3.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "debe9395d6dbef7fafe092fad2db578f93617933",
+            "size": 24500,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/debe9395d6dbef7fafe092fad2db578f93617933"
+          },
+          {
+            "path": "rnrdp/bc_rnrdp_rgbd_ms2.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "4239f0d356bb90d46e50003d806bef4edbbace31",
+            "size": 41873,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/4239f0d356bb90d46e50003d806bef4edbbace31"
+          },
+          {
+            "path": "rnrdp/bc_rnrdp_rgbd_ms3.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "920b45236c3f148548b61a142e1cdf134fb3d1f9",
+            "size": 46702,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/920b45236c3f148548b61a142e1cdf134fb3d1f9"
+          },
+          {
+            "path": "rnrdp/bc_rnrdp_state_ms2.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "077f2bf1c60d24c7f23e2520a21e19c31ca4c844",
+            "size": 28114,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/077f2bf1c60d24c7f23e2520a21e19c31ca4c844"
+          },
+          {
+            "path": "rnrdp/bc_rnrdp_state_ms3.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "a68b7ab4d9d66f86fa19a747e64d580610ca9341",
+            "size": 28168,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/a68b7ab4d9d66f86fa19a747e64d580610ca9341"
+          },
+          {
+            "path": "rnrdp/nets",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "8fe455fa5aa25b2ae9fe11bb2b879fe9252c8592",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/8fe455fa5aa25b2ae9fe11bb2b879fe9252c8592"
+          },
+          {
+            "path": "rnrdp/nets/cnn",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "7dfc252345fa02b7cf275dc70e14cbc1e7ccc008",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/7dfc252345fa02b7cf275dc70e14cbc1e7ccc008"
+          },
+          {
+            "path": "rnrdp/nets/cnn/plain_conv.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "18791f99f31f881af17eb51c729dda1d52d7d5cd",
+            "size": 3320,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/18791f99f31f881af17eb51c729dda1d52d7d5cd"
+          },
+          {
+            "path": "rnrdp/nets/dp",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e2a5b51abacc9c56685824430bef2a57193aa203",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/e2a5b51abacc9c56685824430bef2a57193aa203"
+          },
+          {
+            "path": "rnrdp/nets/dp/conditional_unet1d.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "3374488221c577fbbcd42efe6e0774386123afd2",
+            "size": 8657,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/3374488221c577fbbcd42efe6e0774386123afd2"
+          },
+          {
+            "path": "rnrdp/nets/rnrdp",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "bcef18ce0fc5e8d7a7f3d5f0e2f33df99b943429",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/bcef18ce0fc5e8d7a7f3d5f0e2f33df99b943429"
+          },
+          {
+            "path": "rnrdp/nets/rnrdp/conditional_unet1d.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "2f342a479ad81dfaee9ad75547e2725247df81eb",
+            "size": 10714,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/2f342a479ad81dfaee9ad75547e2725247df81eb"
+          },
+          {
+            "path": "rnrdp/reference_table.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "1796e02a8fd2626c8604395a2d2d711984486634",
+            "size": 4263,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/1796e02a8fd2626c8604395a2d2d711984486634"
+          },
+          {
+            "path": "rnrdp/utils",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "4d622c77a87776d31b78b54ef24ef812aafc7933",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/4d622c77a87776d31b78b54ef24ef812aafc7933"
+          },
+          {
+            "path": "rnrdp/utils/common.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "db5036260180dbe57d11bcc53278cf527a9a2bc2",
+            "size": 549,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/db5036260180dbe57d11bcc53278cf527a9a2bc2"
+          },
+          {
+            "path": "rnrdp/utils/ms2_data.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "6ca110e71812e58d25164953cf74af125e79aa4c",
+            "size": 4227,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/6ca110e71812e58d25164953cf74af125e79aa4c"
+          },
+          {
+            "path": "rnrdp/utils/ms3_data.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "feaf1682e4b79b73a1b2bc4f056613e3f6c5a89c",
+            "size": 4890,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/feaf1682e4b79b73a1b2bc4f056613e3f6c5a89c"
+          },
+          {
+            "path": "rnrdp/utils/profiling.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "1d1d3908450d6282180aabb8c57c608db6ac69dd",
+            "size": 1086,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/1d1d3908450d6282180aabb8c57c608db6ac69dd"
+          },
+          {
+            "path": "rnrdp/utils/sampler.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "feee940e024f5f20a68305ee04c8abf3c777d372",
+            "size": 1252,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/feee940e024f5f20a68305ee04c8abf3c777d372"
+          },
+          {
+            "path": "rnrdp/utils/torch_utils.py",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "89840c6ac17ce4c8fcefdd4398d71f58a8cdc3c8",
+            "size": 1593,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/89840c6ac17ce4c8fcefdd4398d71f58a8cdc3c8"
+          },
+          {
+            "path": "run_docker.sh",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "5158cb0d040f9b6f84f5108b815cf870bb8f321e",
+            "size": 438,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/5158cb0d040f9b6f84f5108b815cf870bb8f321e"
+          },
+          {
+            "path": "scripts",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "3af8c318e9d13324b843d7dc8f96fd752fe86545",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/3af8c318e9d13324b843d7dc8f96fd752fe86545"
+          },
+          {
+            "path": "scripts/docker",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "a3e2741c926b0e58811e71e7c636520c6e0cbd1b",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/a3e2741c926b0e58811e71e7c636520c6e0cbd1b"
+          },
+          {
+            "path": "scripts/docker/train_rnrdp_state_ms3_rollball.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "c906aac8c202c95f79742b200a417741213a23df",
+            "size": 558,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/c906aac8c202c95f79742b200a417741213a23df"
+          },
+          {
+            "path": "scripts/download",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "0c5126c911adfdec6871ed632e632498657f231f",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/0c5126c911adfdec6871ed632e632498657f231f"
+          },
+          {
+            "path": "scripts/download/download_ms2_data.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "8cc3d404103c7bdffd87c6e81c94f7b3d6627ac5",
+            "size": 112,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/8cc3d404103c7bdffd87c6e81c94f7b3d6627ac5"
+          },
+          {
+            "path": "scripts/download/download_ms3_data.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "90f7c275e5dd692437f95205ce5f10b5feaa2db6",
+            "size": 109,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/90f7c275e5dd692437f95205ce5f10b5feaa2db6"
+          },
+          {
+            "path": "scripts/process_ms2_data.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "bd8de07bca89ef775754b49b65ed9040161d01c4",
+            "size": 2002,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/bd8de07bca89ef775754b49b65ed9040161d01c4"
+          },
+          {
+            "path": "scripts/process_ms3_data.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "59fb3aaef06d8ea4c4d0f6f1ed08e0de74049a88",
+            "size": 546,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/59fb3aaef06d8ea4c4d0f6f1ed08e0de74049a88"
+          },
+          {
+            "path": "scripts/train",
+            "mode": "040000",
+            "type": "tree",
+            "sha": "e4a40a662461c6e3a2243a58e1c39d1ccd69885e",
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/trees/e4a40a662461c6e3a2243a58e1c39d1ccd69885e"
+          },
+          {
+            "path": "scripts/train/dp_rgbd_ms2.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "cf0b514366fbfda1354e9dc02d8479b0123bc362",
+            "size": 516,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/cf0b514366fbfda1354e9dc02d8479b0123bc362"
+          },
+          {
+            "path": "scripts/train/dp_rgbd_ms3.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "924228558f91134501b607f9d11e26a41b552a15",
+            "size": 473,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/924228558f91134501b607f9d11e26a41b552a15"
+          },
+          {
+            "path": "scripts/train/dp_state_ms2.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "8802487c8a0abfdf159eff22abdf06c2cbe83568",
+            "size": 519,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/8802487c8a0abfdf159eff22abdf06c2cbe83568"
+          },
+          {
+            "path": "scripts/train/dp_state_ms3.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "0a74f773765e05bc7d766d367a99af53d3152dd4",
+            "size": 476,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/0a74f773765e05bc7d766d367a99af53d3152dd4"
+          },
+          {
+            "path": "scripts/train/rnrdp_rgbd_ms2.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "ad96f7bd00524f2644ad93a5795585b3c7409c3e",
+            "size": 648,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/ad96f7bd00524f2644ad93a5795585b3c7409c3e"
+          },
+          {
+            "path": "scripts/train/rnrdp_rgbd_ms3.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "9a7a1de95290797726aaecb13ee5b61b58f8fed2",
+            "size": 605,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/9a7a1de95290797726aaecb13ee5b61b58f8fed2"
+          },
+          {
+            "path": "scripts/train/rnrdp_state_ms2.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "b71dae0031980b1d5650e337b6e507a3192fbaf9",
+            "size": 650,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/b71dae0031980b1d5650e337b6e507a3192fbaf9"
+          },
+          {
+            "path": "scripts/train/rnrdp_state_ms3.sh",
+            "mode": "100755",
+            "type": "blob",
+            "sha": "50337f3f3b95031f16e8142b958306428f8ba531",
+            "size": 605,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/50337f3f3b95031f16e8142b958306428f8ba531"
+          },
+          {
+            "path": "uv.lock",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "e4d946cccb72f73e34ebad0d2cbccf54e8dec6ac",
+            "size": 519006,
+            "url": "https://api.github.com/repos/zhuoqun-chen/rnrdp/git/blobs/e4d946cccb72f73e34ebad0d2cbccf54e8dec6ac"
+          }
+        ],
+        "truncated": false
+      }
+    },
+    "hf_rnrdp": {
+      "url": "https://huggingface.co/api/models?search=rnrdp&limit=30",
+      "ok": true,
+      "data": [
+        {
+          "_id": "6af554439cb2c908e77065a9",
+          "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 31,
+          "tags": [
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T05:53:07.000Z",
+          "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153"
+        },
+        {
+          "_id": "6af55b8343f7e1b2bcfcc154",
+          "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 32,
+          "tags": [
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T06:24:03.000Z",
+          "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254"
+        },
+        {
+          "_id": "6af6111031c5730ba724423c",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T19:18:40.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112"
+        },
+        {
+          "_id": "6af639084547d894d4afbd8a",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T22:09:12.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505"
+        },
+        {
+          "_id": "6af78abf458566ddfc1a9826",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-13T22:10:07.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237"
+        }
+      ]
+    },
+    "hf_rnr_dp": {
+      "url": "https://huggingface.co/api/models?search=rnr-dp&limit=30",
+      "ok": true,
+      "data": [
+        {
+          "_id": "6af554439cb2c908e77065a9",
+          "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 31,
+          "tags": [
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T05:53:07.000Z",
+          "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_nofut_20261111_215153"
+        },
+        {
+          "_id": "6af55b8343f7e1b2bcfcc154",
+          "id": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 32,
+          "tags": [
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T06:24:03.000Z",
+          "modelId": "s1ghhh/SWAM_LaWAM_LIBERO_e2_rnrdp_fut_20261111_215254"
+        },
+        {
+          "_id": "6af6111031c5730ba724423c",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T19:18:40.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_sanity1200_20261112"
+        },
+        {
+          "_id": "6af639084547d894d4afbd8a",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-12T22:09:12.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_20261112_114505"
+        },
+        {
+          "_id": "6af78abf458566ddfc1a9826",
+          "id": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237",
+          "likes": 0,
+          "trendingScore": 0,
+          "private": false,
+          "downloads": 0,
+          "tags": [
+            "safetensors",
+            "region:us"
+          ],
+          "createdAt": "2026-11-13T22:10:07.000Z",
+          "modelId": "s1ghhh/SWAM_pi05_LIBERO_rnrdp_bs32_20261113_005237"
+        }
+      ]
+    },
+    "reference_table": {
+      "url": "https://raw.githubusercontent.com/zhuoqun-chen/rnrdp/main/rnrdp/reference_table.py",
+      "ok": true,
+      "data": "def get_env_prefix(env_id):\n    return env_id.split(\"-\")[0].lower()\n\n\ndef get_control_mode(env_id):\n    env_prefix = get_env_prefix(env_id)\n\n    if env_prefix == \"stackcube\":\n        control_mode = \"pd_ee_delta_pos\"\n\n    elif env_prefix == \"turnfaucet\" or env_id == \"TurnFaucet_COTPC-v0\":\n        control_mode = \"pd_ee_delta_pose\"\n\n    elif env_prefix == \"pushchair\":\n        control_mode = \"base_pd_joint_vel_arm_pd_joint_vel\"\n\n    elif env_prefix == \"pusht\":\n        control_mode = \"pd_ee_delta_pose\"\n\n    elif env_prefix == \"rollball\":\n        control_mode = \"pd_ee_delta_pos\"\n\n    else:\n        raise ValueError(f\"env_id {env_id} not supported\")\n\n    return control_mode\n\n\ndef get_demo_path(env_id, obs_mode, control_mode):\n    env_prefix = get_env_prefix(env_id)\n\n    if env_prefix == \"stackcube\":\n        demo_path = (\n            f\"data/v0/rigid_body/{env_id}/trajectory.{obs_mode}.{control_mode}.h5\"\n        )\n\n    elif env_prefix == \"turnfaucet\" or env_id == \"TurnFaucet_COTPC-v0\":\n        if obs_mode == \"state\":\n            demo_path = (\n                \"data/cotpc_demo_data/TurnFaucet/ten_faucets.state.pd_ee_delta_pose.h5\"\n            )\n        elif obs_mode == \"rgbd\":\n            demo_path = \"data/cotpc_demo_data/TurnFaucet/ten_faucets.state.pd_ee_delta_pose.rgbd.pd_ee_delta_pose_64.h5\"\n\n    elif env_prefix == \"pushchair\":\n        demo_path = (\n            f\"data/cotpc_demo_data/PushChair/trajectory.{obs_mode}.{control_mode}.h5\"\n        )\n\n    elif env_prefix == \"pusht\":\n        demo_path = f\"data/{env_id}/rl/trajectory.{obs_mode}.{control_mode}.cpu.h5\"\n\n    elif env_prefix == \"rollball\":\n        demo_path = f\"data/{env_id}/rl/trajectory.{obs_mode}.{control_mode}.cpu.h5\"\n\n    return demo_path\n\n\ndef get_script(ms_version, algo, obs_mode):\n    assert algo in [\"dp\", \"rnrdp\"]\n    assert obs_mode in [\"state\", \"rgbd\"]\n\n    if ms_version == 2:\n        if algo == \"dp\":\n            if obs_mode == \"state\":\n                script = \"bc_dp_state_ms2.py\"\n            elif obs_mode == \"rgbd\":\n                script = \"bc_dp_rgbd_ms2.py\"\n        elif algo == \"rnrdp\":\n            if obs_mode == \"state\":\n                script = \"bc_rnrdp_state_ms2.py\"\n            elif obs_mode == \"rgbd\":\n                script = \"bc_rnrdp_rgbd_ms2.py\"\n    elif ms_version == 3:\n        if algo == \"dp\":\n            if obs_mode == \"state\":\n                script = \"bc_dp_state_ms3.py\"\n            elif obs_mode == \"rgbd\":\n                script = \"bc_dp_rgbd_ms3.py\"\n        elif algo == \"rnrdp\":\n            if obs_mode == \"state\":\n                script = \"bc_rnrdp_state_ms3.py\"\n            elif obs_mode == \"rgbd\":\n                script = \"bc_rnrdp_rgbd_ms3.py\"\n\n    return f\"rnrdp/{script}\"\n\n\ndef append_obj_ids(cmd, env_id, mode):\n    env_prefix = get_env_prefix(env_id)\n    if \"faucet\" not in env_prefix and \"chair\" not in env_prefix:\n        assert mode is None\n        return cmd\n    assert env_prefix in [\"turnfaucet\", \"pushchair\"] or env_id == \"TurnFaucet_COTPC-v0\"\n    assert mode in [\"with_object_generalization\", \"without_object_generalization\"]\n    if env_prefix == \"turnfaucet\" or env_id == \"TurnFaucet_COTPC-v0\":\n        if mode == \"with_object_generalization\":\n            obj_ids = [\n                5014,\n                5037,\n                5053,\n                5062,\n            ]\n        elif mode == \"without_object_generalization\":\n            obj_ids = [\n                # 5014,\n                # 5037,\n                # 5053,\n                # 5062,\n                5002,\n                5021,\n                5023,\n                5028,\n                5029,\n                5045,\n                5047,\n                5051,\n                5056,\n                5063,\n            ]\n    elif env_prefix == \"pushchair\":\n        if mode == \"with_object_generalization\":\n            obj_ids = [\n                3003,\n                3013,\n                3020,\n            ]\n        elif mode == \"without_object_generalization\":\n            obj_ids = [\n                # 3003,\n                # 3013,\n                # 3020,\n                3022,\n                3027,\n                3030,\n                3070,\n                3076,\n            ]\n\n    append = f\" --obj-ids {' '.join(map(str, obj_ids))} \"\n    return cmd + append\n"
+    }
+  }
+}

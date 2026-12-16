@@ -1,0 +1,737 @@
+{
+  "status": "needs_attention",
+  "n": 100,
+  "success_at_end": 0.0,
+  "success_once": 0.0,
+  "mean_maximum_coverage": 0.2990909097716212,
+  "mean_final_coverage": 0.2178303037583828,
+  "seconds": 23.325334548950195,
+  "official_checkpoint_sha256": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+  "environment": "unmodified ManiSkill PushT-v1 / panda_stick / pd_ee_delta_pos",
+  "no_obstacles": true,
+  "not_the_obstacle_comparison": true,
+  "versions": {
+    "mani-skill": "3.0.1",
+    "sapien": "3.0.3",
+    "torch": "2.6.0",
+    "gymnasium": "0.29.1"
+  },
+  "device": {
+    "torch_uuid": "989993aa-ac9e-9cf6-376e-dc9680ad2bea",
+    "sim_device": "cuda:0",
+    "render_device": "cuda:0",
+    "device": "cuda:0",
+    "physical_gpu": 2,
+    "runtime": {
+      "sapien_cuda_id": 0,
+      "sapien_pci": "0000:40:00.0",
+      "sapien_name": "NVIDIA GeForce RTX 4080 SUPER",
+      "physx_version": "105.1-physx-5.3.1.patch0",
+      "physx_library_sha256": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706"
+    }
+  },
+  "gpu": "2, GPU-989993aa-ac9e-9cf6-376e-dc9680ad2bea, 00000000:40:00.0, 12173, 20067, 20",
+  "results": [
+    {
+      "seed": 2300000,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.15030303597450256,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300001,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.774545431137085,
+      "final_coverage": 0.16969697177410126
+    },
+    {
+      "seed": 2300002,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.31272727251052856,
+      "final_coverage": 0.2969697117805481
+    },
+    {
+      "seed": 2300003,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300004,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.16969697177410126,
+      "final_coverage": 0.16484849154949188
+    },
+    {
+      "seed": 2300005,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.49454545974731445,
+      "final_coverage": 0.37454545497894287
+    },
+    {
+      "seed": 2300006,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.27878788113594055,
+      "final_coverage": 0.1818181872367859
+    },
+    {
+      "seed": 2300007,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.23636363446712494,
+      "final_coverage": 0.23636363446712494
+    },
+    {
+      "seed": 2300008,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3612121343612671,
+      "final_coverage": 0.3612121343612671
+    },
+    {
+      "seed": 2300009,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.33818182349205017,
+      "final_coverage": 0.3333333432674408
+    },
+    {
+      "seed": 2300010,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3369697034358978,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300011,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3199999928474426,
+      "final_coverage": 0.3199999928474426
+    },
+    {
+      "seed": 2300012,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3309091031551361,
+      "final_coverage": 0.20606060326099396
+    },
+    {
+      "seed": 2300013,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.32969698309898376,
+      "final_coverage": 0.32969698309898376
+    },
+    {
+      "seed": 2300014,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.15757575631141663,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300015,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1963636428117752,
+      "final_coverage": 0.1963636428117752
+    },
+    {
+      "seed": 2300016,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4678787887096405,
+      "final_coverage": 0.2715151607990265
+    },
+    {
+      "seed": 2300017,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.521212100982666,
+      "final_coverage": 0.4509090781211853
+    },
+    {
+      "seed": 2300018,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.25575757026672363,
+      "final_coverage": 0.25575757026672363
+    },
+    {
+      "seed": 2300019,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.22303029894828796,
+      "final_coverage": 0.2072727233171463
+    },
+    {
+      "seed": 2300020,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.23030303418636322,
+      "final_coverage": 0.23030303418636322
+    },
+    {
+      "seed": 2300021,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.2993939518928528,
+      "final_coverage": 0.2993939518928528
+    },
+    {
+      "seed": 2300022,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.08969696611166,
+      "final_coverage": 0.05454545468091965
+    },
+    {
+      "seed": 2300023,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.17696969211101532,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300024,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.22303029894828796,
+      "final_coverage": 0.145454540848732
+    },
+    {
+      "seed": 2300025,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1684848517179489,
+      "final_coverage": 0.11999999731779099
+    },
+    {
+      "seed": 2300026,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.04848484694957733,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300027,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.2048484832048416,
+      "final_coverage": 0.17212121188640594
+    },
+    {
+      "seed": 2300028,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.2351515144109726,
+      "final_coverage": 0.2351515144109726
+    },
+    {
+      "seed": 2300029,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.36606061458587646,
+      "final_coverage": 0.355151504278183
+    },
+    {
+      "seed": 2300030,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300031,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4593939483165741,
+      "final_coverage": 0.4593939483165741
+    },
+    {
+      "seed": 2300032,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.09696969389915466,
+      "final_coverage": 0.09696969389915466
+    },
+    {
+      "seed": 2300033,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.7515151500701904,
+      "final_coverage": 0.6666666865348816
+    },
+    {
+      "seed": 2300034,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3393939435482025,
+      "final_coverage": 0.3393939435482025
+    },
+    {
+      "seed": 2300035,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1369697004556656,
+      "final_coverage": 0.1369697004556656
+    },
+    {
+      "seed": 2300036,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.14909091591835022,
+      "final_coverage": 0.13090908527374268
+    },
+    {
+      "seed": 2300037,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.18424242734909058,
+      "final_coverage": 0.18424242734909058
+    },
+    {
+      "seed": 2300038,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1369697004556656,
+      "final_coverage": 0.1369697004556656
+    },
+    {
+      "seed": 2300039,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.26181817054748535,
+      "final_coverage": 0.26181817054748535
+    },
+    {
+      "seed": 2300040,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.294545441865921,
+      "final_coverage": 0.1430303007364273
+    },
+    {
+      "seed": 2300041,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.6872727274894714,
+      "final_coverage": 0.1599999964237213
+    },
+    {
+      "seed": 2300042,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4230303168296814,
+      "final_coverage": 0.4084848463535309
+    },
+    {
+      "seed": 2300043,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300044,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3466666638851166,
+      "final_coverage": 0.30909091234207153
+    },
+    {
+      "seed": 2300045,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.44969695806503296,
+      "final_coverage": 0.29212120175361633
+    },
+    {
+      "seed": 2300046,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.23757575452327728,
+      "final_coverage": 0.23757575452327728
+    },
+    {
+      "seed": 2300047,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.18424242734909058,
+      "final_coverage": 0.18424242734909058
+    },
+    {
+      "seed": 2300048,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.0,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300049,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.45818182826042175,
+      "final_coverage": 0.07393939048051834
+    },
+    {
+      "seed": 2300050,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.14787878096103668,
+      "final_coverage": 0.14787878096103668
+    },
+    {
+      "seed": 2300051,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.32606059312820435,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300052,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.22909091413021088,
+      "final_coverage": 0.22909091413021088
+    },
+    {
+      "seed": 2300053,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.20606060326099396,
+      "final_coverage": 0.20606060326099396
+    },
+    {
+      "seed": 2300054,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.6327272653579712,
+      "final_coverage": 0.17818181216716766
+    },
+    {
+      "seed": 2300055,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3115151524543762,
+      "final_coverage": 0.3115151524543762
+    },
+    {
+      "seed": 2300056,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1963636428117752,
+      "final_coverage": 0.1963636428117752
+    },
+    {
+      "seed": 2300057,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.6836363673210144,
+      "final_coverage": 0.6836363673210144
+    },
+    {
+      "seed": 2300058,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3139393925666809,
+      "final_coverage": 0.3115151524543762
+    },
+    {
+      "seed": 2300059,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.5406060814857483,
+      "final_coverage": 0.5406060814857483
+    },
+    {
+      "seed": 2300060,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.29575756192207336,
+      "final_coverage": 0.2860606014728546
+    },
+    {
+      "seed": 2300061,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.27272728085517883,
+      "final_coverage": 0.2351515144109726
+    },
+    {
+      "seed": 2300062,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.32363635301589966,
+      "final_coverage": 0.30909091234207153
+    },
+    {
+      "seed": 2300063,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4169696867465973,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300064,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3696969747543335,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300065,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.6569697260856628,
+      "final_coverage": 0.2824242413043976
+    },
+    {
+      "seed": 2300066,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1066666692495346,
+      "final_coverage": 0.05575757473707199
+    },
+    {
+      "seed": 2300067,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.1175757572054863,
+      "final_coverage": 0.03393939509987831
+    },
+    {
+      "seed": 2300068,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.31757575273513794,
+      "final_coverage": 0.14666666090488434
+    },
+    {
+      "seed": 2300069,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.5042424201965332,
+      "final_coverage": 0.5042424201965332
+    },
+    {
+      "seed": 2300070,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3842424154281616,
+      "final_coverage": 0.23393939435482025
+    },
+    {
+      "seed": 2300071,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.31515151262283325,
+      "final_coverage": 0.31515151262283325
+    },
+    {
+      "seed": 2300072,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.44727271795272827,
+      "final_coverage": 0.2884848415851593
+    },
+    {
+      "seed": 2300073,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.13818182051181793,
+      "final_coverage": 0.1369697004556656
+    },
+    {
+      "seed": 2300074,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.14666666090488434,
+      "final_coverage": 0.14666666090488434
+    },
+    {
+      "seed": 2300075,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.32363635301589966,
+      "final_coverage": 0.28969696164131165
+    },
+    {
+      "seed": 2300076,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.324848473072052,
+      "final_coverage": 0.08363636583089828
+    },
+    {
+      "seed": 2300077,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.36848485469818115,
+      "final_coverage": 0.36848485469818115
+    },
+    {
+      "seed": 2300078,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3393939435482025,
+      "final_coverage": 0.3393939435482025
+    },
+    {
+      "seed": 2300079,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.39636364579200745,
+      "final_coverage": 0.39636364579200745
+    },
+    {
+      "seed": 2300080,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.2751515209674835,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300081,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3927272856235504,
+      "final_coverage": 0.3927272856235504
+    },
+    {
+      "seed": 2300082,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.036363635212183,
+      "final_coverage": 0.036363635212183
+    },
+    {
+      "seed": 2300083,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.14181818068027496,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300084,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.48606061935424805,
+      "final_coverage": 0.39151516556739807
+    },
+    {
+      "seed": 2300085,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.30424243211746216,
+      "final_coverage": 0.30424243211746216
+    },
+    {
+      "seed": 2300086,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.42787879705429077,
+      "final_coverage": 0.30909091234207153
+    },
+    {
+      "seed": 2300087,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.32969698309898376,
+      "final_coverage": 0.31757575273513794
+    },
+    {
+      "seed": 2300088,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.3199999928474426,
+      "final_coverage": 0.3199999928474426
+    },
+    {
+      "seed": 2300089,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4424242377281189,
+      "final_coverage": 0.26787880063056946
+    },
+    {
+      "seed": 2300090,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.145454540848732,
+      "final_coverage": 0.1430303007364273
+    },
+    {
+      "seed": 2300091,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.23393939435482025,
+      "final_coverage": 0.23393939435482025
+    },
+    {
+      "seed": 2300092,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.4533333480358124,
+      "final_coverage": 0.3757575750350952
+    },
+    {
+      "seed": 2300093,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.21696969866752625,
+      "final_coverage": 0.21696969866752625
+    },
+    {
+      "seed": 2300094,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.34909090399742126,
+      "final_coverage": 0.28727272152900696
+    },
+    {
+      "seed": 2300095,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.081212118268013,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300096,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.5042424201965332,
+      "final_coverage": 0.44727271795272827
+    },
+    {
+      "seed": 2300097,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.06666667014360428,
+      "final_coverage": 0.0
+    },
+    {
+      "seed": 2300098,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.29212120175361633,
+      "final_coverage": 0.29212120175361633
+    },
+    {
+      "seed": 2300099,
+      "success_once": 0,
+      "success_at_end": 0,
+      "maximum_coverage": 0.36000001430511475,
+      "final_coverage": 0.0
+    }
+  ],
+  "completed_beijing": "2026-11-16T15:23:45.263027+08:00"
+}

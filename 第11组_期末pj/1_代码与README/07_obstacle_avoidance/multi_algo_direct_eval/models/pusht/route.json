@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "method": "peg_uact_fm_preonly_route_v1",
+  "posthoc_diagnostic": true,
+  "selection": "fully_offline_one_standard_error_no_default_c",
+  "router_checkpoint": {
+    "path": "models/pusht/heads.pt",
+    "sha256": "22f7276cbfcac6f5e172388bbf1332da308e380d11822743a5cd9d0d181892bc"
+  },
+  "flow_checkpoint": {
+    "path": "models/pusht/flow.pt",
+    "sha256": "d34bcbbec246f9cf689e9ccea7c1c2768660d6f9b0ef5ffc6a2d56a4834ca267"
+  },
+  "feature_cache": {
+    "path": "artifacts/paper500_joint_pusht_fully_learned_router_v3_sequence_s1_features.pt",
+    "sha256": "fc6dfb39078277c7a72d244cfefebed38d56f86381d8415f16fd1b4bbce9f3cf"
+  },
+  "cache": {
+    "path": "artifacts/paper500_joint_pusht_uact25_fm25_joint50_cache_s1.pt",
+    "sha256": "e93ac990064ca60e7d3f9725fbb0f26dcf7be3c4336d6ee89013db7127d8be4f"
+  },
+  "choices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "costs": [
+    0.0,
+    0.3333333333333333,
+    0.6666666666666666,
+    1.0
+  ],
+  "beta": 1.5,
+  "compute_price": 0.2251458909439778,
+  "transition_probability": [
+    [
+      0.4084507042253521,
+      0.09859154929577464,
+      0.1056338028169014,
+      0.3873239436619718
+    ],
+    [
+      0.008579088471849867,
+      0.2672922252010724,
+      0.2849865951742627,
+      0.439142091152815
+    ],
+    [
+      0.001454464085925263,
+      0.13257999552472588,
+      0.3340792123517565,
+      0.5318863280375923
+    ],
+    [
+      0.0016332421756305073,
+      0.06365846247341234,
+      0.18550592525068368,
+      0.7492023701002735
+    ]
+  ],
+  "transition_strength": 0.1,
+  "transition_horizon_semantics": {
+    "0": 2,
+    "1": 8,
+    "2": 8,
+    "3": 8
+  },
+  "selection_rule": {
+    "description": "lowest mean C statistically within one paired standard error of the best calibration objective",
+    "objective": "best_c_error",
+    "beta_grid": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "transition_strength_grid": [
+      0.0,
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "compute_price_points": 31,
+    "calibration_best": {
+      "beta": 1.5,
+      "compute_price": 0.2251458909439778,
+      "transition_strength": 0.25,
+      "mean_trajectory_loss": 0.10933570477514692,
+      "mean_oracle_trajectory_loss": 0.08799382449431313,
+      "mean_regret": 0.0213418802808338,
+      "mean_c": 2.996733333333333,
+      "best_c_accuracy": 0.5193026151930261,
+      "mean_trajectory_best_c_error": 0.48594417211328983,
+      "c_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 16,
+        "3": 4802
+      },
+      "c_fraction": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0033208800332088003,
+        "3": 0.9966791199667911
+      },
+      "paired_excess_vs_best": 0.0,
+      "paired_one_standard_error": 0.0,
+      "within_one_standard_error": true
+    },
+    "selected": {
+      "beta": 1.5,
+      "compute_price": 0.2251458909439778,
+      "transition_strength": 0.1,
+      "mean_trajectory_loss": 0.10933957542051873,
+      "mean_oracle_trajectory_loss": 0.08799382449431313,
+      "mean_regret": 0.0213457509262056,
+      "mean_c": 2.9887960784313723,
+      "best_c_accuracy": 0.5180572851805728,
+      "mean_trajectory_best_c_error": 0.48695201525054466,
+      "c_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 48,
+        "3": 4770
+      },
+      "c_fraction": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.009962640099626401,
+        "3": 0.9900373599003736
+      },
+      "paired_excess_vs_best": 0.0010078431372549023,
+      "paired_one_standard_error": 0.0016204912486498838,
+      "within_one_standard_error": true
+    },
+    "feasible_candidate_count": 69
+  },
+  "offline_metrics": {
+    "calibration": {
+      "mean_trajectory_loss": 0.10933957542051873,
+      "mean_oracle_trajectory_loss": 0.08799382449431313,
+      "mean_regret": 0.0213457509262056,
+      "mean_c": 2.9887960784313723,
+      "best_c_accuracy": 0.5180572851805728,
+      "mean_trajectory_best_c_error": 0.48695201525054466,
+      "c_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 48,
+        "3": 4770
+      },
+      "c_fraction": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.009962640099626401,
+        "3": 0.9900373599003736
+      }
+    },
+    "test": {
+      "mean_trajectory_loss": 0.04738171199675006,
+      "mean_oracle_trajectory_loss": 0.04001101052887322,
+      "mean_regret": 0.007370701467876837,
+      "mean_c": 2.9944000000000006,
+      "best_c_accuracy": 0.5273944805194806,
+      "mean_trajectory_best_c_error": 0.47438655109009725,
+      "c_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 28,
+        "3": 4900
+      },
+      "c_fraction": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.005681818181818182,
+        "3": 0.9943181818181818
+      }
+    }
+  }
+}

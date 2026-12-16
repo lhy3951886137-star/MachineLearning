@@ -1,0 +1,37 @@
+{
+  "label": "D3_predicted_keypoint_dp_s42",
+  "seed": 42,
+  "epochs": 3050,
+  "batch_size": 64,
+  "horizon": 16,
+  "n_obs_steps": 2,
+  "n_action_steps": 8,
+  "first_action_index": 1,
+  "ddpm_steps": 100,
+  "down_dims": [
+    512,
+    1024,
+    2048
+  ],
+  "kernel_size": 5,
+  "diffusion_step_embed_dim": 128,
+  "optimizer": "AdamW betas .95,.999 wd1e-6",
+  "lr": 0.0001,
+  "warmup_steps": 500,
+  "ema_power": 0.75,
+  "conditioning": "two frozen CNN-predicted nine-keypoint sets + two pusher positions; no truth keypoints/pose/velocity",
+  "normalization": "limits fitted on train164 predicted features and original absolute actions only",
+  "padding_loss": "mask both future padding and pre-episode repeated action; D1 original loss remains unchanged",
+  "comparison_caveat": "D3 is a geometry baseline, not an isolated representation-only causal comparison because padding is masked",
+  "rollout_every_epochs": 50,
+  "checkpoint_selection": "highest development840000 mean maximum coverage",
+  "development_gate": {
+    "success_min": 0.5,
+    "mean_max_coverage_min": 0.8
+  },
+  "total_steps": 930250,
+  "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+  "source_manifest_sha256": "32d41a83f05a1098ba5e55f25ed68dedcae86c5563360d88865f8d167866e59a",
+  "train_windows": 19470,
+  "validation_windows": 2669
+}

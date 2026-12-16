@@ -1,0 +1,9 @@
+{
+  "episodes": 285,
+  "supervised_steps": 27547,
+  "raw_actions": "trajectory.npz/actions: temporary expert IK waypoint XYZ + phase; osc_actions are real 7D OSC commands",
+  "training_actions": "training_macro_labels.npz/actions: ACT task macro target, body XY before the control interval for phase0/1; nominal heights .865/.818",
+  "disturbance_labels_masked": true,
+  "future_chunks_cannot_cross_disturbances": true,
+  "student_input": "RGB + 16D robot/phase state + target color ID, no body pose or perturbation flag"
+}

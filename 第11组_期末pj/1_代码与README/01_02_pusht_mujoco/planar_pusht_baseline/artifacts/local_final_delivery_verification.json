@@ -1,0 +1,20 @@
+{
+  "checked_beijing": "2026-11-07T18:25:09.612165+08:00",
+  "status": "PASS",
+  "registered_training_complete": 5,
+  "canonical_episodes_checked": 350,
+  "policy_point_estimates_and_intervals_recomputed": true,
+  "all_paired_intervals_recomputed": true,
+  "final_protocol_and_frozen_source_SHA_verified": true,
+  "archive_sha256": "55ea128f215aece3ed79a004512cd1a44f7ae8a56da4e6438f7e9bb57227d277",
+  "videos_verified_and_extracted": 174,
+  "failure_videos": 169,
+  "paired_videos": 5,
+  "raw_frame_alignment_verification": "server final_statistics audit retained; original raw frames remain on catlab",
+  "report": "C:\\Users\\LHY\\Desktop\\推T训练\\round4_dp_20261104\\FINAL_REPORT.md",
+  "video_root": "C:\\Users\\LHY\\Desktop\\推T训练\\round4_dp_20261104\\final\\videos",
+  "video_decode_verified_on_server": true,
+  "videos_first_and_last_frames_decoded": 174,
+  "automation_deleted": true,
+  "automation_id": "pusht-diffusion"
+}

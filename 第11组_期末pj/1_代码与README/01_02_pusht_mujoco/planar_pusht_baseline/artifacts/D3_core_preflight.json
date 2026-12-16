@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "optimizer_steps": 0,
+  "random_untrained_models": true,
+  "truth_keypoint_features": false,
+  "finite_loss_and_gradients": true,
+  "action_shape": [
+    2,
+    8,
+    2
+  ],
+  "first_action_index": 1,
+  "ddpm_steps": 100,
+  "parameter_count": 248874246,
+  "physical_gpu": 4,
+  "final_test_used": false
+}

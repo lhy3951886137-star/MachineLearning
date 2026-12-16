@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "environments": 128,
+  "control_steps": 32,
+  "seconds": 2.2812490463256836,
+  "transitions_per_second": 1795.5075999252529,
+  "remaining_memory_MiB": 12636,
+  "before": "2, GPU-989993aa-ac9e-9cf6-376e-dc9680ad2bea, 00000000:40:00.0, 18667, 13574, 22",
+  "after": "2, GPU-989993aa-ac9e-9cf6-376e-dc9680ad2bea, 00000000:40:00.0, 19605, 12636, 82",
+  "optimizer_updates": 0,
+  "checked_beijing": "2026-11-16T15:34:57.837449+08:00"
+}

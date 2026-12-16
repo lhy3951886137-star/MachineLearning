@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "iterations": 100000,
+  "selection_iteration": 90000,
+  "best_native_success_rate": 0.55,
+  "best_native_mean_maximum_coverage": 0.7601454551517963,
+  "best_checkpoint": "models/rnrdp_best.pt",
+  "best_checkpoint_sha256": "c3f1aa99fd941eaf65c86da9ef1c6df2c00504584620280a54c7395463901541",
+  "elapsed_seconds": 5994.718876558007,
+  "optimizer_updates": 100000,
+  "training_trajectories": 714,
+  "training_transitions": 70639,
+  "source_hashes_unchanged": true,
+  "training_protocol_sha256": "705ff29d35e76d91527023798904255217c3647eb732cb207bf9dbdcffe12094",
+  "stop_reason": "predeclared_maximum_budget",
+  "validation_target_test_seeds_disjoint": true
+}

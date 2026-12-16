@@ -1,0 +1,27 @@
+{
+  "description": "Official reward-trained PPO; no demonstration-initialization claim",
+  "episodes": 2,
+  "successes": 1,
+  "success_rate": 0.5,
+  "success_wilson95": [
+    0.09453120573423074,
+    0.9054687942657693
+  ],
+  "collision_rate": 0.0,
+  "collision_wilson95": [
+    0.0,
+    0.6576197724933469
+  ],
+  "timeout_rate": 0.5,
+  "mean_maximum_coverage": 0.7854545712471008,
+  "mean_final_coverage": 0.5751515328884125,
+  "batch_statistics": [
+    {
+      "wall_seconds": 1.5873752810293809,
+      "inference_batch_mean_ms": 0.3514391792123206,
+      "inference_batch_p95_ms": 0.3774719662032987,
+      "episodes": 2,
+      "max_memory_allocated_bytes": 89249792
+    }
+  ]
+}

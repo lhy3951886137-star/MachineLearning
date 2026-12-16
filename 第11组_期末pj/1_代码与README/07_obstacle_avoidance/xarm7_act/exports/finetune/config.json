@@ -1,0 +1,45 @@
+{
+  "format": "This project Actor state_dict in safetensors; not an unchanged2D LeRobot policy",
+  "actor_module": "actor.Actor",
+  "state_dimension": 17,
+  "state_order": [
+    "q1",
+    "q2",
+    "q3",
+    "q4",
+    "q5",
+    "q6",
+    "q7",
+    "dq1",
+    "dq2",
+    "dq3",
+    "dq4",
+    "dq5",
+    "dq6",
+    "dq7",
+    "goal_x",
+    "goal_y",
+    "goal_z"
+  ],
+  "image_order": [
+    "front",
+    "side"
+  ],
+  "image_shape_per_view": [
+    3,
+    128,
+    128
+  ],
+  "actor_image_input": "RGB uint8 0..255; this Actor normalizes internally",
+  "action_dimension": 7,
+  "action": "absolute7-joint actuator targets in radians",
+  "prediction_chunk": 50,
+  "execute_prefix": 5,
+  "control_hz": 20,
+  "max_target_delta_per_control_step_rad": 0.06,
+  "checkpoint_sha256": "a941476073ca850b83b2e0a65c07418b2a62ec0b3d4fba1e8ce9386bda66b644",
+  "selected_step": 500,
+  "normalization": "all buffers embedded in safetensors",
+  "implementation": "Use the pinned actor.py and vendor/lerobot/modeling_act.py supplied with this experiment",
+  "inference_prior": "latent0, model.eval"
+}

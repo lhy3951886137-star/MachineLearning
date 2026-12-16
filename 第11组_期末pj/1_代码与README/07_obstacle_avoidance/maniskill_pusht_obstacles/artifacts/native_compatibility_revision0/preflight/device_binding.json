@@ -1,0 +1,14 @@
+{
+  "torch_uuid": "989993aa-ac9e-9cf6-376e-dc9680ad2bea",
+  "sim_device": "cuda:0",
+  "render_device": "cuda:0",
+  "device": "cuda:0",
+  "physical_gpu": 2,
+  "runtime": {
+    "sapien_cuda_id": 0,
+    "sapien_pci": "0000:40:00.0",
+    "sapien_name": "NVIDIA GeForce RTX 4080 SUPER",
+    "physx_version": "105.1-physx-5.3.1.patch0",
+    "physx_library_sha256": "4c582a16509a71faf5592fe9708586dfcc7ab61ae932eabc1ddd81f290818706"
+  }
+}

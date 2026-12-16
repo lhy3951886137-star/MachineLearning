@@ -1,0 +1,8 @@
+{
+  "seed": 1200150,
+  "split": "obstacle_train",
+  "accepted": false,
+  "reason": "teacher_or_layout_rejected",
+  "error": "AssertionError(('Expert path exceeds episode budget', 220))",
+  "steps": 0
+}

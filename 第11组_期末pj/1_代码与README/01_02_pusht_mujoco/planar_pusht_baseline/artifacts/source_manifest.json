@@ -1,0 +1,14 @@
+{
+  "dp_data.py": "a50c624cb0d98b4cc28f8b4f475baeff4a54299ef260b8f50aa6a2466fb0a6d6",
+  "register.py": "2a4abbde48c06fdbded9b8f75b27e96977daf089a89699b52ca76951a47c8152",
+  "evaluate_dp.py": "547a5d82abfe03ffea5bc136c4a2cd8c737228b8690a335625a1524c51b8157d",
+  "dp_common.py": "d88fe8015a1049fb64dec72feea9a7e8d77599311411e332b065fc1d89d76a99",
+  "monitor_round4.py": "10edcbe2c0e97a2ec85d3e74d214eec12d29dd59747d7d12c84841eea638e93b",
+  "train_rgb_dp.py": "930e3402c130bdd1ae2e7bbb89c25b097c0b80dc8639b714983b179561dfd50f",
+  "fetch_checkpoint.py": "cad213bf49ec8638ecbcaa72e6bca701f6de9d3783b953c24e4739f219355e44",
+  "audit_interface.py": "665583a55c5ba4cd6392924947dc6ab313c7f257e0b11ae612d5d7a00c5033fb",
+  "prepare_near_goal.py": "1696c870708c3584d3909f62ed1b57e1528730fc8aa5d983cdd6532c62837f35",
+  "run_round4.py": "0dcb79a3af80c4bb5ead9a94ddf3afe14425c3636a5183fab37df3f5f4a43f90",
+  "bootstrap.py": "d96ded8747a2db8a203d385a37c149d995cff2a3edca53c7e714970b036e2839",
+  "report_round4.py": "cb2cedcd402b2a505d378e3639fdeafc391d70b91f235b9bbf78367ef11d7f0c"
+}

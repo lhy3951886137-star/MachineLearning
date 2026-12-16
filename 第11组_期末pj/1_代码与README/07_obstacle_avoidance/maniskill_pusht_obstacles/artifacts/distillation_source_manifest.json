@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "0463f8b4f91c63b4c460c446c898ae0a2ecbf7d3c5534c3a40e4679badf8baa7",
+  "files": {
+    "state_act.py": "0807405bdad27aa0bdca13256d130cc81a4881bf4ceb29f91946460226eac511",
+    "dataset.py": "15f01f097757d5f474561729ec0f7046373ddd8958a75e2231d4f4caf60c4196",
+    "data_rollout.py": "4cff06009ea5d8a4b48ef2300b7aaef3281043b5ec0c01859a81c689a37d74e6",
+    "collect_teacher.py": "a3b3b5afb13f3ac76b8342599311894b0bfe6535d9f41161d19969a2bef54f78",
+    "train_act.py": "7a5a3b539e461cad682ff678481553f64be4494e499613def94f0e8d923f0ed9",
+    "audit_act.py": "f17bf2c26164801d7357339b5065946954e473d3373a34fd5b6b85fd189c5749",
+    "vendor/nonofficial_act/model.safetensors": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930",
+    "vendor/maniskill_official/examples/baselines/act/act/detr/transformer.py": "5bc6700b6be400e7c974592ffc8a2b92d1f6f2cf4831198f7cb8f1de4a59bd4c",
+    "vendor/maniskill_official/examples/baselines/act/act/detr/detr_vae.py": "ed8b83c498172c486594c58f5e078dd4392de8983685ee87a99166825a468b37"
+  },
+  "registered_beijing": "2026-11-16T16:20:59.316434+08:00"
+}

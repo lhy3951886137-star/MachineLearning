@@ -1,0 +1,34 @@
+{
+  "accepted": true,
+  "observed": {
+    "n": 50,
+    "success": 0.5,
+    "max_coverage": 0.8310613380747689,
+    "final_coverage": 0.7503362511083753,
+    "final_translation_px": 31.174189840334613,
+    "final_rotation_deg": 27.105025574549515,
+    "inference_calls": 31.64,
+    "inference_latency_ms": 1233.6786737277196,
+    "pusher_direction_reversals": 3.56,
+    "action_total_variation_px": 2365.354720983106,
+    "coverage_cumulative_decline": 0.49973453271306945,
+    "block_angular_velocity_total_variation_rad_s": 8.685566414948111,
+    "pusher_path_length_px": 2098.3150661834366,
+    "reversals_per100steps": 1.373300566751694,
+    "action_TV_per100steps_px": 943.1983205669366,
+    "coverage_decline_per100steps": 0.18836028648133907,
+    "angular_velocity_TV_per100steps": 3.378415228003858,
+    "angular_velocity_rms_rad_s": 0.2256354299588088,
+    "high_coverage_steps": 41.52,
+    "steps": 249.74,
+    "initial_coverage_verified": 1.0,
+    "physics_angular_velocity_TV_rad_s": 10.124140923424255
+  },
+  "thresholds": {
+    "success_min": 0.5,
+    "mean_max_coverage_min": 0.8,
+    "interface_audit": "PASS"
+  },
+  "interface_audit": "PASS",
+  "final_test_used": false
+}

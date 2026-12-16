@@ -1,0 +1,16 @@
+{
+  "n": 50,
+  "success": 0.0,
+  "collision": 0.5,
+  "obstacle_collision": 0.5,
+  "self_collision": 0.0,
+  "final_position_error_m": 0.23068724133862253,
+  "minimum_position_error_m": 0.19263484347236118,
+  "minimum_obstacle_clearance_m": 0.01080165858349925,
+  "steps": 148.16,
+  "tcp_path_length_m": 0.685681624178446,
+  "joint_command_TV_rad": 2.2492798679834025,
+  "mean_inference_ms": 14.172666872719855,
+  "p95_inference_ms": 14.688009095785674,
+  "wall_seconds": 1.5680109691619872
+}

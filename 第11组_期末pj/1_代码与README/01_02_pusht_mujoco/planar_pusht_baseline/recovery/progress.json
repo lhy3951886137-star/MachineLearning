@@ -1,0 +1,15 @@
+{
+  "parent_rollouts_completed": 100,
+  "parent_rollouts_total": 100,
+  "eligible_parents": 84,
+  "expert_branches_completed": 84,
+  "successful_recoveries": 82,
+  "expert_steps": 3109,
+  "current_partition": "quality",
+  "expert_beta": 1.0,
+  "DAgger_iteration": null,
+  "elapsed_seconds": 2465.305314064026,
+  "updated_unix": 1794026254.9013445,
+  "training_started": false,
+  "final_test_used": false
+}

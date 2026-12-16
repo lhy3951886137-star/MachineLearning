@@ -1,0 +1,10 @@
+{
+  "status": "registered",
+  "source_manifests": [
+    "artifacts/rl_source_manifest.json",
+    "artifacts/distillation_source_manifest.json"
+  ],
+  "protocol_sha256": "0463f8b4f91c63b4c460c446c898ae0a2ecbf7d3c5534c3a40e4679badf8baa7",
+  "required_before_execution": "PPO training complete and teacher gate accepted",
+  "registered_beijing": "2026-11-16T16:20:59.316676+08:00"
+}

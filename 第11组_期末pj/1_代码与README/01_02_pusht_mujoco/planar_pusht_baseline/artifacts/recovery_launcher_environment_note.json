@@ -1,0 +1,10 @@
+{
+  "observed_error": "system python3 launcher: ModuleNotFoundError psutil, before Popen",
+  "repair": "use existing round4 .venv/bin/python for launcher",
+  "registered_source_changed": false,
+  "configuration_changed": false,
+  "thresholds_changed": false,
+  "optimizer_steps": 0,
+  "recovery_samples_collected_before_repair": 0,
+  "recorded_utc": "2026-11-07T03:55:45.547268+00:00"
+}

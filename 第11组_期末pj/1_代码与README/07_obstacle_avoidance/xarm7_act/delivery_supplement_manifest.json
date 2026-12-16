@@ -1,0 +1,11 @@
+{
+  "created_beijing": "2026-11-16T14:38:22.224415+08:00",
+  "scope": "Derived delivery report, local provenance verification and same-run image preview; no training/model/evaluation changes.",
+  "files": {
+    "RESULTS_ZH.md": "7ccc1d635233b9198f6448de68d5e73b481d821dab7c4e57044f9ef498b4dacf",
+    "DISTANCE_METRIC_LIMITATION.md": "649b595bf7cdb6cedd4f7f0199396b0f726fb2888cf6908b24984fab0b2a2bc0",
+    "artifacts/delivery_local_verification.json": "b9f901cc59717d38ef61787bd09996c05133d9c20912c129b14143cb5a842f2d",
+    "delivery/verify_and_extract.py": "bfcfe8f48ad505d0036d59ee2b0cfe128fdece27da83e4d7e1c66ffc229bc179",
+    "preview/final_finetune_1300000.png": "2d6230306671a4f7f1e84a57672a65a599c1fca38cc39c765de79217f966bbae"
+  }
+}

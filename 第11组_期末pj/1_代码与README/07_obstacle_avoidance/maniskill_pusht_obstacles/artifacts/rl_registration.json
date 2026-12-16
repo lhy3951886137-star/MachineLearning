@@ -1,0 +1,13 @@
+{
+  "status": "registered",
+  "optimizer_updates_at_registration": 0,
+  "source_manifests": [
+    "artifacts/rl_source_manifest.json"
+  ],
+  "protocol_sha256": "7a750d23e3d7b1d726a50897439672c365e577fcca3f8b2ac7cc42a0335eca22",
+  "all_interface_gates_passed": true,
+  "registered_beijing": "2026-11-16T15:40:17.590976+08:00",
+  "implementation_revision": 1,
+  "repair_record": "artifacts/implementation_repair.json",
+  "revised_beijing": "2026-11-16T16:18:05.482291+08:00"
+}

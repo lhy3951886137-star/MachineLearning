@@ -1,0 +1,92 @@
+{
+  "seed": 1100078,
+  "split": "base_train",
+  "accepted": true,
+  "layout": {
+    "seed": 1100078,
+    "obstacles": false,
+    "start": [
+      -0.025374995334240855,
+      -0.16864193807326844,
+      0.018079592832053223,
+      0.8314271365422211,
+      0.0237246811329693,
+      1.1205235852884008,
+      0.028552826235555828
+    ],
+    "goal": [
+      0.23774045612206013,
+      0.29415924432952606,
+      0.318339173014359
+    ],
+    "goal_q": [
+      0.32473859109987924,
+      -0.2654536477127907,
+      0.3741476007379121,
+      0.8243717686447881,
+      0.3834492041443279,
+      1.1854934232977046,
+      0.028552826235555776
+    ],
+    "boxes": [
+      {
+        "position": [
+          4,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          5,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          6,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "generation_attempt": 0,
+    "direct_path_blocked": false
+  },
+  "planner": {
+    "waypoints": 2,
+    "command_steps": 25,
+    "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+  },
+  "steps": 36,
+  "any_collision": false,
+  "last": {
+    "position_error_m": 0.01104361033318072,
+    "obstacle_collision": false,
+    "self_collision": false,
+    "minimum_obstacle_clearance_m": 0.05,
+    "success": true,
+    "step": 36,
+    "actual_command": [
+      0.3244552401050487,
+      -0.2650291966422,
+      0.373893012942126,
+      0.8246526088100895,
+      0.3840829006145807,
+      1.1860341778085495,
+      0.028553082484993667
+    ],
+    "tcp": [
+      0.2325328647127467,
+      0.289039476503835,
+      0.31005483246632504
+    ]
+  },
+  "reason": "qualified",
+  "raw_sha256": "c29fc921de384cea5676742735c82cdd564beea86f84e56ff1b8c02c16ee3a13",
+  "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+}

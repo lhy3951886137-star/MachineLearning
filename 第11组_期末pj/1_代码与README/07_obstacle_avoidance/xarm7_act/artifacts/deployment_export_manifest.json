@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checked_beijing": "2026-11-16T11:00:50.335520+08:00",
+  "exports": {
+    "base": {
+      "model": "/home/catlab/xarm7_act_20261116/exports/base/model.safetensors",
+      "sha256": "25348438132032c19af0980c79e3c88584f36f8792f1189b6152f2e50e94b839",
+      "bytes": 206544956,
+      "source_checkpoint_sha256": "5733f62814f381bc3159a2a52aef525613dab4b36fe7e3db066463401ac6ed00",
+      "actor_content_sha256": "5d5f255eae5ac0c18fe28b55f5ceb2255a000bef5fd7183fe7bd883025f8a112",
+      "selected_step": 3000,
+      "all_tensors_identical": true,
+      "roundtrip_output_max_error_rad": 0.0,
+      "fixture_training_seed": 1200000,
+      "fixture_raw_sha256": "65fa72cd7a349efd617c343a7bc8e380c3a9f2d6fc476fe2515a6fb6e549367b"
+    },
+    "finetune": {
+      "model": "/home/catlab/xarm7_act_20261116/exports/finetune/model.safetensors",
+      "sha256": "9ab69d024f9e44ce666a246eb0b4f95c62afd5ef9c7716f23c5739c5685adeb0",
+      "bytes": 206544956,
+      "source_checkpoint_sha256": "a941476073ca850b83b2e0a65c07418b2a62ec0b3d4fba1e8ce9386bda66b644",
+      "actor_content_sha256": "c07bddf854d30a1d81ead883fccfdb76eeaac559fc93fd4155bde17ad93ce1ba",
+      "selected_step": 500,
+      "all_tensors_identical": true,
+      "roundtrip_output_max_error_rad": 0.0,
+      "fixture_training_seed": 1200000,
+      "fixture_raw_sha256": "65fa72cd7a349efd617c343a7bc8e380c3a9f2d6fc476fe2515a6fb6e549367b"
+    }
+  },
+  "frozen_model_catalog_sha256": "4f76acc030200636d06e7c278c641ac9b4610efe07701302842c21c68a7c3381",
+  "training_or_final_results_changed": false,
+  "source_recipe_sha256": "56575809df0d9687ed6d3ebad108a7b596edf71755f2239261a7e8fb3a4ba542",
+  "CPU_only": true
+}

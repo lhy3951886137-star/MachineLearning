@@ -1,0 +1,451 @@
+{
+  "status": "complete",
+  "models": {
+    "official_PPO_original": {
+      "n": 100,
+      "metrics": {
+        "success": {
+          "mean": 0.67,
+          "ci95": [
+            0.5730534379509052,
+            0.7543687726587197
+          ]
+        },
+        "collision": {
+          "mean": 0.29,
+          "ci95": [
+            0.2101483574912227,
+            0.3853889117557111
+          ]
+        },
+        "robot_collision": {
+          "mean": 0.16,
+          "ci95": [
+            0.10095288488804782,
+            0.24420269389270244
+          ]
+        },
+        "tee_collision": {
+          "mean": 0.14,
+          "ci95": [
+            0.08526343659939134,
+            0.22137188210963837
+          ]
+        },
+        "maximum_coverage": {
+          "mean": 0.7484848491847516,
+          "ci95": [
+            0.6878054563887417,
+            0.8066909085400402
+          ]
+        },
+        "terminal_coverage": {
+          "mean": 0.7271878796815873,
+          "ci95": [
+            0.6616818197406829,
+            0.7908048493117094
+          ]
+        },
+        "steps": {
+          "mean": 28.62,
+          "ci95": [
+            23.66975,
+            34.52
+          ]
+        },
+        "peak_obstacle_contact_impulse_Ns": {
+          "mean": 0.9985210999846459,
+          "ci95": [
+            0.6586800050139427,
+            1.3679380885884167
+          ]
+        },
+        "timeout": {
+          "mean": 0.04,
+          "ci95": [
+            0.01566330399154762,
+            0.0983707143588792
+          ]
+        },
+        "tcp_direction_reversals": {
+          "mean": 0.1,
+          "ci95": [
+            0.05,
+            0.16
+          ]
+        },
+        "command_total_variation_m": {
+          "mean": 0.817052723672241,
+          "ci95": [
+            0.7223091547898948,
+            0.9109401806644164
+          ]
+        },
+        "coverage_cumulative_drop": {
+          "mean": 0.1207878778129816,
+          "ci95": [
+            0.09420575482957065,
+            0.14869090818613767
+          ]
+        },
+        "estimated_T_angular_velocity_total_variation_rad_s": {
+          "mean": 14.043276286125183,
+          "ci95": [
+            12.396789407849312,
+            15.700409533619881
+          ]
+        },
+        "inference_mean_batch_ms": {
+          "mean": 0.3460076712213005,
+          "ci95": [
+            0.33679971593291025,
+            0.35544388284127126
+          ]
+        },
+        "inference_ms_per_environment_decision": {
+          "mean": 0.017300383561065027,
+          "ci95": [
+            0.016839985796645508,
+            0.017772194142063553
+          ]
+        },
+        "rollout_wall_seconds": {
+          "mean": 5.9846451115608215,
+          "ci95": [
+            5.517939673125744,
+            6.4372882338166235
+          ]
+        },
+        "tcp_direction_reversals_per100controls": {
+          "mean": 0.31346616711629327,
+          "ci95": [
+            0.13115067244945294,
+            0.5319761841019199
+          ]
+        },
+        "command_total_variation_m_per100controls": {
+          "mean": 3.1326288405065044,
+          "ci95": [
+            2.9153928754894154,
+            3.346637168480791
+          ]
+        },
+        "coverage_cumulative_drop_per100controls": {
+          "mean": 0.46209377573645105,
+          "ci95": [
+            0.34738629913154334,
+            0.5893669970341221
+          ]
+        },
+        "estimated_T_angular_velocity_total_variation_rad_s_per100controls": {
+          "mean": 54.80944157901455,
+          "ci95": [
+            48.2509862019538,
+            61.56645744845366
+          ]
+        }
+      }
+    },
+    "nonofficial_ACT_original": {
+      "n": 100,
+      "metrics": {
+        "success": {
+          "mean": 0.0,
+          "ci95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "collision": {
+          "mean": 0.09,
+          "ci95": [
+            0.04807254000256516,
+            0.1622621285271631
+          ]
+        },
+        "robot_collision": {
+          "mean": 0.09,
+          "ci95": [
+            0.04807254000256516,
+            0.1622621285271631
+          ]
+        },
+        "tee_collision": {
+          "mean": 0.0,
+          "ci95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "maximum_coverage": {
+          "mean": 0.21089696985669434,
+          "ci95": [
+            0.18465394113957884,
+            0.2379160604146309
+          ]
+        },
+        "terminal_coverage": {
+          "mean": 0.21071515177376568,
+          "ci95": [
+            0.1844578793393448,
+            0.23780605992069467
+          ]
+        },
+        "steps": {
+          "mean": 141.47,
+          "ci95": [
+            135.4095,
+            146.62025
+          ]
+        },
+        "peak_obstacle_contact_impulse_Ns": {
+          "mean": 0.012028175722807646,
+          "ci95": [
+            0.004351941525936126,
+            0.021421264654025426
+          ]
+        },
+        "timeout": {
+          "mean": 0.91,
+          "ci95": [
+            0.837737871472837,
+            0.9519274599974348
+          ]
+        },
+        "tcp_direction_reversals": {
+          "mean": 0.57,
+          "ci95": [
+            0.42,
+            0.73
+          ]
+        },
+        "command_total_variation_m": {
+          "mean": 0.24599002100527287,
+          "ci95": [
+            0.23786633930169046,
+            0.2533388854842633
+          ]
+        },
+        "coverage_cumulative_drop": {
+          "mean": 0.002157575022429228,
+          "ci95": [
+            0.000678787789773196,
+            0.004266969176474954
+          ]
+        },
+        "estimated_T_angular_velocity_total_variation_rad_s": {
+          "mean": 0.15913327775895594,
+          "ci95": [
+            0.0771442560106516,
+            0.25741919022239745
+          ]
+        },
+        "inference_mean_batch_ms": {
+          "mean": 25.672579591628164,
+          "ci95": [
+            22.49175784023828,
+            29.296265730498515
+          ]
+        },
+        "inference_ms_per_environment_decision": {
+          "mean": 1.2836289795814082,
+          "ci95": [
+            1.1245878920119137,
+            1.4648132865249255
+          ]
+        },
+        "rollout_wall_seconds": {
+          "mean": 7.399891448020935,
+          "ci95": [
+            7.332557023882866,
+            7.470920360267162
+          ]
+        },
+        "tcp_direction_reversals_per100controls": {
+          "mean": 0.37999999999999995,
+          "ci95": [
+            0.27999999999999997,
+            0.48666666666666664
+          ]
+        },
+        "command_total_variation_m_per100controls": {
+          "mean": 0.19315273918160136,
+          "ci95": [
+            0.1736268407585716,
+            0.22562175175022664
+          ]
+        },
+        "coverage_cumulative_drop_per100controls": {
+          "mean": 0.001438383348286152,
+          "ci95": [
+            0.00045252519318213073,
+            0.0028446461176499693
+          ]
+        },
+        "estimated_T_angular_velocity_total_variation_rad_s_per100controls": {
+          "mean": 0.10612389640658891,
+          "ci95": [
+            0.05150110865912852,
+            0.17165065370223792
+          ]
+        }
+      }
+    }
+  },
+  "official_minus_nonofficial": {
+    "success": {
+      "mean": 0.67,
+      "ci95": [
+        0.58,
+        0.76
+      ]
+    },
+    "collision": {
+      "mean": 0.2,
+      "ci95": [
+        0.09,
+        0.31
+      ]
+    },
+    "robot_collision": {
+      "mean": 0.07,
+      "ci95": [
+        -0.02,
+        0.17
+      ]
+    },
+    "tee_collision": {
+      "mean": 0.14,
+      "ci95": [
+        0.07,
+        0.21
+      ]
+    },
+    "maximum_coverage": {
+      "mean": 0.5375878793280572,
+      "ci95": [
+        0.4744233324092347,
+        0.6004012131358031
+      ]
+    },
+    "terminal_coverage": {
+      "mean": 0.5164727279078215,
+      "ci95": [
+        0.4459378799437545,
+        0.5851396950669587
+      ]
+    },
+    "steps": {
+      "mean": -112.85,
+      "ci95": [
+        -120.6705,
+        -104.00950000000002
+      ]
+    },
+    "peak_obstacle_contact_impulse_Ns": {
+      "mean": 0.9864929242618382,
+      "ci95": [
+        0.6468050530045294,
+        1.3557023997637443
+      ]
+    },
+    "timeout": {
+      "mean": -0.87,
+      "ci95": [
+        -0.94,
+        -0.79
+      ]
+    },
+    "tcp_direction_reversals": {
+      "mean": -0.47,
+      "ci95": [
+        -0.64,
+        -0.31
+      ]
+    },
+    "command_total_variation_m": {
+      "mean": 0.5710627026669681,
+      "ci95": [
+        0.47463743725884705,
+        0.6669826043229549
+      ]
+    },
+    "coverage_cumulative_drop": {
+      "mean": 0.11863030279055238,
+      "ci95": [
+        0.09181696816813201,
+        0.14668000195734202
+      ]
+    },
+    "estimated_T_angular_velocity_total_variation_rad_s": {
+      "mean": 13.884143008366227,
+      "ci95": [
+        12.231967496870086,
+        15.54767722948268
+      ]
+    },
+    "inference_mean_batch_ms": {
+      "mean": -25.32657192040686,
+      "ci95": [
+        -28.941453724712037,
+        -22.1541777883172
+      ]
+    },
+    "inference_ms_per_environment_decision": {
+      "mean": -1.266328596020343,
+      "ci95": [
+        -1.447072686235602,
+        -1.1077088894158598
+      ]
+    },
+    "rollout_wall_seconds": {
+      "mean": -1.4152463364601136,
+      "ci95": [
+        -1.8641342350244523,
+        -0.9854973157644275
+      ]
+    },
+    "tcp_direction_reversals_per100controls": {
+      "mean": -0.06653383288370672,
+      "ci95": [
+        -0.2787460450959189,
+        0.172364269471923
+      ]
+    },
+    "command_total_variation_m_per100controls": {
+      "mean": 2.939476101324903,
+      "ci95": [
+        2.723882049473047,
+        3.1520817666607712
+      ]
+    },
+    "coverage_cumulative_drop_per100controls": {
+      "mean": 0.4606553923881649,
+      "ci95": [
+        0.3453388309961749,
+        0.5878749096909234
+      ]
+    },
+    "estimated_T_angular_velocity_total_variation_rad_s_per100controls": {
+      "mean": 54.70331768260797,
+      "ci95": [
+        48.14273537160056,
+        61.4431095579102
+      ]
+    }
+  },
+  "paired_initial_physics_and_all_initial_RGB_exact": true,
+  "optimizer_updates": 0,
+  "protocol_sha256": "03ae9812162fd9e1d52286c95f2ce306d56617bcf9531f73e56afb90aa277e33",
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20261116,
+  "limitations": [
+    "This compares two frozen deployment packages under stated adapters, not same-observation/same-data algorithm quality",
+    "PPO has privileged31D state; ACT has2D TCP proprioception and2 causalRGB views",
+    "ACT frame/camera/FPS metadata absent; metric-base-XY and simulated camera calibration are assumptions, so ACT is zero-shot transfer under this specific adapter, not native-source success",
+    "Original native horizons1 versus50 retained; original training data/budgets differ",
+    "Discarded/cancelled local training checkpoints are never evaluated or selected",
+    "Intervals concern100 layouts, not uncertainty across original training runs"
+  ],
+  "generated_beijing": "2026-11-16T17:15:15.304884+08:00"
+}

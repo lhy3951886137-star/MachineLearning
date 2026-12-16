@@ -1,0 +1,234 @@
+[
+  {
+    "path": "vendor/rnrdp/.gitignore",
+    "sha256": "f73558319f21d09c0a1b1fe21a7b54f85636c6ec2199b78abc720c40f5ce85ec"
+  },
+  {
+    "path": "vendor/rnrdp/.python-version",
+    "sha256": "7a41a41354ab8049091ef1a00253ca00567f5a1d3f9aef5502c0b4b5ce9ae707"
+  },
+  {
+    "path": "vendor/rnrdp/.vscode/settings.json",
+    "sha256": "fc3b6c61d6a8e7712fd79f9fe5445d2bc6778094846b28244d0c432f19284081"
+  },
+  {
+    "path": "vendor/rnrdp/assets/bars.png",
+    "sha256": "727d037036a39831030efc4af24d64b7fb8581efc39decd987144d5b10b12e8c"
+  },
+  {
+    "path": "vendor/rnrdp/assets/rnrdp.gif",
+    "sha256": "83b8a41702d75ad273f59106136af8382eb2f04c0c0726cb484ec2f23cca96ce"
+  },
+  {
+    "path": "vendor/rnrdp/entrypoint.sh",
+    "sha256": "8af32e308dfaaa199790bd7d4f4135716d02b48005367a2308c43d9efb46d7e3"
+  },
+  {
+    "path": "vendor/rnrdp/install-ms2.sh",
+    "sha256": "72b146a4cd933f6d9e47383c5e29169fcd98d0a209d7c9761af350f66ae5b441"
+  },
+  {
+    "path": "vendor/rnrdp/install-ms3.sh",
+    "sha256": "ec326e60c7b6f089e7eee2295708e1401a8243e7e2cc80b6a981a380692093ef"
+  },
+  {
+    "path": "vendor/rnrdp/pyproject.toml",
+    "sha256": "093236a7a112a65ebd27e8037d4f573f4718f43f0152def26ac1ac8045ab1ca5"
+  },
+  {
+    "path": "vendor/rnrdp/README.md",
+    "sha256": "68d727aae4a1205672e883e2027dcd216b5d0bd5c3a465a99ed754ad4a079fad"
+  },
+  {
+    "path": "vendor/rnrdp/requirements-ms2.txt",
+    "sha256": "10c39b2f6b857a17eb5529df2339c3f934aed82a0b60cf5d7b4fe6fb1a7e583c"
+  },
+  {
+    "path": "vendor/rnrdp/requirements-ms2.txt.in",
+    "sha256": "069974aab932980eaeaf5edea9200add5214e1a5d680e33bfe80403b262cc56f"
+  },
+  {
+    "path": "vendor/rnrdp/requirements-ms3.txt",
+    "sha256": "c8a15a520169055c22c1197c232fe4e14db16eb8b1c0c8ceacd39474fcca7a25"
+  },
+  {
+    "path": "vendor/rnrdp/requirements-ms3.txt.in",
+    "sha256": "1346eabaa948e0400b242ad4de25c4d2ce20b464498a80811b2d4b02295b7354"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_dp_rgbd_ms2.py",
+    "sha256": "d82533c382ab6dc2b0daf09e96dcadab74ed496e96234fdc8b51db5b5adf5614"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_dp_rgbd_ms3.py",
+    "sha256": "411a93617a6b6809d5a01812f17b1ded7c853691c3b704f730b68df09ad28455"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_dp_state_ms2.py",
+    "sha256": "61b5fd0b3d10362d8be605ded755fb21d1aac351246462d699b9b734f091ed41"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_dp_state_ms3.py",
+    "sha256": "7e8c994b166d00fcb0d7e9060854b1652934baafa9505b843ee1d4b03b19f524"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_rnrdp_rgbd_ms2.py",
+    "sha256": "7c639d90b1914ac03f0ce7c8adc7950d66857412b0cb0788ebbb6f107aa50f65"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_rnrdp_rgbd_ms3.py",
+    "sha256": "8fdbb6de4f8899bdcd3396b1abcdb0a91a1ddb4259de77eb6a407941b83e38b2"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_rnrdp_state_ms2.py",
+    "sha256": "1e5bc2d05c8c0194dd83c5b830f2d5e8b9dfcf26401e95e003016b5d584e6c78"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/bc_rnrdp_state_ms3.py",
+    "sha256": "d11b2a0cc2b53af960f45ac5b03bd3b732235bedbcd63db91cbad03838300378"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/nets/cnn/plain_conv.py",
+    "sha256": "e57693be6b39f5eee3e31c9f3aebbd4f160bf019498c23ae0682a431fc2222b6"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/nets/dp/conditional_unet1d.py",
+    "sha256": "66f7dd8043bcb1cd15ba0ea5273baefcdbee3e7694171b46e889f096b42e836b"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/nets/rnrdp/conditional_unet1d.py",
+    "sha256": "f6c5a4a3100a4fcd7e9274f40357048d399c39cfc10f4423d20deb1822c79832"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/reference_table.py",
+    "sha256": "bf9785b80072b2d147abdb012ed00b18b299e5d9ea0bdf133c06763a1a64c078"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/common.py",
+    "sha256": "139a7e3e81374b92fb61dcc230ced1bfcd05141bd9c058ed3fe43f38ab57006d"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/ms2_data.py",
+    "sha256": "df357d2ac8626bdcaedc45c4113087b6f54d2794c2be775870e92b433114044a"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/ms3_data.py",
+    "sha256": "91127db3138f49fa4d5f1a66ad2cf1f73f76d705675294e3cc71007648bfc6cc"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/profiling.py",
+    "sha256": "db2e06243cef956530aad359e8af108d31ef930fc384dd08d7cf633606e0a763"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/sampler.py",
+    "sha256": "e7c2b43e0de16bf7a9e5b86cf201228def88b1e848896b1e4009e3f419dc7fdc"
+  },
+  {
+    "path": "vendor/rnrdp/rnrdp/utils/torch_utils.py",
+    "sha256": "9a8735f11c216f6b417a3a92de1cadfb0447c1474fd94dbbc433735e1ff09dda"
+  },
+  {
+    "path": "vendor/rnrdp/run_docker.sh",
+    "sha256": "910c6b7455b7c937d1ec8c9466bf5b6b080dea59ba99e6c9da284b1a51c01233"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/docker/train_rnrdp_state_ms3_rollball.sh",
+    "sha256": "13aa45a5dd408b681a6512903bb4c66fe3fce417671e4916517acc596a3e6608"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/download/download_ms2_data.sh",
+    "sha256": "629a2a4f39354da3f382924d64f4cd88c76b36ee5c73a8c9fdd5cba149ec1653"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/download/download_ms3_data.sh",
+    "sha256": "a3679f411ecd873d5f29c9118393bd55408848589aa142c0c615d6edf8c08d5a"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/process_ms2_data.sh",
+    "sha256": "ee7e88cfe2adcac06dcaea2080bcfc8f56aecfe78e21e1e8a800e02c3882a11e"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/process_ms3_data.sh",
+    "sha256": "6e3ffc50dba96846cec361f5f83e2601fbfafd9b783e7d00a6253bb26e64e49c"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/dp_rgbd_ms2.sh",
+    "sha256": "c6dc518270f062250532d1ca41cb3caae0592af95443800e0f4045e6db711f46"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/dp_rgbd_ms3.sh",
+    "sha256": "20ee0504f1e1674fa4ac1ab0561cd913f4592622522bd1a1cf7240dce87c4736"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/dp_state_ms2.sh",
+    "sha256": "c902df0196a39456c56a5f42c144921294e14ffbe91450a9b2f1a54b5caacc9c"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/dp_state_ms3.sh",
+    "sha256": "b493fe8757018c290cdccbe73f23abf9341879e8f17f06a68b3c86bd668c7ed6"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/rnrdp_rgbd_ms2.sh",
+    "sha256": "462e495043c48a6a9963060f98edc28dbce9ba7d4c5817d4748a3514116dcd09"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/rnrdp_rgbd_ms3.sh",
+    "sha256": "e6e31f53709f7a4514905b2c54e5c7b78de8127800a345cd6dad508e30ab792e"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/rnrdp_state_ms2.sh",
+    "sha256": "260d44be883ce90fb3531b8403eaaaae6efa717b04d1808debbf9b0043b9175d"
+  },
+  {
+    "path": "vendor/rnrdp/scripts/train/rnrdp_state_ms3.sh",
+    "sha256": "706d506088f1f850352ca2e2ce04f6787f33032f4af9201dc1b830a9674bd73c"
+  },
+  {
+    "path": "vendor/rnrdp/uv.lock",
+    "sha256": "d4f5603631d0934519fb4108a49f9abcd83700726401bda766aecef7b9b3e6d7"
+  },
+  {
+    "path": "data/trajectory.state.pd_ee_delta_pose.cpu.h5",
+    "sha256": "c1b4b991122bed0b0c18de0b1739a9cf15ec43a538e48bae378f552eb5e9959a"
+  },
+  {
+    "path": "data/trajectory.state.pd_ee_delta_pose.cpu.json",
+    "sha256": "a7bfcf932fb5fee9b107769dc5198fb234d654b1642f0a0708b69b2f47a64c0a"
+  },
+  {
+    "path": "research/author_zip_members.json",
+    "sha256": "08bb38c2ceb5700f483d63b82ad30debeccf2e627f13f3700b073af731fe7d61"
+  },
+  {
+    "path": "research/download_ms3_data.sh",
+    "sha256": "a3679f411ecd873d5f29c9118393bd55408848589aa142c0c615d6edf8c08d5a"
+  },
+  {
+    "path": "research/hf_pusht_tree.json",
+    "sha256": "fa9c5fccce9436f7f94542bdf2a933521f93a100361c6d5497165cabcc16009f"
+  },
+  {
+    "path": "research/process_ms3_data.sh",
+    "sha256": "6e3ffc50dba96846cec361f5f83e2601fbfafd9b783e7d00a6253bb26e64e49c"
+  },
+  {
+    "path": "research/repo.tar.gz",
+    "sha256": "e86db5a809ac84441612240eb0072948ac76fc55080fef90df92f649deddfa04"
+  },
+  {
+    "path": "research/requirements-ms3.txt.in",
+    "sha256": "1346eabaa948e0400b242ad4de25c4d2ce20b464498a80811b2d4b02295b7354"
+  },
+  {
+    "path": "fetch_author_state_data.py",
+    "sha256": "89f89e57179166bface53b97e09303bbeaf0610277687e07fce05bb7b464cc30"
+  },
+  {
+    "path": "author_data_receipt.json",
+    "sha256": "db1259bb3c35feb6e2adbaafdb193a2767ab11b033a77d376153282d06c2352f"
+  },
+  {
+    "path": "source_downloads.json",
+    "sha256": "9a9e781d4d8f3d028e237117ecf814c233a62fc88c25b03efdad7cd593eb1037"
+  }
+]

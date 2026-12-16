@@ -1,0 +1,9 @@
+# 距离辅助指标与初始化验收修复
+
+MuJoCo3.3.7的`mj_geomDistance`在本实验中对部分已分离的凸几何体返回精确0。该值不能作为“确实接触”的充分证据。官方有同类报告：https://github.com/google-deepmind/mujoco/issues/3383 。原始诊断保存在artifacts/reset15_diagnostic.json及distance_backend_diagnostic.json。
+
+第一次只在副本刷新缓存的修复不足，随后增加了与距离接口独立的凸几何支撑投影/SAT分离证明。初始化现在同时要求原MuJoCo接触判定无碰撞，以及每对机器人/障碍几何体存在严格正的分离证明。几何体、真实物理积分、动作生成、控制器及零碰撞阈值均不改变，不切换物理后端。
+
+原前7/15回合、全部布局和两个冻结模型原样保留。回归检查逐字节确认初始RGB、初始关节状态和已提交结果未变；两次阻塞都发生在尚未执行该布局策略动作的重置验收。未根据已见成绩更换模型、调参或重跑已完成回合。证据分别在artifacts/reset_cache_revision0、reset_cache_implementation_repair.json、distance_query_revision0、distance_query_implementation_repair.json及episode_source_versions.json。
+
+最终成功/碰撞率按原来的MuJoCo物理接触事件和目标保持判据计算。`minimum_obstacle_clearance_m`仍保留原始native距离输出，存在假0且超过5cm按5cm截断；它仅是受限诊断指标，不作为精确净距或实机安全性证据。初始化分离证明是独立的严格正下界，不等同于真实最小欧氏距离。

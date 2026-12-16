@@ -1,0 +1,10 @@
+{
+  "pid": 89532,
+  "command": [
+    "/home/catlab/maniskill_pusht_obstacles_20261116/.venv/bin/python",
+    "/home/catlab/rnrdp_from_scratch_20261116/run_pipeline.py"
+  ],
+  "started_beijing": "2026-11-16T20:39:48.515363+08:00",
+  "physical_gpu": 2,
+  "scope": "fresh RNR-DP training, native validation selection, final 100 obstacle episodes"
+}

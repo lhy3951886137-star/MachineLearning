@@ -1,0 +1,108 @@
+{
+  "registered_utc": "2026-11-07T07:15:18.013017+00:00",
+  "configuration": {
+    "name": "Matched same-parent standard RGB CNN Diffusion D1C versus Near-Goal D2",
+    "parent": {
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D1_rgb_cnn_s42/best.pt",
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "epoch": 500
+    },
+    "normalizer_sha256": "ecb50bac0fb0b70f37feb025744b81e153d699ca5e0a55755bf3877a45f3fe1f",
+    "physical_gpus": [
+      4,
+      7
+    ],
+    "training_gpu": 4,
+    "concurrent_training_limit": 1,
+    "serial_order": [
+      "D1C",
+      "D2"
+    ],
+    "labels": {
+      "D1C": "D1C_rgb_cnn_cont_s42",
+      "D2": "D2_rgb_cnn_neargoal_s42"
+    },
+    "initialization": "both online and EMA weights copied from the SAME frozen D1 best epoch500; fresh identical optimizer/scheduler/EMA update counter",
+    "architecture": "unchanged official ResNet18/GN/SpatialSoftmax + temporal U-Net512/1024/2048",
+    "observation": "causal RGB[t-1,t] and pusher[t-1,t] only; no truth, teacher action or predicted keypoints",
+    "inference": {
+      "K": 16,
+      "H": 8,
+      "DDPM_steps": 100,
+      "first_action_index": 1,
+      "max_steps": 300,
+      "batch_size": 5
+    },
+    "training": {
+      "seed": 42,
+      "updates": 10000,
+      "batch_size": 64,
+      "lr": 1e-05,
+      "optimizer": "AdamW",
+      "betas": [
+        0.95,
+        0.999
+      ],
+      "weight_decay": 1e-06,
+      "eps": 1e-08,
+      "scheduler": "cosine",
+      "warmup_updates": 100,
+      "EMA_power": 0.75,
+      "gradient_norm_clip": 1.0,
+      "precision": "FP32, no AMP/TF32",
+      "checkpoint_every": 1000,
+      "validation_every": 2000,
+      "normalizer": "frozen D1 original164 statistics, never refit",
+      "loss": "epsilon denoising MSE averaged over valid coordinates within each sequence, then equal mean over sequences",
+      "padding": "both arms mask future padding and pre-episode/pre-expert action; parent D1 official loss unchanged"
+    },
+    "sampling": {
+      "parent_balanced": true,
+      "original_partition": "original train164 only",
+      "D1C": "32 common original +32 extra original",
+      "D2": "32 SAME common original +32 successful recovery",
+      "common_rng": 2026110742,
+      "original_extra_rng": 2026110743,
+      "recovery_rng": 2026110744,
+      "recovery_train_parents": 64,
+      "recovery_quality_parents_never_train": true,
+      "recovery_trajectory_group": "920000 only; 921000 quality-only",
+      "recovery_window_count": 1947
+    },
+    "validation": {
+      "offline": "original21 validation, masked noise MSE diagnostic only",
+      "development": "840000-840019, same initial states and noise seed20261104+batch offset",
+      "checkpoint_selection": "highest development mean maximum coverage; strict improvement; ties retain earlier checkpoint",
+      "candidate_zero": "frozen D1 parent is included for BOTH arms, reported explicitly if selected",
+      "evaluation_updates": [
+        2000,
+        4000,
+        6000,
+        8000,
+        10000
+      ]
+    },
+    "exploratory_data_gain_gate": {
+      "success_no_decline": true,
+      "mean_max_coverage_decline_max": 0.005,
+      "success_gain_min": 0.05,
+      "mean_max_coverage_gain_min": 0.01,
+      "gain_rule": "at least one gain threshold",
+      "interpretation": "D2 versus equal-budget D1C only; single-seed development selection is not final independent evidence"
+    },
+    "source_recovery_protocol_sha256": "90a241efdc28ec98f842da6741de4f5bf8fe7be3b1962abab1e0f2bb5b2e94e4",
+    "source_quality_sha256": "349f2ed25b3abf927fd426f3208502872de9bbd5aab42c64adf74653882fdb16",
+    "interface_gate": {
+      "full_valid_official_loss_abs_error_max": 1e-06,
+      "normalizer_roundtrip_px_max": 0.0001,
+      "same_common_first32": true,
+      "loss_and_gradient_padding_masked": true,
+      "finite_forward_backward": true,
+      "optimizer_steps": 0
+    },
+    "original_ACT_D1_D3_frozen": true,
+    "final_test_used": false,
+    "after": "Freeze both selected models, decide conditional candidate scoring on development evidence, then separately register final paired comparison",
+    "final_rule": "910000-910049 remain sealed until ALL included models/controllers frozen"
+  }
+}

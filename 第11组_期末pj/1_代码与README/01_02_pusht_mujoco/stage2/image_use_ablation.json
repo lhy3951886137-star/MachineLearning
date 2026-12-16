@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "8c54df3b7e234f34f04e65414dd783a45aa75b6fa3a31ff6c348e4a40ab8d88d",
+  "n": 20,
+  "seeds": "first 20 development scenes",
+  "full_image_success": 0.9,
+  "zero_image_success": 0.0,
+  "full_image_coverage": 0.9495346829131007,
+  "zero_image_coverage": 0.33404772532596677,
+  "affects_model_selection": false,
+  "note": "Paired pixel removal diagnostic; not an independent success-rate estimate."
+}

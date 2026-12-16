@@ -1,0 +1,25 @@
+{
+  "step": 3000,
+  "prior_masked_normalized_L1": 0.11196721167791457,
+  "validation_parents": 16,
+  "validation_windows": 64,
+  "all_registered_validation_parents_covered": true,
+  "parent_seeds": [
+    1110000,
+    1110001,
+    1110002,
+    1110003,
+    1110004,
+    1110005,
+    1110006,
+    1110007,
+    1110008,
+    1110009,
+    1110010,
+    1110011,
+    1110012,
+    1110013,
+    1110014,
+    1110015
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "label": "finetune",
+  "n": 50,
+  "checkpoint_sha256": "a941476073ca850b83b2e0a65c07418b2a62ec0b3d4fba1e8ce9386bda66b644"
+}

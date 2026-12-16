@@ -1,0 +1,92 @@
+{
+  "seed": 1100064,
+  "split": "base_train",
+  "accepted": true,
+  "layout": {
+    "seed": 1100064,
+    "obstacles": false,
+    "start": [
+      -0.03396712591316105,
+      -0.328267532990527,
+      0.03636994696020879,
+      1.006234935074656,
+      0.010738810754293504,
+      1.224967532390906,
+      -0.046139437581357794
+    ],
+    "goal": [
+      0.25401245505948244,
+      -0.016244227336134114,
+      0.24494591360031856
+    ],
+    "goal_q": [
+      -0.06334828228227055,
+      -0.13385733976230796,
+      0.009121339896645585,
+      0.7160113244513784,
+      -0.009091885297458947,
+      1.3672326007452957,
+      -0.0461394375813578
+    ],
+    "boxes": [
+      {
+        "position": [
+          4,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          5,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          6,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "generation_attempt": 2,
+    "direct_path_blocked": false
+  },
+  "planner": {
+    "waypoints": 2,
+    "command_steps": 19,
+    "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+  },
+  "steps": 30,
+  "any_collision": false,
+  "last": {
+    "position_error_m": 0.008259092650811971,
+    "obstacle_collision": false,
+    "self_collision": false,
+    "minimum_obstacle_clearance_m": 0.05,
+    "success": true,
+    "step": 30,
+    "actual_command": [
+      -0.0633438385617469,
+      -0.13884278872416786,
+      0.00927666454409238,
+      0.711764316561703,
+      -0.009233677140767215,
+      1.362836524176247,
+      -0.04613959293484872
+    ],
+    "tcp": [
+      0.24735929515104538,
+      -0.01574792731034755,
+      0.24007746816754783
+    ]
+  },
+  "reason": "qualified",
+  "raw_sha256": "7badc122d357dc104fc48845a74d0a572f8968b37a3d2a138b0d2bf918592e94",
+  "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+}

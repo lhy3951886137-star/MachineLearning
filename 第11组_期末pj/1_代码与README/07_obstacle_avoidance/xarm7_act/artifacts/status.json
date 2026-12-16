@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "completed_training": [
+    "base",
+    "finetune"
+  ],
+  "registered_training": [
+    "base",
+    "finetune"
+  ],
+  "running": {},
+  "updated_beijing": "2026-11-16T11:20:42.296186+08:00",
+  "implementation_revision": 2,
+  "pid": 50121
+}

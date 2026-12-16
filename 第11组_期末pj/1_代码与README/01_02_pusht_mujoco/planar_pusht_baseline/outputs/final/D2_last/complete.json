@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "label": "D2_last",
+  "n": 50,
+  "checkpoint_sha256": "a3b29df300c354d99f9817afc43cae7e4d4005cabe6176929cf67a9e68549ca0",
+  "protocol_sha256": "744ac377745e318d8bf2aefb651826876ba46801a29bee05d556e63c023bf527",
+  "same_run_raw_frames": true,
+  "summary": {
+    "n": 50,
+    "success": 0.32,
+    "max_coverage": 0.8522093993405926,
+    "final_coverage": 0.833882014511057,
+    "final_translation_px": 20.542022528036522,
+    "final_rotation_deg": 19.538038883482272,
+    "inference_calls": 33.68,
+    "inference_latency_ms": 1278.6259243616555,
+    "pusher_direction_reversals": 3.64,
+    "action_total_variation_px": 1960.0446858744538,
+    "coverage_cumulative_decline": 0.2253332149971159,
+    "block_angular_velocity_total_variation_rad_s": 6.779040553722322,
+    "pusher_path_length_px": 1724.2487868723274,
+    "reversals_per100steps": 1.3626866730662834,
+    "action_TV_per100steps_px": 756.7457029392473,
+    "coverage_decline_per100steps": 0.08269774682352779,
+    "angular_velocity_TV_per100steps": 2.5975185740013056,
+    "angular_velocity_rms_rad_s": 0.21179218331398045,
+    "high_coverage_steps": 89.04,
+    "steps": 265.5,
+    "initial_coverage_verified": 1.0,
+    "physics_angular_velocity_TV_rad_s": 7.973342037249722
+  }
+}

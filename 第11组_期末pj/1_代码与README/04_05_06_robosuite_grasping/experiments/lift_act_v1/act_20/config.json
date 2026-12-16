@@ -1,0 +1,21 @@
+{
+  "demos": 20,
+  "steps": 6000,
+  "batch_size": 32,
+  "chunk_size": 20,
+  "seed": 42,
+  "resume": false,
+  "train_frames": 1378,
+  "val_frames": 689,
+  "gpu": "1",
+  "torch": "2.6.0+cu124",
+  "state_dim": 12,
+  "action_dim": 4,
+  "kl_weight": 10,
+  "backbone": "ImageNet ResNet18",
+  "hidden_dim": 256,
+  "encoder_layers": 2,
+  "decoder_layers": 3,
+  "feedforward_dim": 1024,
+  "checkpoint_selection": "held-out prior L1, no test episodes"
+}

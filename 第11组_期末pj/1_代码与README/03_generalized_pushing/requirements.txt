@@ -1,0 +1,9 @@
+# Dependencies for Task 3 (Generalized Pushing: DP3+ TAMP unified_v36 / v35)
+# Unit tests (243/243) require only PyTorch + NumPy + SciPy + Shapely (works on Windows & Linux).
+# Closed-loop simulation additionally requires RoboTwin 2.0 + SAPIEN on Linux GPU (see env_refs/).
+
+torch>=2.1.0
+numpy>=1.24.0,<2.0
+scipy>=1.11.0
+shapely>=2.0.0
+matplotlib>=3.7.0

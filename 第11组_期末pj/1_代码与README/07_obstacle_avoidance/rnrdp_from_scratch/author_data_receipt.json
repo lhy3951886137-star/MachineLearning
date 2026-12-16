@@ -1,0 +1,23 @@
+{
+  "source": "https://drive.usercontent.google.com/download?id=1ZQOPcOk8iEWi2sRZWZl7Fu2EI0M4dl3T&export=download&confirm=t",
+  "zip_size": 614368202,
+  "method": "verified HTTP byte ranges, ZIP central directory, decompression and member CRC32",
+  "files": [
+    {
+      "path": "data\\trajectory.state.pd_ee_delta_pose.cpu.h5",
+      "bytes": 34950067,
+      "sha256": "c1b4b991122bed0b0c18de0b1739a9cf15ec43a538e48bae378f552eb5e9959a",
+      "zip_member": "PushT-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.h5",
+      "crc32": 3191781077,
+      "compressed_bytes": 14859933
+    },
+    {
+      "path": "data\\trajectory.state.pd_ee_delta_pose.cpu.json",
+      "bytes": 176014,
+      "sha256": "a7bfcf932fb5fee9b107769dc5198fb234d654b1642f0a0708b69b2f47a64c0a",
+      "zip_member": "PushT-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.json",
+      "crc32": 1302243694,
+      "compressed_bytes": 10241
+    }
+  ]
+}

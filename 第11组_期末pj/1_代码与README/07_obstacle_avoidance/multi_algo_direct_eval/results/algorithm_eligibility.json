@@ -1,0 +1,36 @@
+{
+  "overall_status": "Available checkpoint tests complete; full requested algorithm comparison remains incomplete",
+  "no_training_or_finetuning": true,
+  "requested": {
+    "ACT": {
+      "status": "variant_evaluated",
+      "actual": "RAIN released U-ACT proposal C0; not vanilla CVAE ACT"
+    },
+    "original_DP": {
+      "status": "not_tested",
+      "reason": "No compatible pretrained 3D state PushT checkpoint found or supplied"
+    },
+    "RNR-DP": {
+      "status": "not_tested",
+      "reason": "Official code/data available; trained PushT checkpoint not found or supplied"
+    },
+    "A2A": {
+      "status": "not_tested",
+      "reason": "Official RoboVerse code available; compatible pretrained ManiSkill PushT checkpoint not found or supplied"
+    },
+    "RAIN": {
+      "status": "tested",
+      "actual": "Official v0.1.0 frozen PushT bundle"
+    },
+    "PPO_with_demo_initialization": {
+      "status": "not_tested",
+      "reason": "No such checkpoint supplied; standard official PPO reported as a separate supplemental baseline"
+    }
+  },
+  "image_conditions": {
+    "state_input": true,
+    "common_control_mode": "pd_ee_delta_pose",
+    "fixed_paired_test_seeds": true,
+    "same_training_demonstrations": "not_satisfied_across_public_model_families"
+  }
+}

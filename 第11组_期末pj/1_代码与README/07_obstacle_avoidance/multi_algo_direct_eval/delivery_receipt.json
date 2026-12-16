@@ -1,0 +1,33 @@
+{
+  "path": "evaluation_delivery.tar.gz",
+  "sha256": "564c0a5d06973accb28bae443f9bcc10427b2e10c35f3e6718d8386e1a3ddbe8",
+  "bytes": 7481944,
+  "audit": {
+    "status": "PASS",
+    "completed_episodes": 300,
+    "unique_layouts": 100,
+    "optimizer_updates": 0,
+    "source_hashes_unchanged": true,
+    "checkpoint_hashes_verified": true,
+    "in_memory_weights_unchanged": true,
+    "paired_full_initial_states_equal": true,
+    "all_episode_traces_finite_and_continuous": true,
+    "videos_checked": 9,
+    "first_control_collisions": {
+      "official_PPO_pose_original": 0,
+      "ACT_UACT_proposal_C0": 0,
+      "RAIN_original": 0
+    },
+    "finished_beijing": "2026-11-16T19:42:56.073943+08:00"
+  },
+  "paired": {
+    "comparison": "RAIN_original minus ACT_UACT_proposal_C0",
+    "paired_success_rate_difference": 0.21,
+    "paired_layout_bootstrap95": [
+      0.13,
+      0.3
+    ],
+    "bootstrap_repetitions": 10000,
+    "seed": 20261116
+  }
+}

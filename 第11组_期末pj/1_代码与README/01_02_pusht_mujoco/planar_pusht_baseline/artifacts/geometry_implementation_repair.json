@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-11-05T23:40:48.577899+00:00",
+  "reason": "Refresh Pymunk cached shape transforms after restoring recorded poses, before RGB rendering",
+  "old_audit_sha256": "c6e6b31d24a95ed0cb192b01c0def22498ab113c404896925920b41182b8c912",
+  "new_audit_sha256": "bdbf08db3248013face008da0bd97a3aa8c1801c003049bb6f0d8f38950d9450",
+  "configuration_and_gates_unchanged": true,
+  "optimizer_steps_before_repair": 0,
+  "evidence": {
+    "single_train_frame_render_mae_before": 4.832103587962963,
+    "single_train_frame_render_mae_after": 0.11147280092592593
+  },
+  "failed_log": "artifacts/geometry_revision0/geometry_interface_audit.log"
+}

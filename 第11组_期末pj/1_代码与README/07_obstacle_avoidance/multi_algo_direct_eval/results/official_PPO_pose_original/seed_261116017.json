@@ -1,0 +1,15 @@
+{
+  "policy": "official_PPO_pose_original",
+  "seed": 261116017,
+  "success": 0,
+  "collision": 1,
+  "robot_collision": 1,
+  "tee_collision": 0,
+  "steps": 4,
+  "maximum_coverage": 0.3721212148666382,
+  "final_coverage": 0.3721212148666382,
+  "peak_obstacle_impulse_Ns": 3.042473316192627,
+  "timeout": 0,
+  "initial_state_sha256": "aab8930c874a04156bbeeea471b3518749ddbd9fc3b5a0edd7c0c25f4f991a93",
+  "optimizer_updates": 0
+}

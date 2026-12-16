@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "same_common_first32_for_three_updates": true,
+  "original_training_parents": 164,
+  "recovery_training_parents": 64,
+  "recovery_training_windows": 1947,
+  "mixture": [
+    32,
+    32
+  ],
+  "quality_parents_used": false,
+  "full_valid_official_loss_absolute_difference": 3.725290298461914e-09,
+  "padding_loss_and_gradient_masked": true,
+  "finite_forward_backward": true,
+  "truth_actor_inputs_rejected": true,
+  "normalizer_unchanged": true,
+  "normalizer_roundtrip_px": 1.52587890625e-05,
+  "diagnostic_noise_MSE": 0.21273671090602875,
+  "optimizer_steps": 0,
+  "final_test_used": false
+}

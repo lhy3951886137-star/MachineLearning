@@ -1,0 +1,10 @@
+{
+  "reason": "Standard pad_after7 sampler excludes final7 decision states; near-goal preparation includes them explicitly",
+  "data_source": "same training164; no validation or test use",
+  "horizon": 16,
+  "n_obs_steps": 2,
+  "first_action_index": 1,
+  "required_loss_mask": "exclude all action padding and the pre-episode duplicate from denoising loss",
+  "standard_D1_sampler_unchanged": true,
+  "training_started": false
+}

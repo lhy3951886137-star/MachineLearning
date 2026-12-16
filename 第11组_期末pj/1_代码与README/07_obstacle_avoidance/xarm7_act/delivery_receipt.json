@@ -1,0 +1,15 @@
+{
+  "archive": "delivery_evidence.tar",
+  "bytes": 1005352960,
+  "sha256": "5c6f6ba05af085dc881fbcfe4f3e652b007947d6e7e2372b256105f2690c55c9",
+  "file_count": 1110,
+  "selected_checkpoint_sizes": {
+    "runs/initialization.pt": 206602218,
+    "runs/finetune/last.pt": 206608390,
+    "runs/finetune/resume.pt": 619416251,
+    "runs/finetune/best.pt": 206608390,
+    "runs/base/last.pt": 206608326,
+    "runs/base/resume.pt": 619416251,
+    "runs/base/best.pt": 206608326
+  }
+}

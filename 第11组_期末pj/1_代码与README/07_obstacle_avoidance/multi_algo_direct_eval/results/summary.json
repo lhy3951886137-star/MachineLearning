@@ -1,0 +1,298 @@
+{
+  "status": "complete",
+  "optimizer_updates": 0,
+  "protocol_sha256": "a1c944e1cc66779f5188bd70fdc57f702c64d0f594e4c8397b484b79f9885c6e",
+  "paired_initial_states_bitwise_equal": true,
+  "fingerprints": {
+    "official_PPO_pose_original": {
+      "before": "e6bfddf69283af4c3367a2191338a1d95486a73e3a898cf019390da7d5c483f1",
+      "after": "e6bfddf69283af4c3367a2191338a1d95486a73e3a898cf019390da7d5c483f1"
+    },
+    "ACT_UACT_proposal_C0": {
+      "before": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1",
+      "after": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1"
+    },
+    "RAIN_original": {
+      "before": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1",
+      "after": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1"
+    }
+  },
+  "policies": {
+    "official_PPO_pose_original": {
+      "description": "Official reward-trained PPO; no demonstration-initialization claim",
+      "episodes": 100,
+      "successes": 46,
+      "success_rate": 0.46,
+      "success_wilson95": [
+        0.36560808309024106,
+        0.5573513967663177
+      ],
+      "collision_rate": 0.28,
+      "collision_wilson95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "timeout_rate": 0.26,
+      "mean_maximum_coverage": 0.7140727278310806,
+      "mean_final_coverage": 0.6850303062517196,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.085607456043363,
+          "inference_batch_mean_ms": 0.2593000544584356,
+          "inference_batch_p95_ms": 0.286417844472453,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89640448
+        },
+        {
+          "wall_seconds": 7.869008049950935,
+          "inference_batch_mean_ms": 0.3122532964334823,
+          "inference_batch_p95_ms": 0.34667800646275276,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89712640
+        },
+        {
+          "wall_seconds": 1.1693890519673005,
+          "inference_batch_mean_ms": 0.33579600155995837,
+          "inference_batch_p95_ms": 0.37054860731586814,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89784832
+        },
+        {
+          "wall_seconds": 6.501257176976651,
+          "inference_batch_mean_ms": 0.24735032784519717,
+          "inference_batch_p95_ms": 0.28443104529287666,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89857024
+        },
+        {
+          "wall_seconds": 7.847723653016146,
+          "inference_batch_mean_ms": 0.30895560747012496,
+          "inference_batch_p95_ms": 0.3376777371158823,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89929216
+        },
+        {
+          "wall_seconds": 6.516852767963428,
+          "inference_batch_mean_ms": 0.2516868684324436,
+          "inference_batch_p95_ms": 0.2729701140196994,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90001408
+        },
+        {
+          "wall_seconds": 6.401416009000968,
+          "inference_batch_mean_ms": 0.24778403079835698,
+          "inference_batch_p95_ms": 0.2797048917273059,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90073600
+        },
+        {
+          "wall_seconds": 6.4935484289890155,
+          "inference_batch_mean_ms": 0.252212019986473,
+          "inference_batch_p95_ms": 0.28995320899412025,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90145792
+        },
+        {
+          "wall_seconds": 6.348867952998262,
+          "inference_batch_mean_ms": 0.24356380716199055,
+          "inference_batch_p95_ms": 0.27393426571507007,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90217984
+        },
+        {
+          "wall_seconds": 6.397702993010171,
+          "inference_batch_mean_ms": 0.2514096369850449,
+          "inference_batch_p95_ms": 0.2874748490285128,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90290176
+        }
+      ]
+    },
+    "ACT_UACT_proposal_C0": {
+      "description": "RAIN's released U-ACT proposal, no refinement; ACT-derived baseline",
+      "episodes": 100,
+      "successes": 22,
+      "success_rate": 0.22,
+      "success_wilson95": [
+        0.150012823846054,
+        0.31070353514985793
+      ],
+      "collision_rate": 0.28,
+      "collision_wilson95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "timeout_rate": 0.5,
+      "mean_maximum_coverage": 0.5479636347386986,
+      "mean_final_coverage": 0.438399999095127,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.2134268209920265,
+          "inference_batch_mean_ms": 1.2323920484050177,
+          "inference_batch_p95_ms": 8.639784963452257,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116267008
+        },
+        {
+          "wall_seconds": 6.717724336020183,
+          "inference_batch_mean_ms": 1.1952336810645647,
+          "inference_batch_p95_ms": 8.908778862678446,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116339200
+        },
+        {
+          "wall_seconds": 6.345116838987451,
+          "inference_batch_mean_ms": 1.1637967321439646,
+          "inference_batch_p95_ms": 8.690252073574811,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116411392
+        },
+        {
+          "wall_seconds": 6.6788009669980966,
+          "inference_batch_mean_ms": 1.161943610641174,
+          "inference_batch_p95_ms": 8.653399493778124,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116483584
+        },
+        {
+          "wall_seconds": 6.595214652013965,
+          "inference_batch_mean_ms": 1.1650657004793175,
+          "inference_batch_p95_ms": 8.676955496775918,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116555776
+        },
+        {
+          "wall_seconds": 6.782945899001788,
+          "inference_batch_mean_ms": 1.1261250122333877,
+          "inference_batch_p95_ms": 8.482459158403799,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116627968
+        },
+        {
+          "wall_seconds": 6.663095238967799,
+          "inference_batch_mean_ms": 1.1411703369230963,
+          "inference_batch_p95_ms": 8.535542467143387,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116664320
+        },
+        {
+          "wall_seconds": 6.574668812972959,
+          "inference_batch_mean_ms": 1.15046479011653,
+          "inference_batch_p95_ms": 8.655334502691403,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116700672
+        },
+        {
+          "wall_seconds": 6.442682392022107,
+          "inference_batch_mean_ms": 1.1493391104158945,
+          "inference_batch_p95_ms": 8.615371264750138,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116737024
+        },
+        {
+          "wall_seconds": 6.531898100976832,
+          "inference_batch_mean_ms": 1.1450704757589847,
+          "inference_batch_p95_ms": 8.659394315327518,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116773376
+        }
+      ]
+    },
+    "RAIN_original": {
+      "description": "Released RAIN",
+      "episodes": 100,
+      "successes": 43,
+      "success_rate": 0.43,
+      "success_wilson95": [
+        0.33733298524110106,
+        0.5278461045078768
+      ],
+      "collision_rate": 0.33,
+      "collision_wilson95": [
+        0.24563122734128034,
+        0.4269465620490947
+      ],
+      "timeout_rate": 0.24,
+      "mean_maximum_coverage": 0.625357577400282,
+      "mean_final_coverage": 0.5530666681285947,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.417725620034616,
+          "inference_batch_mean_ms": 2.3255526670254767,
+          "inference_batch_p95_ms": 17.58540682203602,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127877120
+        },
+        {
+          "wall_seconds": 6.787600922980346,
+          "inference_batch_mean_ms": 2.891631444217637,
+          "inference_batch_p95_ms": 22.78605446626898,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127913472
+        },
+        {
+          "wall_seconds": 3.9217805689550005,
+          "inference_batch_mean_ms": 2.271703064616304,
+          "inference_batch_p95_ms": 17.57823425286915,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127949824
+        },
+        {
+          "wall_seconds": 6.833207294985186,
+          "inference_batch_mean_ms": 2.3532613427960314,
+          "inference_batch_p95_ms": 17.634832768817432,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127986176
+        },
+        {
+          "wall_seconds": 6.614958680002019,
+          "inference_batch_mean_ms": 2.24160526326159,
+          "inference_batch_p95_ms": 17.407879151869565,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128022528
+        },
+        {
+          "wall_seconds": 6.943519925989676,
+          "inference_batch_mean_ms": 2.260043524147477,
+          "inference_batch_p95_ms": 17.280368853244,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128058880
+        },
+        {
+          "wall_seconds": 6.835223697009496,
+          "inference_batch_mean_ms": 2.252306170121301,
+          "inference_batch_p95_ms": 17.319654315360822,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128095232
+        },
+        {
+          "wall_seconds": 6.77591211796971,
+          "inference_batch_mean_ms": 2.2903440354275517,
+          "inference_batch_p95_ms": 17.38062151998747,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128131584
+        },
+        {
+          "wall_seconds": 6.649770118005108,
+          "inference_batch_mean_ms": 2.2811183729209006,
+          "inference_batch_p95_ms": 17.481314649921842,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128167936
+        },
+        {
+          "wall_seconds": 6.802389790012967,
+          "inference_batch_mean_ms": 2.274237420060672,
+          "inference_batch_p95_ms": 17.54719785240013,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128204288
+        }
+      ]
+    }
+  },
+  "requested_algorithms_not_tested": {
+    "original_DP": "No eligible three-dimensional state PushT checkpoint available",
+    "RNR-DP": "Official source/data available; no public trained PushT checkpoint identified",
+    "A2A": "Official RoboVerse source available; no public trained ManiSkill PushT checkpoint identified",
+    "PPO_demonstration_initialization": "No such checkpoint supplied; official PPO is reported separately"
+  }
+}

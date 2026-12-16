@@ -1,0 +1,80 @@
+{
+  "episodes": [
+    {
+      "name": "episode_0000.npz",
+      "bytes": 6865140,
+      "sha256": "286ec9f2201a6e35984e33fceab6c0abe3a9a909ea5cf69342edc5796f53a8a3"
+    },
+    {
+      "name": "episode_0001.npz",
+      "bytes": 4796159,
+      "sha256": "68140b96f78c80b5ce4aa7f6c33b5d06fae806e3d6d7815c1a31d8da2a8590f2"
+    },
+    {
+      "name": "episode_0002.npz",
+      "bytes": 8219063,
+      "sha256": "349e6df27253869051782cdd09bc1ece9661e69c6f36185088ed8371286fa0b3"
+    },
+    {
+      "name": "episode_0003.npz",
+      "bytes": 5114770,
+      "sha256": "67f1c5e1dd2b798632d6baa38e2ddd0fa69a020810da666eaddab20a92dc62e6"
+    },
+    {
+      "name": "episode_0004.npz",
+      "bytes": 5207624,
+      "sha256": "0129b996e070391d66f4ed91521378e8c4a23270a45f8ba6973c9e6b6749d7c7"
+    },
+    {
+      "name": "episode_0005.npz",
+      "bytes": 7215101,
+      "sha256": "b7a5891a74816a79afbfc3a69a29ca86c258d8a965e2fd35e72192d958c1d9ea"
+    },
+    {
+      "name": "episode_0006.npz",
+      "bytes": 7578260,
+      "sha256": "0a77354f9c33d0fa4af239c6f59af703edf0c979c6c33ad3f9006d2b4465bfb7"
+    },
+    {
+      "name": "episode_0007.npz",
+      "bytes": 6892077,
+      "sha256": "13963f5a5cf78ade1b9615267dcdea3e2dcf3d28d460044ce99aaf34c85321e9"
+    },
+    {
+      "name": "episode_0008.npz",
+      "bytes": 8770135,
+      "sha256": "7f9cf5bffe6a6be834eed1cae13b23fc471cf03a8ce5f231ca244a821bf1729a"
+    },
+    {
+      "name": "episode_0009.npz",
+      "bytes": 5905434,
+      "sha256": "b0f4fdd53ab6f8dfc6e4ea48a03b68a6c9ef23d88eacd8d26d06e7e3f520f3ab"
+    },
+    {
+      "name": "episode_0010.npz",
+      "bytes": 4531812,
+      "sha256": "063ca5ba64974ced134efbaa0d842f59166c591e3bb6fec21b366e11ae499ff2"
+    },
+    {
+      "name": "episode_0011.npz",
+      "bytes": 7945406,
+      "sha256": "33883bf47c4e41e63a5a93e711bea9e30861f853ccd1de7b12d1484662ba6a8d"
+    },
+    {
+      "name": "episode_0012.npz",
+      "bytes": 4352795,
+      "sha256": "3493c1f48b5ce8a662173d52a6efd185294b4fcf304cee7769bac1aedc305e2c"
+    },
+    {
+      "name": "episode_0013.npz",
+      "bytes": 7754626,
+      "sha256": "3750b4ef322cc16801b009b343dd985b71df951b06241747614b43de96ba3f71"
+    },
+    {
+      "name": "episode_0014.npz",
+      "bytes": 8151945,
+      "sha256": "9e1445d2342c866c7249e2e90808dd91772957df92b699b437619b893cf946b0"
+    }
+  ],
+  "scope": "initial accepted subset; collection still running"
+}

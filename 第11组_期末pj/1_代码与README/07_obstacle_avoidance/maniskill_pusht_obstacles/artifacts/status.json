@@ -1,0 +1,24 @@
+{
+  "status": "running",
+  "stage": "obstacle_PPO",
+  "physical_gpu": 2,
+  "implementation_revision": 1,
+  "extra_aborted_environment_steps": 2097152,
+  "optimizer_updates": 0,
+  "running": {
+    "task": "obstacle_PPO",
+    "pid": 68282,
+    "log": "/home/catlab/maniskill_pusht_obstacles_20261116/logs/obstacle_PPO.log",
+    "physical_gpu": 2
+  },
+  "updated_beijing": "2026-11-16T16:18:16.273425+08:00",
+  "coordinator_pid": 68273,
+  "completed_training": [],
+  "registered_training": [
+    "ppo",
+    "ACT_official",
+    "ACT_transfer",
+    "ACT_official_corrected",
+    "ACT_transfer_corrected"
+  ]
+}

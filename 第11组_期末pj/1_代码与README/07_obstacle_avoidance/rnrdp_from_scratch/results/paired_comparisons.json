@@ -1,0 +1,23 @@
+{
+  "official_PPO_pose_original": {
+    "RNR_minus_baseline_success_rate": -0.11,
+    "paired_layout_bootstrap95": [
+      -0.2,
+      -0.029750000000003638
+    ]
+  },
+  "ACT_UACT_proposal_C0": {
+    "RNR_minus_baseline_success_rate": 0.13,
+    "paired_layout_bootstrap95": [
+      0.04,
+      0.22
+    ]
+  },
+  "RAIN_original": {
+    "RNR_minus_baseline_success_rate": -0.08,
+    "paired_layout_bootstrap95": [
+      -0.16,
+      -0.01
+    ]
+  }
+}

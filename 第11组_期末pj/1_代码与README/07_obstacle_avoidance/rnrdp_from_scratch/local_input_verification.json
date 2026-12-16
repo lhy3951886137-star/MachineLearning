@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "frozen_source_files": 22,
+  "dataset_sha256": "c1b4b991122bed0b0c18de0b1739a9cf15ec43a538e48bae378f552eb5e9959a",
+  "note": "Local source/data match protocol frozen before the remote formal training."
+}

@@ -1,0 +1,16 @@
+{
+  "reason": "Auditor used parent post[t-1] (current frame) to check previous observation; correct previous reference is parent pre[t-1]",
+  "archive": "/home/catlab/pusht_act_20261101/round4_dp_20261104/artifacts/recovery_revision0",
+  "changed_file": "audit_continuous_recovery.py",
+  "old_source_sha256": "14e688eaf4f715737f555ed706040ad6a88bf119ed24883277b5dd2365bc9f18",
+  "new_source_sha256": "735d22ff75605d2eb68edb5c609b73e86fe909e6443b44e9618414144d84ea1c",
+  "old_manifest_sha256": "9837aac1c080a4ce5bb6f358bf192dfb0809ac0e25c5be13581b2219878574db",
+  "new_manifest_sha256": "ca2f8bc84f1838b86c6936a5d3bec21c6a8cb14c58f7f72343b8f70090d10a0b",
+  "protocol_sha256": "90a241efdc28ec98f842da6741de4f5bf8fe7be3b1962abab1e0f2bb5b2e94e4",
+  "configuration_changed": false,
+  "thresholds_changed": false,
+  "data_arrays_changed": false,
+  "data_arrays_verified": 84,
+  "optimizer_steps": 0,
+  "repaired_utc": "2026-11-07T05:24:30.243186+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "dataset": {
+    "trajectories": 714,
+    "transitions": 70639,
+    "source_sha256": "c1b4b991122bed0b0c18de0b1739a9cf15ec43a538e48bae378f552eb5e9959a",
+    "samples_compared_bitwise_to_original": 1556,
+    "observation_shape": [
+      70639,
+      2,
+      31
+    ],
+    "action_shape": [
+      70639,
+      32,
+      6
+    ],
+    "raw_action_min": -3.3002607822418213,
+    "raw_action_max": 3.6115221977233887,
+    "padding": "unchanged official padding: zero first act_dim-1 components, repeat final component",
+    "no_extra_demonstrations_generated": true
+  },
+  "inference_compared_actions": [
+    8,
+    10,
+    6
+  ],
+  "maximum_action_error_vs_unmodified_official_rollout": 6.384216248989105e-07,
+  "benchmark_updates": 50,
+  "benchmark_start_loss": 1.1236271858215332,
+  "benchmark_end_loss": 0.6527101993560791,
+  "training_update_median_seconds": 0.04550264499266632,
+  "max_memory_allocated_bytes": 963167744,
+  "training_precision": "bfloat16 autocast; float32 parameters, EMA and inference",
+  "official_agent_sha256": "d11b2a0cc2b53af960f45ac5b03bd3b732235bedbcd63db91cbad03838300378",
+  "benchmark_weights_discarded_before_formal_training": true
+}

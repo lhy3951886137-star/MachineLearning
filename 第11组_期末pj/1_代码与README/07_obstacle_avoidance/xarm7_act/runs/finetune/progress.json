@@ -1,0 +1,14 @@
+{
+  "stage": "finetune",
+  "step": 6000,
+  "total_steps": 6000,
+  "masked_action_L1": 0.14322197437286377,
+  "KL": 0.0006680842489004135,
+  "loss": 0.1499028205871582,
+  "gradient_norm": 10.871448516845703,
+  "elapsed_seconds": 510.19659519195557,
+  "updated_beijing": "2026-11-16T10:59:39.446351+08:00",
+  "physical_gpu": 2,
+  "best_step": 500,
+  "best_validation_prior_L1": 0.5077074917783821
+}

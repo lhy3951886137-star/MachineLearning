@@ -1,0 +1,2531 @@
+{
+  "environment": "full_random_v1",
+  "episodes": [
+    {
+      "index": 0,
+      "seed": 30000000,
+      "frames": 2299,
+      "partition": "train",
+      "rgb": "episode_0000_rgb.npy",
+      "metadata": "episode_0000.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 226001024
+    },
+    {
+      "index": 1,
+      "seed": 30000002,
+      "frames": 940,
+      "partition": "train",
+      "rgb": "episode_0001_rgb.npy",
+      "metadata": "episode_0001.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 92405888
+    },
+    {
+      "index": 2,
+      "seed": 30000004,
+      "frames": 2028,
+      "partition": "train",
+      "rgb": "episode_0002_rgb.npy",
+      "metadata": "episode_0002.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 199360640
+    },
+    {
+      "index": 3,
+      "seed": 30000006,
+      "frames": 2324,
+      "partition": "train",
+      "rgb": "episode_0003_rgb.npy",
+      "metadata": "episode_0003.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 228458624
+    },
+    {
+      "index": 4,
+      "seed": 30000007,
+      "frames": 2040,
+      "partition": "train",
+      "rgb": "episode_0004_rgb.npy",
+      "metadata": "episode_0004.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 200540288
+    },
+    {
+      "index": 5,
+      "seed": 30000008,
+      "frames": 1500,
+      "partition": "train",
+      "rgb": "episode_0005_rgb.npy",
+      "metadata": "episode_0005.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 147456128
+    },
+    {
+      "index": 6,
+      "seed": 30000010,
+      "frames": 995,
+      "partition": "validation",
+      "rgb": "episode_0006_rgb.npy",
+      "metadata": "episode_0006.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 97812608
+    },
+    {
+      "index": 7,
+      "seed": 30000011,
+      "frames": 1645,
+      "partition": "train",
+      "rgb": "episode_0007_rgb.npy",
+      "metadata": "episode_0007.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 161710208
+    },
+    {
+      "index": 8,
+      "seed": 30000012,
+      "frames": 897,
+      "partition": "train",
+      "rgb": "episode_0008_rgb.npy",
+      "metadata": "episode_0008.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 88178816
+    },
+    {
+      "index": 9,
+      "seed": 30000013,
+      "frames": 2103,
+      "partition": "train",
+      "rgb": "episode_0009_rgb.npy",
+      "metadata": "episode_0009.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 206733440
+    },
+    {
+      "index": 10,
+      "seed": 30000014,
+      "frames": 1215,
+      "partition": "train",
+      "rgb": "episode_0010_rgb.npy",
+      "metadata": "episode_0010.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 119439488
+    },
+    {
+      "index": 11,
+      "seed": 30000015,
+      "frames": 1365,
+      "partition": "train",
+      "rgb": "episode_0011_rgb.npy",
+      "metadata": "episode_0011.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 134185088
+    },
+    {
+      "index": 12,
+      "seed": 30000016,
+      "frames": 1335,
+      "partition": "train",
+      "rgb": "episode_0012_rgb.npy",
+      "metadata": "episode_0012.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 131235968
+    },
+    {
+      "index": 13,
+      "seed": 30000017,
+      "frames": 1921,
+      "partition": "validation",
+      "rgb": "episode_0013_rgb.npy",
+      "metadata": "episode_0013.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 188842112
+    },
+    {
+      "index": 14,
+      "seed": 30000018,
+      "frames": 1088,
+      "partition": "train",
+      "rgb": "episode_0014_rgb.npy",
+      "metadata": "episode_0014.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 106954880
+    },
+    {
+      "index": 15,
+      "seed": 30000019,
+      "frames": 1108,
+      "partition": "train",
+      "rgb": "episode_0015_rgb.npy",
+      "metadata": "episode_0015.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 108920960
+    },
+    {
+      "index": 16,
+      "seed": 30000020,
+      "frames": 1106,
+      "partition": "train",
+      "rgb": "episode_0016_rgb.npy",
+      "metadata": "episode_0016.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 108724352
+    },
+    {
+      "index": 17,
+      "seed": 30000021,
+      "frames": 1812,
+      "partition": "train",
+      "rgb": "episode_0017_rgb.npy",
+      "metadata": "episode_0017.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 178126976
+    },
+    {
+      "index": 18,
+      "seed": 30000022,
+      "frames": 1837,
+      "partition": "train",
+      "rgb": "episode_0018_rgb.npy",
+      "metadata": "episode_0018.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 180584576
+    },
+    {
+      "index": 19,
+      "seed": 30000024,
+      "frames": 977,
+      "partition": "train",
+      "rgb": "episode_0019_rgb.npy",
+      "metadata": "episode_0019.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 96043136
+    },
+    {
+      "index": 20,
+      "seed": 30000027,
+      "frames": 2183,
+      "partition": "train",
+      "rgb": "episode_0020_rgb.npy",
+      "metadata": "episode_0020.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 214597760
+    },
+    {
+      "index": 21,
+      "seed": 30000029,
+      "frames": 1030,
+      "partition": "train",
+      "rgb": "episode_0021_rgb.npy",
+      "metadata": "episode_0021.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 101253248
+    },
+    {
+      "index": 22,
+      "seed": 30000030,
+      "frames": 955,
+      "partition": "train",
+      "rgb": "episode_0022_rgb.npy",
+      "metadata": "episode_0022.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 93880448
+    },
+    {
+      "index": 23,
+      "seed": 30000031,
+      "frames": 1655,
+      "partition": "train",
+      "rgb": "episode_0023_rgb.npy",
+      "metadata": "episode_0023.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 162693248
+    },
+    {
+      "index": 24,
+      "seed": 30000032,
+      "frames": 1637,
+      "partition": "train",
+      "rgb": "episode_0024_rgb.npy",
+      "metadata": "episode_0024.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 160923776
+    },
+    {
+      "index": 25,
+      "seed": 30000033,
+      "frames": 1737,
+      "partition": "train",
+      "rgb": "episode_0025_rgb.npy",
+      "metadata": "episode_0025.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 170754176
+    },
+    {
+      "index": 26,
+      "seed": 30000034,
+      "frames": 2100,
+      "partition": "train",
+      "rgb": "episode_0026_rgb.npy",
+      "metadata": "episode_0026.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 206438528
+    },
+    {
+      "index": 27,
+      "seed": 30000035,
+      "frames": 1735,
+      "partition": "train",
+      "rgb": "episode_0027_rgb.npy",
+      "metadata": "episode_0027.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 170557568
+    },
+    {
+      "index": 28,
+      "seed": 30000037,
+      "frames": 917,
+      "partition": "train",
+      "rgb": "episode_0028_rgb.npy",
+      "metadata": "episode_0028.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 90144896
+    },
+    {
+      "index": 29,
+      "seed": 30000038,
+      "frames": 1488,
+      "partition": "train",
+      "rgb": "episode_0029_rgb.npy",
+      "metadata": "episode_0029.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 146276480
+    },
+    {
+      "index": 30,
+      "seed": 30000040,
+      "frames": 1975,
+      "partition": "train",
+      "rgb": "episode_0030_rgb.npy",
+      "metadata": "episode_0030.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 194150528
+    },
+    {
+      "index": 31,
+      "seed": 30000041,
+      "frames": 1634,
+      "partition": "train",
+      "rgb": "episode_0031_rgb.npy",
+      "metadata": "episode_0031.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 160628864
+    },
+    {
+      "index": 32,
+      "seed": 30000042,
+      "frames": 1545,
+      "partition": "train",
+      "rgb": "episode_0032_rgb.npy",
+      "metadata": "episode_0032.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 151879808
+    },
+    {
+      "index": 33,
+      "seed": 30000043,
+      "frames": 883,
+      "partition": "train",
+      "rgb": "episode_0033_rgb.npy",
+      "metadata": "episode_0033.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 86802560
+    },
+    {
+      "index": 34,
+      "seed": 30000044,
+      "frames": 1599,
+      "partition": "train",
+      "rgb": "episode_0034_rgb.npy",
+      "metadata": "episode_0034.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 157188224
+    },
+    {
+      "index": 35,
+      "seed": 30000045,
+      "frames": 1485,
+      "partition": "train",
+      "rgb": "episode_0035_rgb.npy",
+      "metadata": "episode_0035.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 145981568
+    },
+    {
+      "index": 36,
+      "seed": 30000046,
+      "frames": 1005,
+      "partition": "train",
+      "rgb": "episode_0036_rgb.npy",
+      "metadata": "episode_0036.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 98795648
+    },
+    {
+      "index": 37,
+      "seed": 30000049,
+      "frames": 1432,
+      "partition": "train",
+      "rgb": "episode_0037_rgb.npy",
+      "metadata": "episode_0037.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 140771456
+    },
+    {
+      "index": 38,
+      "seed": 30000050,
+      "frames": 1312,
+      "partition": "train",
+      "rgb": "episode_0038_rgb.npy",
+      "metadata": "episode_0038.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 128974976
+    },
+    {
+      "index": 39,
+      "seed": 30000052,
+      "frames": 1003,
+      "partition": "train",
+      "rgb": "episode_0039_rgb.npy",
+      "metadata": "episode_0039.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 98599040
+    },
+    {
+      "index": 40,
+      "seed": 30000053,
+      "frames": 1315,
+      "partition": "train",
+      "rgb": "episode_0040_rgb.npy",
+      "metadata": "episode_0040.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 129269888
+    },
+    {
+      "index": 41,
+      "seed": 30000054,
+      "frames": 1543,
+      "partition": "train",
+      "rgb": "episode_0041_rgb.npy",
+      "metadata": "episode_0041.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 151683200
+    },
+    {
+      "index": 42,
+      "seed": 30000055,
+      "frames": 731,
+      "partition": "train",
+      "rgb": "episode_0042_rgb.npy",
+      "metadata": "episode_0042.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 71860352
+    },
+    {
+      "index": 43,
+      "seed": 30000056,
+      "frames": 923,
+      "partition": "train",
+      "rgb": "episode_0043_rgb.npy",
+      "metadata": "episode_0043.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 90734720
+    },
+    {
+      "index": 44,
+      "seed": 30000057,
+      "frames": 1419,
+      "partition": "validation",
+      "rgb": "episode_0044_rgb.npy",
+      "metadata": "episode_0044.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 139493504
+    },
+    {
+      "index": 45,
+      "seed": 30000059,
+      "frames": 792,
+      "partition": "train",
+      "rgb": "episode_0045_rgb.npy",
+      "metadata": "episode_0045.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 77856896
+    },
+    {
+      "index": 46,
+      "seed": 30000060,
+      "frames": 1348,
+      "partition": "train",
+      "rgb": "episode_0046_rgb.npy",
+      "metadata": "episode_0046.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 132513920
+    },
+    {
+      "index": 47,
+      "seed": 30000061,
+      "frames": 1765,
+      "partition": "train",
+      "rgb": "episode_0047_rgb.npy",
+      "metadata": "episode_0047.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 173506688
+    },
+    {
+      "index": 48,
+      "seed": 30000062,
+      "frames": 890,
+      "partition": "train",
+      "rgb": "episode_0048_rgb.npy",
+      "metadata": "episode_0048.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 87490688
+    },
+    {
+      "index": 49,
+      "seed": 30000063,
+      "frames": 2268,
+      "partition": "train",
+      "rgb": "episode_0049_rgb.npy",
+      "metadata": "episode_0049.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 222953600
+    },
+    {
+      "index": 50,
+      "seed": 30000064,
+      "frames": 1600,
+      "partition": "train",
+      "rgb": "episode_0050_rgb.npy",
+      "metadata": "episode_0050.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 157286528
+    },
+    {
+      "index": 51,
+      "seed": 30000065,
+      "frames": 1228,
+      "partition": "train",
+      "rgb": "episode_0051_rgb.npy",
+      "metadata": "episode_0051.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 120717440
+    },
+    {
+      "index": 52,
+      "seed": 30000066,
+      "frames": 1344,
+      "partition": "train",
+      "rgb": "episode_0052_rgb.npy",
+      "metadata": "episode_0052.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 132120704
+    },
+    {
+      "index": 53,
+      "seed": 30000067,
+      "frames": 1496,
+      "partition": "train",
+      "rgb": "episode_0053_rgb.npy",
+      "metadata": "episode_0053.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 147062912
+    },
+    {
+      "index": 54,
+      "seed": 30000068,
+      "frames": 1315,
+      "partition": "train",
+      "rgb": "episode_0054_rgb.npy",
+      "metadata": "episode_0054.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 129269888
+    },
+    {
+      "index": 55,
+      "seed": 30000070,
+      "frames": 1163,
+      "partition": "train",
+      "rgb": "episode_0055_rgb.npy",
+      "metadata": "episode_0055.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 114327680
+    },
+    {
+      "index": 56,
+      "seed": 30000071,
+      "frames": 973,
+      "partition": "train",
+      "rgb": "episode_0056_rgb.npy",
+      "metadata": "episode_0056.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 95649920
+    },
+    {
+      "index": 57,
+      "seed": 30000072,
+      "frames": 1318,
+      "partition": "validation",
+      "rgb": "episode_0057_rgb.npy",
+      "metadata": "episode_0057.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 129564800
+    },
+    {
+      "index": 58,
+      "seed": 30000073,
+      "frames": 2138,
+      "partition": "train",
+      "rgb": "episode_0058_rgb.npy",
+      "metadata": "episode_0058.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 210174080
+    },
+    {
+      "index": 59,
+      "seed": 30000074,
+      "frames": 872,
+      "partition": "train",
+      "rgb": "episode_0059_rgb.npy",
+      "metadata": "episode_0059.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 85721216
+    },
+    {
+      "index": 60,
+      "seed": 30000075,
+      "frames": 1754,
+      "partition": "validation",
+      "rgb": "episode_0060_rgb.npy",
+      "metadata": "episode_0060.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 172425344
+    },
+    {
+      "index": 61,
+      "seed": 30000077,
+      "frames": 1134,
+      "partition": "train",
+      "rgb": "episode_0061_rgb.npy",
+      "metadata": "episode_0061.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 111476864
+    },
+    {
+      "index": 62,
+      "seed": 30000078,
+      "frames": 2180,
+      "partition": "train",
+      "rgb": "episode_0062_rgb.npy",
+      "metadata": "episode_0062.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 214302848
+    },
+    {
+      "index": 63,
+      "seed": 30000079,
+      "frames": 1610,
+      "partition": "validation",
+      "rgb": "episode_0063_rgb.npy",
+      "metadata": "episode_0063.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 158269568
+    },
+    {
+      "index": 64,
+      "seed": 30000080,
+      "frames": 1904,
+      "partition": "train",
+      "rgb": "episode_0064_rgb.npy",
+      "metadata": "episode_0064.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 187170944
+    },
+    {
+      "index": 65,
+      "seed": 30000081,
+      "frames": 1923,
+      "partition": "train",
+      "rgb": "episode_0065_rgb.npy",
+      "metadata": "episode_0065.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 189038720
+    },
+    {
+      "index": 66,
+      "seed": 30000084,
+      "frames": 843,
+      "partition": "train",
+      "rgb": "episode_0066_rgb.npy",
+      "metadata": "episode_0066.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 82870400
+    },
+    {
+      "index": 67,
+      "seed": 30000085,
+      "frames": 1964,
+      "partition": "train",
+      "rgb": "episode_0067_rgb.npy",
+      "metadata": "episode_0067.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 193069184
+    },
+    {
+      "index": 68,
+      "seed": 30000087,
+      "frames": 1543,
+      "partition": "train",
+      "rgb": "episode_0068_rgb.npy",
+      "metadata": "episode_0068.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 151683200
+    },
+    {
+      "index": 69,
+      "seed": 30000088,
+      "frames": 1818,
+      "partition": "train",
+      "rgb": "episode_0069_rgb.npy",
+      "metadata": "episode_0069.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 178716800
+    },
+    {
+      "index": 70,
+      "seed": 30000089,
+      "frames": 2053,
+      "partition": "train",
+      "rgb": "episode_0070_rgb.npy",
+      "metadata": "episode_0070.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 201818240
+    },
+    {
+      "index": 71,
+      "seed": 30000090,
+      "frames": 1075,
+      "partition": "train",
+      "rgb": "episode_0071_rgb.npy",
+      "metadata": "episode_0071.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 105676928
+    },
+    {
+      "index": 72,
+      "seed": 30000092,
+      "frames": 1415,
+      "partition": "train",
+      "rgb": "episode_0072_rgb.npy",
+      "metadata": "episode_0072.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 139100288
+    },
+    {
+      "index": 73,
+      "seed": 30000093,
+      "frames": 2210,
+      "partition": "train",
+      "rgb": "episode_0073_rgb.npy",
+      "metadata": "episode_0073.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 217251968
+    },
+    {
+      "index": 74,
+      "seed": 30000094,
+      "frames": 2073,
+      "partition": "validation",
+      "rgb": "episode_0074_rgb.npy",
+      "metadata": "episode_0074.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 203784320
+    },
+    {
+      "index": 75,
+      "seed": 30000095,
+      "frames": 1428,
+      "partition": "train",
+      "rgb": "episode_0075_rgb.npy",
+      "metadata": "episode_0075.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 140378240
+    },
+    {
+      "index": 76,
+      "seed": 30000096,
+      "frames": 1947,
+      "partition": "train",
+      "rgb": "episode_0076_rgb.npy",
+      "metadata": "episode_0076.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 191398016
+    },
+    {
+      "index": 77,
+      "seed": 30000097,
+      "frames": 1834,
+      "partition": "validation",
+      "rgb": "episode_0077_rgb.npy",
+      "metadata": "episode_0077.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 180289664
+    },
+    {
+      "index": 78,
+      "seed": 30000098,
+      "frames": 1385,
+      "partition": "train",
+      "rgb": "episode_0078_rgb.npy",
+      "metadata": "episode_0078.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 136151168
+    },
+    {
+      "index": 79,
+      "seed": 30000099,
+      "frames": 2214,
+      "partition": "validation",
+      "rgb": "episode_0079_rgb.npy",
+      "metadata": "episode_0079.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 217645184
+    },
+    {
+      "index": 80,
+      "seed": 30000100,
+      "frames": 2364,
+      "partition": "train",
+      "rgb": "episode_0080_rgb.npy",
+      "metadata": "episode_0080.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 232390784
+    },
+    {
+      "index": 81,
+      "seed": 30000101,
+      "frames": 1281,
+      "partition": "train",
+      "rgb": "episode_0081_rgb.npy",
+      "metadata": "episode_0081.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 125927552
+    },
+    {
+      "index": 82,
+      "seed": 30000102,
+      "frames": 1066,
+      "partition": "validation",
+      "rgb": "episode_0082_rgb.npy",
+      "metadata": "episode_0082.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 104792192
+    },
+    {
+      "index": 83,
+      "seed": 30000103,
+      "frames": 1410,
+      "partition": "train",
+      "rgb": "episode_0083_rgb.npy",
+      "metadata": "episode_0083.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 138608768
+    },
+    {
+      "index": 84,
+      "seed": 30000105,
+      "frames": 1898,
+      "partition": "train",
+      "rgb": "episode_0084_rgb.npy",
+      "metadata": "episode_0084.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 186581120
+    },
+    {
+      "index": 85,
+      "seed": 30000106,
+      "frames": 1916,
+      "partition": "train",
+      "rgb": "episode_0085_rgb.npy",
+      "metadata": "episode_0085.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 188350592
+    },
+    {
+      "index": 86,
+      "seed": 30000107,
+      "frames": 1304,
+      "partition": "train",
+      "rgb": "episode_0086_rgb.npy",
+      "metadata": "episode_0086.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 128188544
+    },
+    {
+      "index": 87,
+      "seed": 30000108,
+      "frames": 1089,
+      "partition": "train",
+      "rgb": "episode_0087_rgb.npy",
+      "metadata": "episode_0087.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 107053184
+    },
+    {
+      "index": 88,
+      "seed": 30000110,
+      "frames": 1463,
+      "partition": "train",
+      "rgb": "episode_0088_rgb.npy",
+      "metadata": "episode_0088.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 143818880
+    },
+    {
+      "index": 89,
+      "seed": 30000111,
+      "frames": 1870,
+      "partition": "train",
+      "rgb": "episode_0089_rgb.npy",
+      "metadata": "episode_0089.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 183828608
+    },
+    {
+      "index": 90,
+      "seed": 30000112,
+      "frames": 1730,
+      "partition": "train",
+      "rgb": "episode_0090_rgb.npy",
+      "metadata": "episode_0090.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 170066048
+    },
+    {
+      "index": 91,
+      "seed": 30000114,
+      "frames": 1570,
+      "partition": "train",
+      "rgb": "episode_0091_rgb.npy",
+      "metadata": "episode_0091.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 154337408
+    },
+    {
+      "index": 92,
+      "seed": 30000115,
+      "frames": 2346,
+      "partition": "train",
+      "rgb": "episode_0092_rgb.npy",
+      "metadata": "episode_0092.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 230621312
+    },
+    {
+      "index": 93,
+      "seed": 30000116,
+      "frames": 1372,
+      "partition": "train",
+      "rgb": "episode_0093_rgb.npy",
+      "metadata": "episode_0093.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 134873216
+    },
+    {
+      "index": 94,
+      "seed": 30000118,
+      "frames": 2335,
+      "partition": "train",
+      "rgb": "episode_0094_rgb.npy",
+      "metadata": "episode_0094.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 229539968
+    },
+    {
+      "index": 95,
+      "seed": 30000119,
+      "frames": 1358,
+      "partition": "train",
+      "rgb": "episode_0095_rgb.npy",
+      "metadata": "episode_0095.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 133496960
+    },
+    {
+      "index": 96,
+      "seed": 30000120,
+      "frames": 1165,
+      "partition": "train",
+      "rgb": "episode_0096_rgb.npy",
+      "metadata": "episode_0096.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 114524288
+    },
+    {
+      "index": 97,
+      "seed": 30000123,
+      "frames": 1690,
+      "partition": "train",
+      "rgb": "episode_0097_rgb.npy",
+      "metadata": "episode_0097.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 166133888
+    },
+    {
+      "index": 98,
+      "seed": 30000124,
+      "frames": 1426,
+      "partition": "validation",
+      "rgb": "episode_0098_rgb.npy",
+      "metadata": "episode_0098.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 140181632
+    },
+    {
+      "index": 99,
+      "seed": 30000125,
+      "frames": 1130,
+      "partition": "train",
+      "rgb": "episode_0099_rgb.npy",
+      "metadata": "episode_0099.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 111083648
+    },
+    {
+      "index": 100,
+      "seed": 30000126,
+      "frames": 1128,
+      "partition": "train",
+      "rgb": "episode_0100_rgb.npy",
+      "metadata": "episode_0100.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 110887040
+    },
+    {
+      "index": 101,
+      "seed": 30000127,
+      "frames": 1613,
+      "partition": "train",
+      "rgb": "episode_0101_rgb.npy",
+      "metadata": "episode_0101.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 158564480
+    },
+    {
+      "index": 102,
+      "seed": 30000128,
+      "frames": 1444,
+      "partition": "train",
+      "rgb": "episode_0102_rgb.npy",
+      "metadata": "episode_0102.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 141951104
+    },
+    {
+      "index": 103,
+      "seed": 30000129,
+      "frames": 1038,
+      "partition": "train",
+      "rgb": "episode_0103_rgb.npy",
+      "metadata": "episode_0103.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 102039680
+    },
+    {
+      "index": 104,
+      "seed": 30000130,
+      "frames": 1390,
+      "partition": "train",
+      "rgb": "episode_0104_rgb.npy",
+      "metadata": "episode_0104.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 136642688
+    },
+    {
+      "index": 105,
+      "seed": 30000131,
+      "frames": 846,
+      "partition": "train",
+      "rgb": "episode_0105_rgb.npy",
+      "metadata": "episode_0105.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 83165312
+    },
+    {
+      "index": 106,
+      "seed": 30000132,
+      "frames": 966,
+      "partition": "train",
+      "rgb": "episode_0106_rgb.npy",
+      "metadata": "episode_0106.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 94961792
+    },
+    {
+      "index": 107,
+      "seed": 30000133,
+      "frames": 1659,
+      "partition": "validation",
+      "rgb": "episode_0107_rgb.npy",
+      "metadata": "episode_0107.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 163086464
+    },
+    {
+      "index": 108,
+      "seed": 30000134,
+      "frames": 1383,
+      "partition": "train",
+      "rgb": "episode_0108_rgb.npy",
+      "metadata": "episode_0108.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 135954560
+    },
+    {
+      "index": 109,
+      "seed": 30000136,
+      "frames": 647,
+      "partition": "train",
+      "rgb": "episode_0109_rgb.npy",
+      "metadata": "episode_0109.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 63602816
+    },
+    {
+      "index": 110,
+      "seed": 30000137,
+      "frames": 950,
+      "partition": "train",
+      "rgb": "episode_0110_rgb.npy",
+      "metadata": "episode_0110.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 93388928
+    },
+    {
+      "index": 111,
+      "seed": 30000138,
+      "frames": 1428,
+      "partition": "train",
+      "rgb": "episode_0111_rgb.npy",
+      "metadata": "episode_0111.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 140378240
+    },
+    {
+      "index": 112,
+      "seed": 30000140,
+      "frames": 1895,
+      "partition": "train",
+      "rgb": "episode_0112_rgb.npy",
+      "metadata": "episode_0112.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 186286208
+    },
+    {
+      "index": 113,
+      "seed": 30000142,
+      "frames": 2226,
+      "partition": "train",
+      "rgb": "episode_0113_rgb.npy",
+      "metadata": "episode_0113.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 218824832
+    },
+    {
+      "index": 114,
+      "seed": 30000143,
+      "frames": 1345,
+      "partition": "train",
+      "rgb": "episode_0114_rgb.npy",
+      "metadata": "episode_0114.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 132219008
+    },
+    {
+      "index": 115,
+      "seed": 30000144,
+      "frames": 1994,
+      "partition": "train",
+      "rgb": "episode_0115_rgb.npy",
+      "metadata": "episode_0115.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 196018304
+    },
+    {
+      "index": 116,
+      "seed": 30000146,
+      "frames": 1553,
+      "partition": "train",
+      "rgb": "episode_0116_rgb.npy",
+      "metadata": "episode_0116.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 152666240
+    },
+    {
+      "index": 117,
+      "seed": 30000147,
+      "frames": 819,
+      "partition": "train",
+      "rgb": "episode_0117_rgb.npy",
+      "metadata": "episode_0117.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 80511104
+    },
+    {
+      "index": 118,
+      "seed": 30000148,
+      "frames": 2284,
+      "partition": "train",
+      "rgb": "episode_0118_rgb.npy",
+      "metadata": "episode_0118.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 224526464
+    },
+    {
+      "index": 119,
+      "seed": 30000149,
+      "frames": 1350,
+      "partition": "train",
+      "rgb": "episode_0119_rgb.npy",
+      "metadata": "episode_0119.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 132710528
+    },
+    {
+      "index": 120,
+      "seed": 30000151,
+      "frames": 1691,
+      "partition": "train",
+      "rgb": "episode_0120_rgb.npy",
+      "metadata": "episode_0120.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 166232192
+    },
+    {
+      "index": 121,
+      "seed": 30000152,
+      "frames": 1676,
+      "partition": "train",
+      "rgb": "episode_0121_rgb.npy",
+      "metadata": "episode_0121.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 164757632
+    },
+    {
+      "index": 122,
+      "seed": 30000153,
+      "frames": 1230,
+      "partition": "train",
+      "rgb": "episode_0122_rgb.npy",
+      "metadata": "episode_0122.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 120914048
+    },
+    {
+      "index": 123,
+      "seed": 30000154,
+      "frames": 518,
+      "partition": "train",
+      "rgb": "episode_0123_rgb.npy",
+      "metadata": "episode_0123.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 50921600
+    },
+    {
+      "index": 124,
+      "seed": 30000155,
+      "frames": 1734,
+      "partition": "train",
+      "rgb": "episode_0124_rgb.npy",
+      "metadata": "episode_0124.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 170459264
+    },
+    {
+      "index": 125,
+      "seed": 30000156,
+      "frames": 1668,
+      "partition": "train",
+      "rgb": "episode_0125_rgb.npy",
+      "metadata": "episode_0125.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 163971200
+    },
+    {
+      "index": 126,
+      "seed": 30000157,
+      "frames": 1598,
+      "partition": "train",
+      "rgb": "episode_0126_rgb.npy",
+      "metadata": "episode_0126.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 157089920
+    },
+    {
+      "index": 127,
+      "seed": 30000159,
+      "frames": 1729,
+      "partition": "train",
+      "rgb": "episode_0127_rgb.npy",
+      "metadata": "episode_0127.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 169967744
+    },
+    {
+      "index": 128,
+      "seed": 30000160,
+      "frames": 1043,
+      "partition": "train",
+      "rgb": "episode_0128_rgb.npy",
+      "metadata": "episode_0128.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 102531200
+    },
+    {
+      "index": 129,
+      "seed": 30000161,
+      "frames": 1632,
+      "partition": "train",
+      "rgb": "episode_0129_rgb.npy",
+      "metadata": "episode_0129.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 160432256
+    },
+    {
+      "index": 130,
+      "seed": 30000162,
+      "frames": 1863,
+      "partition": "train",
+      "rgb": "episode_0130_rgb.npy",
+      "metadata": "episode_0130.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 183140480
+    },
+    {
+      "index": 131,
+      "seed": 30000163,
+      "frames": 2203,
+      "partition": "train",
+      "rgb": "episode_0131_rgb.npy",
+      "metadata": "episode_0131.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 216563840
+    },
+    {
+      "index": 132,
+      "seed": 30000165,
+      "frames": 1913,
+      "partition": "validation",
+      "rgb": "episode_0132_rgb.npy",
+      "metadata": "episode_0132.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 188055680
+    },
+    {
+      "index": 133,
+      "seed": 30000168,
+      "frames": 1680,
+      "partition": "train",
+      "rgb": "episode_0133_rgb.npy",
+      "metadata": "episode_0133.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 165150848
+    },
+    {
+      "index": 134,
+      "seed": 30000169,
+      "frames": 1472,
+      "partition": "train",
+      "rgb": "episode_0134_rgb.npy",
+      "metadata": "episode_0134.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 144703616
+    },
+    {
+      "index": 135,
+      "seed": 30000170,
+      "frames": 2237,
+      "partition": "train",
+      "rgb": "episode_0135_rgb.npy",
+      "metadata": "episode_0135.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 219906176
+    },
+    {
+      "index": 136,
+      "seed": 30000171,
+      "frames": 802,
+      "partition": "train",
+      "rgb": "episode_0136_rgb.npy",
+      "metadata": "episode_0136.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 78839936
+    },
+    {
+      "index": 137,
+      "seed": 30000172,
+      "frames": 1164,
+      "partition": "train",
+      "rgb": "episode_0137_rgb.npy",
+      "metadata": "episode_0137.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 114425984
+    },
+    {
+      "index": 138,
+      "seed": 30000173,
+      "frames": 1587,
+      "partition": "train",
+      "rgb": "episode_0138_rgb.npy",
+      "metadata": "episode_0138.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 156008576
+    },
+    {
+      "index": 139,
+      "seed": 30000174,
+      "frames": 728,
+      "partition": "validation",
+      "rgb": "episode_0139_rgb.npy",
+      "metadata": "episode_0139.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 71565440
+    },
+    {
+      "index": 140,
+      "seed": 30000175,
+      "frames": 1487,
+      "partition": "train",
+      "rgb": "episode_0140_rgb.npy",
+      "metadata": "episode_0140.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 146178176
+    },
+    {
+      "index": 141,
+      "seed": 30000177,
+      "frames": 1874,
+      "partition": "train",
+      "rgb": "episode_0141_rgb.npy",
+      "metadata": "episode_0141.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 184221824
+    },
+    {
+      "index": 142,
+      "seed": 30000178,
+      "frames": 1601,
+      "partition": "train",
+      "rgb": "episode_0142_rgb.npy",
+      "metadata": "episode_0142.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 157384832
+    },
+    {
+      "index": 143,
+      "seed": 30000179,
+      "frames": 1324,
+      "partition": "train",
+      "rgb": "episode_0143_rgb.npy",
+      "metadata": "episode_0143.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 130154624
+    },
+    {
+      "index": 144,
+      "seed": 30000180,
+      "frames": 1399,
+      "partition": "train",
+      "rgb": "episode_0144_rgb.npy",
+      "metadata": "episode_0144.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 137527424
+    },
+    {
+      "index": 145,
+      "seed": 30000182,
+      "frames": 1088,
+      "partition": "train",
+      "rgb": "episode_0145_rgb.npy",
+      "metadata": "episode_0145.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 106954880
+    },
+    {
+      "index": 146,
+      "seed": 30000183,
+      "frames": 1212,
+      "partition": "train",
+      "rgb": "episode_0146_rgb.npy",
+      "metadata": "episode_0146.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 119144576
+    },
+    {
+      "index": 147,
+      "seed": 30000184,
+      "frames": 1199,
+      "partition": "train",
+      "rgb": "episode_0147_rgb.npy",
+      "metadata": "episode_0147.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 117866624
+    },
+    {
+      "index": 148,
+      "seed": 30000185,
+      "frames": 976,
+      "partition": "train",
+      "rgb": "episode_0148_rgb.npy",
+      "metadata": "episode_0148.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 95944832
+    },
+    {
+      "index": 149,
+      "seed": 30000186,
+      "frames": 1064,
+      "partition": "train",
+      "rgb": "episode_0149_rgb.npy",
+      "metadata": "episode_0149.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 104595584
+    },
+    {
+      "index": 150,
+      "seed": 30000189,
+      "frames": 1484,
+      "partition": "train",
+      "rgb": "episode_0150_rgb.npy",
+      "metadata": "episode_0150.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 145883264
+    },
+    {
+      "index": 151,
+      "seed": 30000190,
+      "frames": 2268,
+      "partition": "train",
+      "rgb": "episode_0151_rgb.npy",
+      "metadata": "episode_0151.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 222953600
+    },
+    {
+      "index": 152,
+      "seed": 30000191,
+      "frames": 1426,
+      "partition": "train",
+      "rgb": "episode_0152_rgb.npy",
+      "metadata": "episode_0152.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 140181632
+    },
+    {
+      "index": 153,
+      "seed": 30000192,
+      "frames": 1366,
+      "partition": "train",
+      "rgb": "episode_0153_rgb.npy",
+      "metadata": "episode_0153.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 134283392
+    },
+    {
+      "index": 154,
+      "seed": 30000193,
+      "frames": 1468,
+      "partition": "train",
+      "rgb": "episode_0154_rgb.npy",
+      "metadata": "episode_0154.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 144310400
+    },
+    {
+      "index": 155,
+      "seed": 30000195,
+      "frames": 1488,
+      "partition": "train",
+      "rgb": "episode_0155_rgb.npy",
+      "metadata": "episode_0155.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 146276480
+    },
+    {
+      "index": 156,
+      "seed": 30000196,
+      "frames": 1384,
+      "partition": "train",
+      "rgb": "episode_0156_rgb.npy",
+      "metadata": "episode_0156.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 136052864
+    },
+    {
+      "index": 157,
+      "seed": 30000197,
+      "frames": 2194,
+      "partition": "train",
+      "rgb": "episode_0157_rgb.npy",
+      "metadata": "episode_0157.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 215679104
+    },
+    {
+      "index": 158,
+      "seed": 30000198,
+      "frames": 1288,
+      "partition": "train",
+      "rgb": "episode_0158_rgb.npy",
+      "metadata": "episode_0158.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 126615680
+    },
+    {
+      "index": 159,
+      "seed": 30000201,
+      "frames": 1153,
+      "partition": "train",
+      "rgb": "episode_0159_rgb.npy",
+      "metadata": "episode_0159.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 113344640
+    },
+    {
+      "index": 160,
+      "seed": 30000205,
+      "frames": 2345,
+      "partition": "train",
+      "rgb": "episode_0160_rgb.npy",
+      "metadata": "episode_0160.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 230523008
+    },
+    {
+      "index": 161,
+      "seed": 30000206,
+      "frames": 2313,
+      "partition": "train",
+      "rgb": "episode_0161_rgb.npy",
+      "metadata": "episode_0161.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 227377280
+    },
+    {
+      "index": 162,
+      "seed": 30000208,
+      "frames": 1567,
+      "partition": "train",
+      "rgb": "episode_0162_rgb.npy",
+      "metadata": "episode_0162.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 154042496
+    },
+    {
+      "index": 163,
+      "seed": 30000210,
+      "frames": 1497,
+      "partition": "train",
+      "rgb": "episode_0163_rgb.npy",
+      "metadata": "episode_0163.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 147161216
+    },
+    {
+      "index": 164,
+      "seed": 30000212,
+      "frames": 1459,
+      "partition": "train",
+      "rgb": "episode_0164_rgb.npy",
+      "metadata": "episode_0164.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 143425664
+    },
+    {
+      "index": 165,
+      "seed": 30000213,
+      "frames": 1128,
+      "partition": "train",
+      "rgb": "episode_0165_rgb.npy",
+      "metadata": "episode_0165.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 110887040
+    },
+    {
+      "index": 166,
+      "seed": 30000214,
+      "frames": 1003,
+      "partition": "train",
+      "rgb": "episode_0166_rgb.npy",
+      "metadata": "episode_0166.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 98599040
+    },
+    {
+      "index": 167,
+      "seed": 30000215,
+      "frames": 949,
+      "partition": "train",
+      "rgb": "episode_0167_rgb.npy",
+      "metadata": "episode_0167.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 93290624
+    },
+    {
+      "index": 168,
+      "seed": 30000216,
+      "frames": 1510,
+      "partition": "train",
+      "rgb": "episode_0168_rgb.npy",
+      "metadata": "episode_0168.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 148439168
+    },
+    {
+      "index": 169,
+      "seed": 30000217,
+      "frames": 1626,
+      "partition": "train",
+      "rgb": "episode_0169_rgb.npy",
+      "metadata": "episode_0169.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 159842432
+    },
+    {
+      "index": 170,
+      "seed": 30000218,
+      "frames": 1740,
+      "partition": "train",
+      "rgb": "episode_0170_rgb.npy",
+      "metadata": "episode_0170.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 171049088
+    },
+    {
+      "index": 171,
+      "seed": 30000219,
+      "frames": 1634,
+      "partition": "train",
+      "rgb": "episode_0171_rgb.npy",
+      "metadata": "episode_0171.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 160628864
+    },
+    {
+      "index": 172,
+      "seed": 30000220,
+      "frames": 940,
+      "partition": "train",
+      "rgb": "episode_0172_rgb.npy",
+      "metadata": "episode_0172.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 92405888
+    },
+    {
+      "index": 173,
+      "seed": 30000221,
+      "frames": 1362,
+      "partition": "validation",
+      "rgb": "episode_0173_rgb.npy",
+      "metadata": "episode_0173.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 133890176
+    },
+    {
+      "index": 174,
+      "seed": 30000222,
+      "frames": 1536,
+      "partition": "train",
+      "rgb": "episode_0174_rgb.npy",
+      "metadata": "episode_0174.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 150995072
+    },
+    {
+      "index": 175,
+      "seed": 30000224,
+      "frames": 1971,
+      "partition": "train",
+      "rgb": "episode_0175_rgb.npy",
+      "metadata": "episode_0175.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 193757312
+    },
+    {
+      "index": 176,
+      "seed": 30000225,
+      "frames": 1462,
+      "partition": "train",
+      "rgb": "episode_0176_rgb.npy",
+      "metadata": "episode_0176.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 143720576
+    },
+    {
+      "index": 177,
+      "seed": 30000226,
+      "frames": 1833,
+      "partition": "train",
+      "rgb": "episode_0177_rgb.npy",
+      "metadata": "episode_0177.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 180191360
+    },
+    {
+      "index": 178,
+      "seed": 30000227,
+      "frames": 1615,
+      "partition": "train",
+      "rgb": "episode_0178_rgb.npy",
+      "metadata": "episode_0178.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 158761088
+    },
+    {
+      "index": 179,
+      "seed": 30000230,
+      "frames": 1668,
+      "partition": "train",
+      "rgb": "episode_0179_rgb.npy",
+      "metadata": "episode_0179.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 163971200
+    },
+    {
+      "index": 180,
+      "seed": 30000231,
+      "frames": 1985,
+      "partition": "train",
+      "rgb": "episode_0180_rgb.npy",
+      "metadata": "episode_0180.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 195133568
+    },
+    {
+      "index": 181,
+      "seed": 30000232,
+      "frames": 1435,
+      "partition": "train",
+      "rgb": "episode_0181_rgb.npy",
+      "metadata": "episode_0181.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 141066368
+    },
+    {
+      "index": 182,
+      "seed": 30000234,
+      "frames": 1662,
+      "partition": "validation",
+      "rgb": "episode_0182_rgb.npy",
+      "metadata": "episode_0182.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 163381376
+    },
+    {
+      "index": 183,
+      "seed": 30000235,
+      "frames": 1510,
+      "partition": "validation",
+      "rgb": "episode_0183_rgb.npy",
+      "metadata": "episode_0183.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 148439168
+    },
+    {
+      "index": 184,
+      "seed": 30000236,
+      "frames": 1220,
+      "partition": "validation",
+      "rgb": "episode_0184_rgb.npy",
+      "metadata": "episode_0184.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 119931008
+    },
+    {
+      "index": 185,
+      "seed": 30000237,
+      "frames": 899,
+      "partition": "train",
+      "rgb": "episode_0185_rgb.npy",
+      "metadata": "episode_0185.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 88375424
+    },
+    {
+      "index": 186,
+      "seed": 30000239,
+      "frames": 2046,
+      "partition": "train",
+      "rgb": "episode_0186_rgb.npy",
+      "metadata": "episode_0186.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 201130112
+    },
+    {
+      "index": 187,
+      "seed": 30000240,
+      "frames": 1461,
+      "partition": "train",
+      "rgb": "episode_0187_rgb.npy",
+      "metadata": "episode_0187.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 143622272
+    },
+    {
+      "index": 188,
+      "seed": 30000241,
+      "frames": 1906,
+      "partition": "train",
+      "rgb": "episode_0188_rgb.npy",
+      "metadata": "episode_0188.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 187367552
+    },
+    {
+      "index": 189,
+      "seed": 30000243,
+      "frames": 1315,
+      "partition": "train",
+      "rgb": "episode_0189_rgb.npy",
+      "metadata": "episode_0189.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 129269888
+    },
+    {
+      "index": 190,
+      "seed": 30000244,
+      "frames": 1666,
+      "partition": "train",
+      "rgb": "episode_0190_rgb.npy",
+      "metadata": "episode_0190.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 163774592
+    },
+    {
+      "index": 191,
+      "seed": 30000245,
+      "frames": 1791,
+      "partition": "train",
+      "rgb": "episode_0191_rgb.npy",
+      "metadata": "episode_0191.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 176062592
+    },
+    {
+      "index": 192,
+      "seed": 30000246,
+      "frames": 1171,
+      "partition": "train",
+      "rgb": "episode_0192_rgb.npy",
+      "metadata": "episode_0192.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 115114112
+    },
+    {
+      "index": 193,
+      "seed": 30000247,
+      "frames": 1099,
+      "partition": "train",
+      "rgb": "episode_0193_rgb.npy",
+      "metadata": "episode_0193.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 108036224
+    },
+    {
+      "index": 194,
+      "seed": 30000249,
+      "frames": 1512,
+      "partition": "train",
+      "rgb": "episode_0194_rgb.npy",
+      "metadata": "episode_0194.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 148635776
+    },
+    {
+      "index": 195,
+      "seed": 30000250,
+      "frames": 2338,
+      "partition": "train",
+      "rgb": "episode_0195_rgb.npy",
+      "metadata": "episode_0195.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 229834880
+    },
+    {
+      "index": 196,
+      "seed": 30000251,
+      "frames": 1001,
+      "partition": "train",
+      "rgb": "episode_0196_rgb.npy",
+      "metadata": "episode_0196.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 98402432
+    },
+    {
+      "index": 197,
+      "seed": 30000252,
+      "frames": 1482,
+      "partition": "train",
+      "rgb": "episode_0197_rgb.npy",
+      "metadata": "episode_0197.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 145686656
+    },
+    {
+      "index": 198,
+      "seed": 30000253,
+      "frames": 1234,
+      "partition": "train",
+      "rgb": "episode_0198_rgb.npy",
+      "metadata": "episode_0198.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 121307264
+    },
+    {
+      "index": 199,
+      "seed": 30000258,
+      "frames": 645,
+      "partition": "train",
+      "rgb": "episode_0199_rgb.npy",
+      "metadata": "episode_0199.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 63406208
+    },
+    {
+      "index": 200,
+      "seed": 30000259,
+      "frames": 886,
+      "partition": "train",
+      "rgb": "episode_0200_rgb.npy",
+      "metadata": "episode_0200.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 87097472
+    },
+    {
+      "index": 201,
+      "seed": 30000260,
+      "frames": 1563,
+      "partition": "train",
+      "rgb": "episode_0201_rgb.npy",
+      "metadata": "episode_0201.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 153649280
+    },
+    {
+      "index": 202,
+      "seed": 30000261,
+      "frames": 1186,
+      "partition": "train",
+      "rgb": "episode_0202_rgb.npy",
+      "metadata": "episode_0202.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 116588672
+    },
+    {
+      "index": 203,
+      "seed": 30000262,
+      "frames": 1505,
+      "partition": "train",
+      "rgb": "episode_0203_rgb.npy",
+      "metadata": "episode_0203.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 147947648
+    },
+    {
+      "index": 204,
+      "seed": 30000263,
+      "frames": 1083,
+      "partition": "train",
+      "rgb": "episode_0204_rgb.npy",
+      "metadata": "episode_0204.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 106463360
+    },
+    {
+      "index": 205,
+      "seed": 30000265,
+      "frames": 1839,
+      "partition": "train",
+      "rgb": "episode_0205_rgb.npy",
+      "metadata": "episode_0205.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 180781184
+    },
+    {
+      "index": 206,
+      "seed": 30000266,
+      "frames": 2190,
+      "partition": "train",
+      "rgb": "episode_0206_rgb.npy",
+      "metadata": "episode_0206.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 215285888
+    },
+    {
+      "index": 207,
+      "seed": 30000267,
+      "frames": 1916,
+      "partition": "train",
+      "rgb": "episode_0207_rgb.npy",
+      "metadata": "episode_0207.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 188350592
+    },
+    {
+      "index": 208,
+      "seed": 30000268,
+      "frames": 1709,
+      "partition": "train",
+      "rgb": "episode_0208_rgb.npy",
+      "metadata": "episode_0208.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 168001664
+    },
+    {
+      "index": 209,
+      "seed": 30000269,
+      "frames": 1174,
+      "partition": "train",
+      "rgb": "episode_0209_rgb.npy",
+      "metadata": "episode_0209.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 115409024
+    },
+    {
+      "index": 210,
+      "seed": 30000270,
+      "frames": 1618,
+      "partition": "train",
+      "rgb": "episode_0210_rgb.npy",
+      "metadata": "episode_0210.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 159056000
+    },
+    {
+      "index": 211,
+      "seed": 30000271,
+      "frames": 1044,
+      "partition": "train",
+      "rgb": "episode_0211_rgb.npy",
+      "metadata": "episode_0211.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 102629504
+    },
+    {
+      "index": 212,
+      "seed": 30000272,
+      "frames": 2277,
+      "partition": "train",
+      "rgb": "episode_0212_rgb.npy",
+      "metadata": "episode_0212.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 223838336
+    },
+    {
+      "index": 213,
+      "seed": 30000274,
+      "frames": 1373,
+      "partition": "train",
+      "rgb": "episode_0213_rgb.npy",
+      "metadata": "episode_0213.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 134971520
+    },
+    {
+      "index": 214,
+      "seed": 30000275,
+      "frames": 1829,
+      "partition": "validation",
+      "rgb": "episode_0214_rgb.npy",
+      "metadata": "episode_0214.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 179798144
+    },
+    {
+      "index": 215,
+      "seed": 30000276,
+      "frames": 1352,
+      "partition": "validation",
+      "rgb": "episode_0215_rgb.npy",
+      "metadata": "episode_0215.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 132907136
+    },
+    {
+      "index": 216,
+      "seed": 30000277,
+      "frames": 1086,
+      "partition": "train",
+      "rgb": "episode_0216_rgb.npy",
+      "metadata": "episode_0216.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 106758272
+    },
+    {
+      "index": 217,
+      "seed": 30000278,
+      "frames": 833,
+      "partition": "train",
+      "rgb": "episode_0217_rgb.npy",
+      "metadata": "episode_0217.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 81887360
+    },
+    {
+      "index": 218,
+      "seed": 30000279,
+      "frames": 2153,
+      "partition": "train",
+      "rgb": "episode_0218_rgb.npy",
+      "metadata": "episode_0218.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 211648640
+    },
+    {
+      "index": 219,
+      "seed": 30000280,
+      "frames": 1127,
+      "partition": "train",
+      "rgb": "episode_0219_rgb.npy",
+      "metadata": "episode_0219.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 110788736
+    },
+    {
+      "index": 220,
+      "seed": 30000281,
+      "frames": 1255,
+      "partition": "train",
+      "rgb": "episode_0220_rgb.npy",
+      "metadata": "episode_0220.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 123371648
+    },
+    {
+      "index": 221,
+      "seed": 30000282,
+      "frames": 2116,
+      "partition": "train",
+      "rgb": "episode_0221_rgb.npy",
+      "metadata": "episode_0221.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 208011392
+    },
+    {
+      "index": 222,
+      "seed": 30000283,
+      "frames": 1338,
+      "partition": "train",
+      "rgb": "episode_0222_rgb.npy",
+      "metadata": "episode_0222.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 131530880
+    },
+    {
+      "index": 223,
+      "seed": 30000285,
+      "frames": 940,
+      "partition": "train",
+      "rgb": "episode_0223_rgb.npy",
+      "metadata": "episode_0223.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 92405888
+    },
+    {
+      "index": 224,
+      "seed": 30000286,
+      "frames": 1342,
+      "partition": "train",
+      "rgb": "episode_0224_rgb.npy",
+      "metadata": "episode_0224.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 131924096
+    },
+    {
+      "index": 225,
+      "seed": 30000287,
+      "frames": 1564,
+      "partition": "train",
+      "rgb": "episode_0225_rgb.npy",
+      "metadata": "episode_0225.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 153747584
+    },
+    {
+      "index": 226,
+      "seed": 30000288,
+      "frames": 713,
+      "partition": "train",
+      "rgb": "episode_0226_rgb.npy",
+      "metadata": "episode_0226.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 70090880
+    },
+    {
+      "index": 227,
+      "seed": 30000290,
+      "frames": 1691,
+      "partition": "train",
+      "rgb": "episode_0227_rgb.npy",
+      "metadata": "episode_0227.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 166232192
+    },
+    {
+      "index": 228,
+      "seed": 30000291,
+      "frames": 1677,
+      "partition": "validation",
+      "rgb": "episode_0228_rgb.npy",
+      "metadata": "episode_0228.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 164855936
+    },
+    {
+      "index": 229,
+      "seed": 30000292,
+      "frames": 1393,
+      "partition": "train",
+      "rgb": "episode_0229_rgb.npy",
+      "metadata": "episode_0229.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 136937600
+    },
+    {
+      "index": 230,
+      "seed": 30000293,
+      "frames": 1700,
+      "partition": "train",
+      "rgb": "episode_0230_rgb.npy",
+      "metadata": "episode_0230.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 167116928
+    },
+    {
+      "index": 231,
+      "seed": 30000296,
+      "frames": 1645,
+      "partition": "train",
+      "rgb": "episode_0231_rgb.npy",
+      "metadata": "episode_0231.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 161710208
+    },
+    {
+      "index": 232,
+      "seed": 30000297,
+      "frames": 2211,
+      "partition": "train",
+      "rgb": "episode_0232_rgb.npy",
+      "metadata": "episode_0232.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 217350272
+    },
+    {
+      "index": 233,
+      "seed": 30000298,
+      "frames": 2116,
+      "partition": "train",
+      "rgb": "episode_0233_rgb.npy",
+      "metadata": "episode_0233.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 208011392
+    },
+    {
+      "index": 234,
+      "seed": 30000299,
+      "frames": 2217,
+      "partition": "train",
+      "rgb": "episode_0234_rgb.npy",
+      "metadata": "episode_0234.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 217940096
+    },
+    {
+      "index": 235,
+      "seed": 30000300,
+      "frames": 1122,
+      "partition": "train",
+      "rgb": "episode_0235_rgb.npy",
+      "metadata": "episode_0235.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 110297216
+    },
+    {
+      "index": 236,
+      "seed": 30000302,
+      "frames": 1072,
+      "partition": "train",
+      "rgb": "episode_0236_rgb.npy",
+      "metadata": "episode_0236.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 105382016
+    },
+    {
+      "index": 237,
+      "seed": 30000303,
+      "frames": 831,
+      "partition": "train",
+      "rgb": "episode_0237_rgb.npy",
+      "metadata": "episode_0237.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 81690752
+    },
+    {
+      "index": 238,
+      "seed": 30000305,
+      "frames": 1060,
+      "partition": "validation",
+      "rgb": "episode_0238_rgb.npy",
+      "metadata": "episode_0238.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 104202368
+    },
+    {
+      "index": 239,
+      "seed": 30000307,
+      "frames": 545,
+      "partition": "train",
+      "rgb": "episode_0239_rgb.npy",
+      "metadata": "episode_0239.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 53575808
+    },
+    {
+      "index": 240,
+      "seed": 30000308,
+      "frames": 1214,
+      "partition": "validation",
+      "rgb": "episode_0240_rgb.npy",
+      "metadata": "episode_0240.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 119341184
+    },
+    {
+      "index": 241,
+      "seed": 30000309,
+      "frames": 2026,
+      "partition": "train",
+      "rgb": "episode_0241_rgb.npy",
+      "metadata": "episode_0241.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 199164032
+    },
+    {
+      "index": 242,
+      "seed": 30000310,
+      "frames": 1208,
+      "partition": "train",
+      "rgb": "episode_0242_rgb.npy",
+      "metadata": "episode_0242.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 118751360
+    },
+    {
+      "index": 243,
+      "seed": 30000311,
+      "frames": 1153,
+      "partition": "train",
+      "rgb": "episode_0243_rgb.npy",
+      "metadata": "episode_0243.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 113344640
+    },
+    {
+      "index": 244,
+      "seed": 30000312,
+      "frames": 2327,
+      "partition": "train",
+      "rgb": "episode_0244_rgb.npy",
+      "metadata": "episode_0244.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 228753536
+    },
+    {
+      "index": 245,
+      "seed": 30000313,
+      "frames": 1391,
+      "partition": "train",
+      "rgb": "episode_0245_rgb.npy",
+      "metadata": "episode_0245.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 136740992
+    },
+    {
+      "index": 246,
+      "seed": 30000316,
+      "frames": 1645,
+      "partition": "train",
+      "rgb": "episode_0246_rgb.npy",
+      "metadata": "episode_0246.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 161710208
+    },
+    {
+      "index": 247,
+      "seed": 30000318,
+      "frames": 2309,
+      "partition": "train",
+      "rgb": "episode_0247_rgb.npy",
+      "metadata": "episode_0247.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 226984064
+    },
+    {
+      "index": 248,
+      "seed": 30000319,
+      "frames": 1613,
+      "partition": "train",
+      "rgb": "episode_0248_rgb.npy",
+      "metadata": "episode_0248.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 158564480
+    },
+    {
+      "index": 249,
+      "seed": 30000320,
+      "frames": 1676,
+      "partition": "train",
+      "rgb": "episode_0249_rgb.npy",
+      "metadata": "episode_0249.npz",
+      "max_replay_error": 0.0,
+      "rgb_bytes": 164757632
+    }
+  ],
+  "total_frames": 374634,
+  "image_bytes": 36828052736,
+  "cameras": [
+    "birdview",
+    "robot0_eye_in_hand"
+  ],
+  "camera_config": {
+    "birdview": {
+      "pos": [
+        -0.07,
+        0.0,
+        1.65
+      ],
+      "fovy": 38.0
+    },
+    "robot0_eye_in_hand": {
+      "fovy": 95.0
+    }
+  },
+  "policy_inputs": [
+    "robot_xy[2]",
+    "birdview",
+    "robot0_eye_in_hand"
+  ],
+  "privileged_inputs": [],
+  "seconds": 2127.1089999999967
+}

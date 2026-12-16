@@ -1,0 +1,11 @@
+{
+  "uid": "dagger_r2_0035",
+  "source_group": "dagger_r2",
+  "seed": 30600042,
+  "frames": 1710,
+  "partition": "train",
+  "rgb_rel": "full_random_rgb_all/dagger_r2_0035_rgb.npy",
+  "meta_rel": "full_random_rgb_all/dagger_r2_0035.npz",
+  "max_replay_error": 0.0,
+  "rgb_bytes": 168099968
+}

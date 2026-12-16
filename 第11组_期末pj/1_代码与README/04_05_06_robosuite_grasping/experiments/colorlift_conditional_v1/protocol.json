@@ -1,0 +1,111 @@
+{
+  "target_colors": [
+    "red",
+    "yellow",
+    "blue"
+  ],
+  "scene": "all three cubes present; static cameras/lighting; no external perturbations",
+  "training_scene_seeds": [
+    71000,
+    71179
+  ],
+  "validation_scene_seeds": [
+    72000,
+    72029
+  ],
+  "controller_verification_seeds": [
+    73000,
+    73004
+  ],
+  "development_scene_seeds": [
+    74000,
+    74011
+  ],
+  "final_test_scene_seeds": [
+    75000,
+    75049
+  ],
+  "episodes_per_test_color": 50,
+  "single_attempt": true,
+  "no_retry": true,
+  "success": "correct target grasp, lift > .04m relative to reset, continuous stable hold 2s/40 steps",
+  "counterfactual_test": "same scene reset, identical RGB and robot state; only target color ID changes",
+  "inference_inputs": [
+    "two RGB cameras",
+    "16D robot/phase state",
+    "integer target color to learned 32D embedding"
+  ],
+  "HSV_usage": "training pixel-label generation and evaluation metrics only; no HSV target localization or masks as policy inputs",
+  "controller": "ACT predicts XYZ/phase chunks; a target-independent four-phase OSC adapter enforces heights and completion gates. Target XY comes only from ACT.",
+  "chunk_curriculum": "max capacity 12; supervise 4-step prefix during steps1-4000,8 during4001-8000,12 during8001-12000",
+  "inference_replan_every": 3,
+  "max_physical_GPU_count": 2,
+  "physical_GPUs": [
+    2,
+    4
+  ],
+  "task_config": {
+    "target_color": "red",
+    "hz": 20,
+    "horizon": 180,
+    "cube_size": 0.04,
+    "cube_mass": 0.064,
+    "table_height": 0.8,
+    "xy_limit": 0.11,
+    "min_center_distance": 0.095,
+    "yaw_limit": 0.2,
+    "lift_threshold": 0.04,
+    "hold_seconds": 2.0,
+    "max_linear_speed": 0.025,
+    "max_angular_speed": 0.4,
+    "max_hold_drift": 0.005,
+    "contact_grace_steps": 2,
+    "wrong_grasp_confirm_steps": 3,
+    "collision_force_n": 5.0,
+    "object_collision_force_n": 1.0,
+    "motion_epsilon": 0.0005,
+    "reversal_angle_deg": 100.0,
+    "reversal_max_gap_steps": 3,
+    "progress_window": 5,
+    "progress_epsilon": 0.001,
+    "progress_distance_tolerance": 0.012,
+    "idle_motion_threshold": 0.0005,
+    "minimum_close_steps": 8,
+    "phase_confirm_queries": 2,
+    "auto_advance_primitives": true,
+    "minimum_reach_steps": 5,
+    "approach_height": 0.945,
+    "grasp_height": 0.818,
+    "lift_height": 0.94,
+    "lift_goal_min_offset": 0.12,
+    "lift_goal_max_offset": 0.22,
+    "max_step_approach": 0.045,
+    "max_step_align": 0.035,
+    "max_step_lift": 0.04,
+    "position_deadband": 0.001,
+    "target_smoothing": 0.65,
+    "goal_reached_tolerance": 0.006,
+    "query_every": 3,
+    "image_size": 128,
+    "osc_kp": 260,
+    "osc_damping_ratio": 1.0,
+    "empty_grasp_abort_steps": 12,
+    "empty_gripper_gap": 0.006
+  },
+  "expert_config": {
+    "kp": 260,
+    "pregrasp_clearance": 0.045,
+    "lift_margin": 0.015,
+    "open_gap": 0.05,
+    "maximum_step": 0.05,
+    "align_maximum_step": 0.045,
+    "minimum_close_steps": 3,
+    "stationary_finger_steps": 1,
+    "finger_motion_tolerance": 0.0003,
+    "xyz_tolerance": 0.005,
+    "xy_tolerance": 0.0045,
+    "deadband": 0.0007,
+    "visual_refine": false
+  },
+  "checkpoint_selection": "best held-out prior loss within final chunk12 stage; final test not used for selection"
+}

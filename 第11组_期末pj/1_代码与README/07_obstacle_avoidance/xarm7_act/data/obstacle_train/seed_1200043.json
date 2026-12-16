@@ -1,0 +1,92 @@
+{
+  "seed": 1200043,
+  "split": "obstacle_train",
+  "accepted": true,
+  "layout": {
+    "seed": 1200043,
+    "obstacles": true,
+    "start": [
+      0.004775501980268035,
+      -0.31657429819068095,
+      -0.009514768539664403,
+      0.8797651507632999,
+      0.029793478092281667,
+      1.2320744905061334,
+      -0.04536177162379471
+    ],
+    "goal": [
+      0.5037636569172848,
+      0.3134563888066698,
+      0.5540610504212159
+    ],
+    "goal_q": [
+      0.2395208227411846,
+      -0.12578127961036017,
+      0.24593440242050177,
+      1.3172511671867113,
+      0.2856543581020503,
+      0.7808511330130902,
+      -0.045361771623794775
+    ],
+    "boxes": [
+      {
+        "position": [
+          0.4646494152012698,
+          0.16166267142650914,
+          0.4563348797312827
+        ],
+        "yaw": 1.3105213197462762
+      },
+      {
+        "position": [
+          0.20214105677374103,
+          -0.21401929140897516,
+          0.5091867845038627
+        ],
+        "yaw": -0.7865160958565776
+      },
+      {
+        "position": [
+          0.4020396010235401,
+          0.16141383497337936,
+          0.26350931785855636
+        ],
+        "yaw": 0.8718784304974454
+      }
+    ],
+    "generation_attempt": 8,
+    "direct_path_blocked": true
+  },
+  "planner": {
+    "waypoints": 4,
+    "command_steps": 65,
+    "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+  },
+  "steps": 76,
+  "any_collision": false,
+  "last": {
+    "position_error_m": 0.016641244839981324,
+    "obstacle_collision": false,
+    "self_collision": false,
+    "minimum_obstacle_clearance_m": 0.05,
+    "success": true,
+    "step": 76,
+    "actual_command": [
+      0.23971245066991537,
+      -0.12483417652149706,
+      0.24377802479886773,
+      1.3188474445021288,
+      0.29325721076708633,
+      0.7840721103623903,
+      -0.04536157395723123
+    ],
+    "tcp": [
+      0.502776751146691,
+      0.31201728131157785,
+      0.537511548421405
+    ]
+  },
+  "reason": "qualified",
+  "raw_sha256": "c42a0274a8a5fa1a2c62942f7163c94a5b481e0031448ebef682b0447d477c16",
+  "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+}

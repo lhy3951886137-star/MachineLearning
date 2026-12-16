@@ -1,0 +1,57 @@
+{
+  "best_iteration": 90000,
+  "best_success_rate": 0.55,
+  "stale_evaluations": 1,
+  "rows": [
+    {
+      "iteration": 10000,
+      "success_rate": 0.0,
+      "mean_maximum_coverage": 0.3686909089237452
+    },
+    {
+      "iteration": 20000,
+      "success_rate": 0.06,
+      "mean_maximum_coverage": 0.4461090887337923
+    },
+    {
+      "iteration": 30000,
+      "success_rate": 0.18,
+      "mean_maximum_coverage": 0.5360242410749197
+    },
+    {
+      "iteration": 40000,
+      "success_rate": 0.34,
+      "mean_maximum_coverage": 0.626824241951108
+    },
+    {
+      "iteration": 50000,
+      "success_rate": 0.33,
+      "mean_maximum_coverage": 0.6800242426246405
+    },
+    {
+      "iteration": 60000,
+      "success_rate": 0.52,
+      "mean_maximum_coverage": 0.7208242399990559
+    },
+    {
+      "iteration": 70000,
+      "success_rate": 0.51,
+      "mean_maximum_coverage": 0.744824243336916
+    },
+    {
+      "iteration": 80000,
+      "success_rate": 0.52,
+      "mean_maximum_coverage": 0.7472848473489284
+    },
+    {
+      "iteration": 90000,
+      "success_rate": 0.55,
+      "mean_maximum_coverage": 0.7601454551517963
+    },
+    {
+      "iteration": 100000,
+      "success_rate": 0.55,
+      "mean_maximum_coverage": 0.7586424224078655
+    }
+  ]
+}

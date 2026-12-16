@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "reviewer": "agent visual inspection",
+  "images": 16,
+  "training_images": 8,
+  "validation_images": 8,
+  "observation": "Nine ordered points align with the grey T block across translation and rotation; no systematic image shift",
+  "image_sha256": "0127ade08f7dca44c83cb5c22efe133030b8301b9351739f561317929f59cbca",
+  "sealed_test_images": 0
+}

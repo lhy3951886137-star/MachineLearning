@@ -1,0 +1,10 @@
+{
+  "comparison": "RAIN_original minus ACT_UACT_proposal_C0",
+  "paired_success_rate_difference": 0.21,
+  "paired_layout_bootstrap95": [
+    0.13,
+    0.3
+  ],
+  "bootstrap_repetitions": 10000,
+  "seed": 20261116
+}

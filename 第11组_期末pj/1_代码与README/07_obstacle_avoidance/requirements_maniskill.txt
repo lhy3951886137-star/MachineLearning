@@ -1,0 +1,14 @@
+# Requirements for Task 7A (ManiSkill3 Three-Obstacle Push-T: O01, O02, O03)
+# Tested on Linux GPU (CUDA + Vulkan) with Python 3.10/3.11 + PyTorch CUDA
+mani-skill>=3.0.0b15
+sapien>=3.0.0b1
+gymnasium>=0.29.1
+numpy>=1.24.0,<2.0
+scipy>=1.11.0
+h5py>=3.10.0
+einops>=0.7.0
+diffusers>=0.27.0
+safetensors>=0.4.2
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+matplotlib>=3.8.0

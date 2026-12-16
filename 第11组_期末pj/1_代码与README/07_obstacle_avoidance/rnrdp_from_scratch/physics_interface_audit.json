@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "obstacle_episodes": [
+    {
+      "policy": "RNRDP_scratch_official_state",
+      "seed": 961116010,
+      "success": 0,
+      "collision": 0,
+      "robot_collision": 0,
+      "tee_collision": 0,
+      "steps": 40,
+      "maximum_coverage": 0.16363635659217834,
+      "final_coverage": 0.16363635659217834,
+      "peak_obstacle_impulse_Ns": 0.0,
+      "timeout": 1,
+      "initial_state_sha256": "c93b641716cc2dec4fa10bbc2018a36aa2a57703302a89559adac7a9093690ed",
+      "optimizer_updates": 0,
+      "video": "preflight_physics/videos/RNRDP_scratch_official_state/seed_961116010.mp4"
+    },
+    {
+      "policy": "RNRDP_scratch_official_state",
+      "seed": 961116011,
+      "success": 0,
+      "collision": 0,
+      "robot_collision": 0,
+      "tee_collision": 0,
+      "steps": 40,
+      "maximum_coverage": 0.1430303007364273,
+      "final_coverage": 0.1430303007364273,
+      "peak_obstacle_impulse_Ns": 0.0,
+      "timeout": 1,
+      "initial_state_sha256": "55072aafb91a83e1b2f740e907e1240d1feff51717f259015b9b2f1d91ad149f",
+      "optimizer_updates": 0,
+      "video": "preflight_physics/videos/RNRDP_scratch_official_state/seed_961116011.mp4"
+    }
+  ],
+  "native_steps_checked": 10,
+  "statistics": {
+    "wall_seconds": 5.524234245996922,
+    "inference_batch_mean_ms": 33.332485253049526,
+    "inference_batch_p95_ms": 17.010583146475255,
+    "episodes": 2,
+    "max_memory_allocated_bytes": 31592448
+  },
+  "random_policy_only": true,
+  "preflight_seeds_disjoint_from_validation_and_final_test": true
+}

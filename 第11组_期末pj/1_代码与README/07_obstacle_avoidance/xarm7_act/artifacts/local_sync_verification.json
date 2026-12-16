@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "source_files": 16,
+  "asset_files": 30,
+  "protocol_sha256": "0cb75dac7a70fa6234bfd8d17cda741e0f74f73a937545764d0e81a7770bb28b",
+  "adapted_initialization_sha256": "57a2f29f28390bdbed5601286f01d34a194f46ed8dbc78fd1e3e87348f77efeb"
+}

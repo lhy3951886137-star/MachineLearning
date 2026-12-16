@@ -1,0 +1,192 @@
+[
+  {
+    "name": "PushT-v1/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  },
+  {
+    "name": "PushT-v1/rl/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_ee_delta_pose.cuda.json",
+    "bytes": 157639,
+    "compressed_bytes": 7880
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_ee_delta_pos.cuda.json",
+    "bytes": 193423,
+    "compressed_bytes": 10618
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_ee_delta_pose.cuda.h5",
+    "bytes": 27388998,
+    "compressed_bytes": 8976011
+  },
+  {
+    "name": "PushT-v1/rl/sample_pd_ee_delta_pos.mp4",
+    "bytes": 137369,
+    "compressed_bytes": 136235
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_ee_delta_pos.cuda.h5",
+    "bytes": 32240969,
+    "compressed_bytes": 9993841
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_joint_delta_pos.cuda.h5",
+    "bytes": 37598369,
+    "compressed_bytes": 13114911
+  },
+  {
+    "name": "PushT-v1/rl/sample_pd_ee_delta_pose.mp4",
+    "bytes": 101613,
+    "compressed_bytes": 100239
+  },
+  {
+    "name": "PushT-v1/rl/ppo_ckpt.pt",
+    "bytes": 1128482,
+    "compressed_bytes": 1046198
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.none.pd_joint_delta_pos.cuda.json",
+    "bytes": 220527,
+    "compressed_bytes": 11715
+  },
+  {
+    "name": "PushT-v1/rl/sample_pd_joint_delta_pos.mp4",
+    "bytes": 115295,
+    "compressed_bytes": 114061
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.state.pd_ee_delta_pos.cpu.h5",
+    "bytes": 35118135,
+    "compressed_bytes": 14268671
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.state.pd_ee_delta_pos.cpu.json",
+    "bytes": 185697,
+    "compressed_bytes": 11335
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.h5",
+    "bytes": 34950067,
+    "compressed_bytes": 14859933
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.json",
+    "bytes": 176014,
+    "compressed_bytes": 10241
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.rgbd.pd_ee_delta_pose.cpu.h5",
+    "bytes": 428765176,
+    "compressed_bytes": 311412419
+  },
+  {
+    "name": "PushT-v1/rl/trajectory.rgbd.pd_ee_delta_pose.cpu.json",
+    "bytes": 176013,
+    "compressed_bytes": 10239
+  },
+  {
+    "name": "PushT-v1/.keep/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  },
+  {
+    "name": "RollBall-v1/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  },
+  {
+    "name": "RollBall-v1/rl/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.h5",
+    "bytes": 16814240,
+    "compressed_bytes": 6171029
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.state.pd_ee_delta_pose.cpu.json",
+    "bytes": 209861,
+    "compressed_bytes": 13729
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_ee_delta_pose.cuda.json",
+    "bytes": 185647,
+    "compressed_bytes": 11163
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_ee_delta_pos.cuda.json",
+    "bytes": 148813,
+    "compressed_bytes": 9150
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_ee_delta_pose.cuda.h5",
+    "bytes": 12635077,
+    "compressed_bytes": 4293375
+  },
+  {
+    "name": "RollBall-v1/rl/sample_pd_ee_delta_pos.mp4",
+    "bytes": 70986,
+    "compressed_bytes": 70368
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_ee_delta_pos.cuda.h5",
+    "bytes": 10080078,
+    "compressed_bytes": 3274494
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_joint_delta_pos.cuda.h5",
+    "bytes": 15650395,
+    "compressed_bytes": 5564432
+  },
+  {
+    "name": "RollBall-v1/rl/sample_pd_ee_delta_pose.mp4",
+    "bytes": 69987,
+    "compressed_bytes": 69381
+  },
+  {
+    "name": "RollBall-v1/rl/ppo_ckpt.pt",
+    "bytes": 1160226,
+    "compressed_bytes": 1075544
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.none.pd_joint_delta_pos.cuda.json",
+    "bytes": 181915,
+    "compressed_bytes": 10928
+  },
+  {
+    "name": "RollBall-v1/rl/sample_pd_joint_delta_pos.mp4",
+    "bytes": 86740,
+    "compressed_bytes": 85994
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.state.pd_ee_delta_pos.cpu.h5",
+    "bytes": 13569276,
+    "compressed_bytes": 4844818
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.state.pd_ee_delta_pos.cpu.json",
+    "bytes": 168252,
+    "compressed_bytes": 11232
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.rgbd.pd_ee_delta_pos.cpu.h5",
+    "bytes": 249654615,
+    "compressed_bytes": 214757581
+  },
+  {
+    "name": "RollBall-v1/rl/trajectory.rgbd.pd_ee_delta_pos.cpu.json",
+    "bytes": 168251,
+    "compressed_bytes": 11229
+  },
+  {
+    "name": "RollBall-v1/.keep/",
+    "bytes": 0,
+    "compressed_bytes": 0
+  }
+]

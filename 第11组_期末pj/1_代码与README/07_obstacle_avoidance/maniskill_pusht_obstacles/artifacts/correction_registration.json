@@ -1,0 +1,11 @@
+{
+  "status": "registered",
+  "source_manifests": [
+    "artifacts/rl_source_manifest.json",
+    "artifacts/distillation_source_manifest.json",
+    "artifacts/correction_source_manifest.json"
+  ],
+  "protocol_sha256": "e9c1e4620dfb9ca7e588aadd63b58ae710933d04946be34cf8321c08d68318a8",
+  "required_before_execution": "Both base ACT trainings complete, then recovery quality accepted before either correction fine-tuning",
+  "registered_beijing": "2026-11-16T16:20:59.317142+08:00"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "optimizer_updates": 0,
+  "original_ACT_all_core_tensors_strict_loaded": 234,
+  "total_original_checkpoint_tensors": 244,
+  "no_layer_replacement": true,
+  "original_normalizers_retained": true,
+  "original_state_dimension": 2,
+  "original_action_dimension": 2,
+  "camera_shape": [
+    240,
+    240,
+    3
+  ],
+  "original_ACT_horizon": 50,
+  "source_state_mean": [
+    0.38705578446388245,
+    -0.030575141310691833
+  ],
+  "source_action_mean": [
+    0.38698115944862366,
+    -0.030508115887641907
+  ],
+  "coordinate_assumption": "Treat source absolute2D outputs as metric Panda-base-frame TCP XY; source camera extrinsics/world frame not provided, not verified native source calibration",
+  "fixed_height_m": 0.024,
+  "conversion_roundtrip_error": 0.0,
+  "initial_observation_and_both_RGB_exact_repeat": true,
+  "PPO_sha256": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+  "ACT_sha256": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930",
+  "all_parameters_frozen": true,
+  "preflight_seeds_excluded": true,
+  "checked_beijing": "2026-11-16T17:08:00.115067+08:00"
+}

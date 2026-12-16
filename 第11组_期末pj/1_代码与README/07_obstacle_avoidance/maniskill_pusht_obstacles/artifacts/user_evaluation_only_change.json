@@ -1,0 +1,77 @@
+{
+  "status": "training_stopped",
+  "requested": "不要微调，直接测评即可",
+  "stopped_processes": [
+    {
+      "pid": 68273,
+      "command": "run_pipeline.py",
+      "stopped": true
+    },
+    {
+      "pid": 68282,
+      "command": "train_ppo.py",
+      "stopped": true
+    }
+  ],
+  "before_status": {
+    "status": "running",
+    "stage": "obstacle_PPO",
+    "physical_gpu": 2,
+    "implementation_revision": 1,
+    "extra_aborted_environment_steps": 2097152,
+    "optimizer_updates": 0,
+    "running": {
+      "task": "obstacle_PPO",
+      "pid": 68282,
+      "log": "/home/catlab/maniskill_pusht_obstacles_20261116/logs/obstacle_PPO.log",
+      "physical_gpu": 2
+    },
+    "updated_beijing": "2026-11-16T16:18:16.273425+08:00",
+    "coordinator_pid": 68273,
+    "completed_training": [],
+    "registered_training": [
+      "ppo",
+      "ACT_official",
+      "ACT_transfer",
+      "ACT_official_corrected",
+      "ACT_transfer_corrected"
+    ]
+  },
+  "last_training_progress": {
+    "stage": "obstacle_PPO",
+    "environment_steps": 5013504,
+    "target_environment_steps": 20971520,
+    "iteration": 153,
+    "total_iterations": 640,
+    "optimizer_updates": 18464,
+    "policy_loss": -0.002599257657493581,
+    "value_loss": 42.081657111644745,
+    "entropy": -2.2147147208452225,
+    "approximate_kl": 0.02333882637321949,
+    "train_success_last256": 0.0078125,
+    "train_collision_last256": 0.296875,
+    "best_development": {
+      "step": 0,
+      "n": 40,
+      "success": 0.625,
+      "collision": 0.3499999940395355,
+      "maximum_coverage": 0.7443939447402954,
+      "terminal_coverage": 0.720575749874115
+    },
+    "curriculum": 0.95,
+    "elapsed_seconds": 2370.504839658737,
+    "transitions_per_second": 2114.9520197600705,
+    "updated_beijing": "2026-11-16T16:58:09.070967+08:00",
+    "physical_gpu": 2
+  },
+  "archived_registrations": {
+    "correction_registration.json": "010647df904469362836f338d5e8659018ed054020ed97e48ea6508c2c2fb180",
+    "distillation_registration.json": "87186c9f240bdcbefa0dd0958bec1a1bdb1899f6af427185e26d68ec7810d721",
+    "final_registration.json": "3778fedd8ae577570fefb8520eaf2dae2d8e7355182ccd2f06949a3ad032584c",
+    "rl_registration.json": "f454f6719100ecd5b0c1be7bd8142c172c5370c27075226dd371bd7015cf8f31"
+  },
+  "archived_training_excluded_from_direct_results": true,
+  "no_ACT_training_started": true,
+  "original_weights_preserved": true,
+  "changed_beijing": "2026-11-16T16:58:23.568839+08:00"
+}

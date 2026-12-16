@@ -1,0 +1,526 @@
+{
+  "status": "complete",
+  "progress": {
+    "parent_rollouts_completed": 100,
+    "parent_rollouts_total": 100,
+    "eligible_parents": 84,
+    "expert_branches_completed": 84,
+    "successful_recoveries": 82,
+    "expert_steps": 3109,
+    "current_partition": "quality",
+    "expert_beta": 1.0,
+    "DAgger_iteration": null,
+    "elapsed_seconds": 2465.305314064026,
+    "updated_unix": 1794026254.9013445,
+    "training_started": false,
+    "final_test_used": false
+  },
+  "branches": [
+    {
+      "parent_seed": 920000,
+      "partition": "train",
+      "steps": 96,
+      "success": false
+    },
+    {
+      "parent_seed": 920001,
+      "partition": "train",
+      "steps": 62,
+      "success": true
+    },
+    {
+      "parent_seed": 920003,
+      "partition": "train",
+      "steps": 29,
+      "success": true
+    },
+    {
+      "parent_seed": 920004,
+      "partition": "train",
+      "steps": 96,
+      "success": false
+    },
+    {
+      "parent_seed": 920005,
+      "partition": "train",
+      "steps": 38,
+      "success": true
+    },
+    {
+      "parent_seed": 920006,
+      "partition": "train",
+      "steps": 35,
+      "success": true
+    },
+    {
+      "parent_seed": 920007,
+      "partition": "train",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 920008,
+      "partition": "train",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 920009,
+      "partition": "train",
+      "steps": 87,
+      "success": true
+    },
+    {
+      "parent_seed": 920010,
+      "partition": "train",
+      "steps": 28,
+      "success": true
+    },
+    {
+      "parent_seed": 920011,
+      "partition": "train",
+      "steps": 31,
+      "success": true
+    },
+    {
+      "parent_seed": 920012,
+      "partition": "train",
+      "steps": 92,
+      "success": true
+    },
+    {
+      "parent_seed": 920013,
+      "partition": "train",
+      "steps": 38,
+      "success": true
+    },
+    {
+      "parent_seed": 920014,
+      "partition": "train",
+      "steps": 45,
+      "success": true
+    },
+    {
+      "parent_seed": 920015,
+      "partition": "train",
+      "steps": 22,
+      "success": true
+    },
+    {
+      "parent_seed": 920016,
+      "partition": "train",
+      "steps": 61,
+      "success": true
+    },
+    {
+      "parent_seed": 920017,
+      "partition": "train",
+      "steps": 36,
+      "success": true
+    },
+    {
+      "parent_seed": 920019,
+      "partition": "train",
+      "steps": 19,
+      "success": true
+    },
+    {
+      "parent_seed": 920020,
+      "partition": "train",
+      "steps": 48,
+      "success": true
+    },
+    {
+      "parent_seed": 920022,
+      "partition": "train",
+      "steps": 35,
+      "success": true
+    },
+    {
+      "parent_seed": 920023,
+      "partition": "train",
+      "steps": 24,
+      "success": true
+    },
+    {
+      "parent_seed": 920024,
+      "partition": "train",
+      "steps": 21,
+      "success": true
+    },
+    {
+      "parent_seed": 920025,
+      "partition": "train",
+      "steps": 34,
+      "success": true
+    },
+    {
+      "parent_seed": 920026,
+      "partition": "train",
+      "steps": 60,
+      "success": true
+    },
+    {
+      "parent_seed": 920028,
+      "partition": "train",
+      "steps": 43,
+      "success": true
+    },
+    {
+      "parent_seed": 920029,
+      "partition": "train",
+      "steps": 47,
+      "success": true
+    },
+    {
+      "parent_seed": 920030,
+      "partition": "train",
+      "steps": 41,
+      "success": true
+    },
+    {
+      "parent_seed": 920032,
+      "partition": "train",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 920033,
+      "partition": "train",
+      "steps": 22,
+      "success": true
+    },
+    {
+      "parent_seed": 920035,
+      "partition": "train",
+      "steps": 37,
+      "success": true
+    },
+    {
+      "parent_seed": 920036,
+      "partition": "train",
+      "steps": 39,
+      "success": true
+    },
+    {
+      "parent_seed": 920037,
+      "partition": "train",
+      "steps": 21,
+      "success": true
+    },
+    {
+      "parent_seed": 920038,
+      "partition": "train",
+      "steps": 48,
+      "success": true
+    },
+    {
+      "parent_seed": 920039,
+      "partition": "train",
+      "steps": 19,
+      "success": true
+    },
+    {
+      "parent_seed": 920040,
+      "partition": "train",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 920041,
+      "partition": "train",
+      "steps": 53,
+      "success": true
+    },
+    {
+      "parent_seed": 920042,
+      "partition": "train",
+      "steps": 66,
+      "success": true
+    },
+    {
+      "parent_seed": 920043,
+      "partition": "train",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 920044,
+      "partition": "train",
+      "steps": 52,
+      "success": true
+    },
+    {
+      "parent_seed": 920045,
+      "partition": "train",
+      "steps": 48,
+      "success": true
+    },
+    {
+      "parent_seed": 920047,
+      "partition": "train",
+      "steps": 54,
+      "success": true
+    },
+    {
+      "parent_seed": 920048,
+      "partition": "train",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 920049,
+      "partition": "train",
+      "steps": 38,
+      "success": true
+    },
+    {
+      "parent_seed": 920050,
+      "partition": "train",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 920051,
+      "partition": "train",
+      "steps": 37,
+      "success": true
+    },
+    {
+      "parent_seed": 920052,
+      "partition": "train",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 920053,
+      "partition": "train",
+      "steps": 28,
+      "success": true
+    },
+    {
+      "parent_seed": 920054,
+      "partition": "train",
+      "steps": 46,
+      "success": true
+    },
+    {
+      "parent_seed": 920055,
+      "partition": "train",
+      "steps": 32,
+      "success": true
+    },
+    {
+      "parent_seed": 920056,
+      "partition": "train",
+      "steps": 32,
+      "success": true
+    },
+    {
+      "parent_seed": 920057,
+      "partition": "train",
+      "steps": 23,
+      "success": true
+    },
+    {
+      "parent_seed": 920059,
+      "partition": "train",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 920060,
+      "partition": "train",
+      "steps": 46,
+      "success": true
+    },
+    {
+      "parent_seed": 920062,
+      "partition": "train",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 920063,
+      "partition": "train",
+      "steps": 41,
+      "success": true
+    },
+    {
+      "parent_seed": 920064,
+      "partition": "train",
+      "steps": 44,
+      "success": true
+    },
+    {
+      "parent_seed": 920065,
+      "partition": "train",
+      "steps": 40,
+      "success": true
+    },
+    {
+      "parent_seed": 920066,
+      "partition": "train",
+      "steps": 38,
+      "success": true
+    },
+    {
+      "parent_seed": 920067,
+      "partition": "train",
+      "steps": 50,
+      "success": true
+    },
+    {
+      "parent_seed": 920070,
+      "partition": "train",
+      "steps": 22,
+      "success": true
+    },
+    {
+      "parent_seed": 920071,
+      "partition": "train",
+      "steps": 42,
+      "success": true
+    },
+    {
+      "parent_seed": 920072,
+      "partition": "train",
+      "steps": 30,
+      "success": true
+    },
+    {
+      "parent_seed": 920075,
+      "partition": "train",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 920076,
+      "partition": "train",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 920077,
+      "partition": "train",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 920078,
+      "partition": "train",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 921001,
+      "partition": "quality",
+      "steps": 19,
+      "success": true
+    },
+    {
+      "parent_seed": 921002,
+      "partition": "quality",
+      "steps": 43,
+      "success": true
+    },
+    {
+      "parent_seed": 921003,
+      "partition": "quality",
+      "steps": 20,
+      "success": true
+    },
+    {
+      "parent_seed": 921004,
+      "partition": "quality",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 921005,
+      "partition": "quality",
+      "steps": 45,
+      "success": true
+    },
+    {
+      "parent_seed": 921006,
+      "partition": "quality",
+      "steps": 30,
+      "success": true
+    },
+    {
+      "parent_seed": 921007,
+      "partition": "quality",
+      "steps": 45,
+      "success": true
+    },
+    {
+      "parent_seed": 921008,
+      "partition": "quality",
+      "steps": 19,
+      "success": true
+    },
+    {
+      "parent_seed": 921009,
+      "partition": "quality",
+      "steps": 26,
+      "success": true
+    },
+    {
+      "parent_seed": 921010,
+      "partition": "quality",
+      "steps": 25,
+      "success": true
+    },
+    {
+      "parent_seed": 921011,
+      "partition": "quality",
+      "steps": 48,
+      "success": true
+    },
+    {
+      "parent_seed": 921012,
+      "partition": "quality",
+      "steps": 17,
+      "success": true
+    },
+    {
+      "parent_seed": 921013,
+      "partition": "quality",
+      "steps": 18,
+      "success": true
+    },
+    {
+      "parent_seed": 921014,
+      "partition": "quality",
+      "steps": 33,
+      "success": true
+    },
+    {
+      "parent_seed": 921015,
+      "partition": "quality",
+      "steps": 23,
+      "success": true
+    },
+    {
+      "parent_seed": 921016,
+      "partition": "quality",
+      "steps": 59,
+      "success": true
+    },
+    {
+      "parent_seed": 921018,
+      "partition": "quality",
+      "steps": 28,
+      "success": true
+    },
+    {
+      "parent_seed": 921019,
+      "partition": "quality",
+      "steps": 55,
+      "success": true
+    }
+  ],
+  "protocol_sha256": "90a241efdc28ec98f842da6741de4f5bf8fe7be3b1962abab1e0f2bb5b2e94e4",
+  "final_test_used": false
+}

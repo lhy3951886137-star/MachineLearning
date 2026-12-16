@@ -1,0 +1,21 @@
+{
+  "step": 10000,
+  "total_steps": 10000,
+  "loss": 0.0008646422647871077,
+  "noise_MSE_common_original": 0.0004992444301024079,
+  "noise_MSE_second_half": 0.0012300399830564857,
+  "second_half_source": "original",
+  "original_sample_draws": 640000,
+  "recovery_sample_draws": 0,
+  "original_equivalent_epochs": 32.87108371854134,
+  "lr": 0.0,
+  "best_development_max_coverage": 0.9439276118545955,
+  "best_step": 0,
+  "elapsed_seconds": 1999.4663248062134,
+  "updated_unix": 1794037795.1776576,
+  "physical_gpu": 4,
+  "arm": "D1C",
+  "model": "D1C_rgb_cnn_cont_s42",
+  "training_seed": 42,
+  "loss_type": "per_sequence_valid_action_masked_epsilon_MSE"
+}

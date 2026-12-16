@@ -1,0 +1,7 @@
+{
+  "checkpoint": "C:\\Users\\LHY\\Desktop\\self\\round4\\runs\\precision_diffusion_100k\\best.pt",
+  "sha256": "21eee80e5e93869cafd7c9549935cf4f6fe0c3bfb665332ce058ce45658670e0",
+  "step": 80000,
+  "execution": 4,
+  "development_success": 0.92
+}

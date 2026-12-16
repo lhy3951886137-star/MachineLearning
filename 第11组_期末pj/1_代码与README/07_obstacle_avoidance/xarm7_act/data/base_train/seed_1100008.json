@@ -1,0 +1,92 @@
+{
+  "seed": 1100008,
+  "split": "base_train",
+  "accepted": true,
+  "layout": {
+    "seed": 1100008,
+    "obstacles": false,
+    "start": [
+      0.0582556839658932,
+      -0.27963050623145097,
+      -0.045031354789059334,
+      0.9226993954653364,
+      0.09223315087579845,
+      1.1865887777578619,
+      -0.056464945920095766
+    ],
+    "goal": [
+      0.3430721731409796,
+      0.019207034418246213,
+      0.5848568197659727
+    ],
+    "goal_q": [
+      0.04806222516492713,
+      -0.6417185931284726,
+      -0.0555480299021171,
+      1.1716938895332338,
+      0.09460856547011805,
+      1.4681930528204021,
+      -0.05646494592009573
+    ],
+    "boxes": [
+      {
+        "position": [
+          4,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          5,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          6,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "generation_attempt": 0,
+    "direct_path_blocked": false
+  },
+  "planner": {
+    "waypoints": 2,
+    "command_steps": 25,
+    "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+  },
+  "steps": 36,
+  "any_collision": false,
+  "last": {
+    "position_error_m": 0.008836987325956674,
+    "obstacle_collision": false,
+    "self_collision": false,
+    "minimum_obstacle_clearance_m": 0.05,
+    "success": true,
+    "step": 36,
+    "actual_command": [
+      0.04789288861235617,
+      -0.6375333555331479,
+      -0.05594428511547751,
+      1.1764182604298454,
+      0.095276511567384,
+      1.4734192704854792,
+      -0.05646460440772881
+    ],
+    "tcp": [
+      0.3419640050225966,
+      0.019188489592785407,
+      0.5760896101466031
+    ]
+  },
+  "reason": "qualified",
+  "raw_sha256": "3a6227e031b42b0486273e2da91482fc6a07c9ce4c068fab3ef007dbdcffe2d1",
+  "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+}

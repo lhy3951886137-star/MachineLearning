@@ -1,0 +1,65 @@
+{
+  "cohort": "840000 development; checkpoints selected on this cohort",
+  "n": 20,
+  "initial_states_identical": true,
+  "differences": [
+    {
+      "metric": "success",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "max_coverage",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "final_coverage",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "pusher_direction_reversals",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "action_total_variation_px",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "coverage_cumulative_decline",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "block_angular_velocity_total_variation_rad_s",
+      "D2_minus_D1C": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "single_seed_exploratory": true,
+  "final_test_used": false
+}

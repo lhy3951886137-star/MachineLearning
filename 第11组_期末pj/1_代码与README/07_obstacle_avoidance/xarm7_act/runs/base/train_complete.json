@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "stage": "base",
+  "updates": 3000,
+  "best_step": 3000,
+  "best_validation_prior_L1": 0.11196721167791457,
+  "best_sha256": "5733f62814f381bc3159a2a52aef525613dab4b36fe7e3db066463401ac6ed00",
+  "last_sha256": "84c29a6b1658e0c57498a456dc0c9c2d64550b1c8feede631c7aaf31d7143e51",
+  "seed": 42,
+  "physical_gpu": 2,
+  "completed_beijing": "2026-11-16T10:46:10.415288+08:00",
+  "selection": "Fixed supervised validation prior L1; independent layouts never used for selection",
+  "parent_retained": false
+}

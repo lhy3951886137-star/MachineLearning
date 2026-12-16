@@ -1,0 +1,32 @@
+{
+  "name": "precision_diffusion_100k",
+  "dataset": "precision",
+  "normalization": "MIN_MAX",
+  "steps": 100000,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "ema_decay": 0.995,
+  "warmup": 1000,
+  "weight_decay": 0.001,
+  "seed": 24,
+  "fine_sampling_probability": 0.5,
+  "eval_every": 10000,
+  "eval_count": 50,
+  "n_action_steps": 8,
+  "horizon": 16,
+  "n_obs_steps": 2,
+  "start_step": 0,
+  "initial_checkpoint": null,
+  "clip_denoised": true,
+  "source_sha256": {
+    "round4_train.py": "a33253b203972c70de1af50f683050b6f437d37989a5f8430445675e144a590c",
+    "round4_data.py": "48109e0c0e311c907dba212c731fa6804cd2cb80b10ec80d13365630f65cddaf",
+    "round4_runtime.py": "f6abfe23f5f4654ca15ec4325e94b09a6c6658478ee1d6314655371e54573bc6",
+    "round3_models.py": "e2223353edfb0f95e8f3fcfe1ea682661e42f24d132dafaf983c45b8f5c54544"
+  },
+  "environment_sha256": {
+    "precision_env.py": "03450ee65f66f5c83fa322e4d8299593d3b81bc8a6c137a8487e86c38bfa7388",
+    "round4/assets/t_precision.xml": "5ac542504865592252d365a7403270b13ce3ea4b4d3f6d769d0ca668d8dd1ee0"
+  },
+  "dataset_manifest_sha256": "e0f57724161eb77272f7d9921a3d5eaf0bedc96c932a57445691e57dff5167b2"
+}

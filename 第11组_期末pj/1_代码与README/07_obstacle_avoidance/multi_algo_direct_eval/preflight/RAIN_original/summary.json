@@ -1,0 +1,27 @@
+{
+  "description": "Released RAIN",
+  "episodes": 2,
+  "successes": 1,
+  "success_rate": 0.5,
+  "success_wilson95": [
+    0.09453120573423074,
+    0.9054687942657693
+  ],
+  "collision_rate": 0.0,
+  "collision_wilson95": [
+    0.0,
+    0.6576197724933469
+  ],
+  "timeout_rate": 0.5,
+  "mean_maximum_coverage": 0.8448484838008881,
+  "mean_final_coverage": 0.8448484838008881,
+  "batch_statistics": [
+    {
+      "wall_seconds": 1.9647810879978351,
+      "inference_batch_mean_ms": 2.6113767016795464,
+      "inference_batch_p95_ms": 17.67098256968893,
+      "episodes": 2,
+      "max_memory_allocated_bytes": 92875264
+    }
+  ]
+}

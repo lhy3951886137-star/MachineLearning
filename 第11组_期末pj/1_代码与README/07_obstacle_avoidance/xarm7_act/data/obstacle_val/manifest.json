@@ -1,0 +1,5940 @@
+{
+  "status": "complete",
+  "split": "obstacle_val",
+  "accepted": [
+    {
+      "seed": 1210000,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210000,
+        "obstacles": true,
+        "start": [
+          0.08483260585972016,
+          -0.2541221169369605,
+          -0.07635068138538424,
+          0.9863831162795544,
+          0.038107374347039036,
+          1.1248396819939455,
+          -0.09771608026926777
+        ],
+        "goal": [
+          0.20432626499185294,
+          -0.3029410999847637,
+          0.29951928561184016
+        ],
+        "goal_q": [
+          -0.3143866643975082,
+          -0.24474553076698072,
+          -0.48189109926748447,
+          0.8089318285612132,
+          -0.36593040999912274,
+          1.1956591735767759,
+          -0.09771608026926774
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.37500975965206257,
+              -0.13127901940053277,
+              0.3502927353001104
+            ],
+            "yaw": 2.0026288499162206
+          },
+          {
+            "position": [
+              0.3183078593353117,
+              0.13624152244903565,
+              0.37133818239494787
+            ],
+            "yaw": 0.7298111315105471
+          },
+          {
+            "position": [
+              0.5121866149065247,
+              0.1547332601563366,
+              0.5870651835027563
+            ],
+            "yaw": -1.2762461744059934
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 87,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009479023925211574,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 87,
+        "actual_command": [
+          -0.3144555852486751,
+          -0.2460010290070676,
+          -0.482261061079503,
+          0.8079122271428943,
+          -0.36599294309576463,
+          1.1944945222589132,
+          -0.09771607676960875
+        ],
+        "tcp": [
+          0.19961263068887755,
+          -0.29864059952796895,
+          0.29250934680656837
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "5852a89d29ee097c6a7a92955aed82d86dde5eec93c2bcd03a7d118c1f14c178",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210001,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210001,
+        "obstacles": true,
+        "start": [
+          -0.058884205871223366,
+          -0.21112122871437738,
+          -0.043673745043996307,
+          0.9947073798289161,
+          -0.046155813052099974,
+          1.167247005453027,
+          0.004254452328396982
+        ],
+        "goal": [
+          0.26263274270235726,
+          0.37081267842804483,
+          0.5417661424766844
+        ],
+        "goal_q": [
+          0.34171677244529575,
+          -0.43741409845693074,
+          0.39617040033630624,
+          1.19418581549664,
+          0.3843247615219032,
+          1.2318865892709212,
+          0.004254452328397058
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.405606220787189,
+              0.14706821721367225,
+              0.44151221475630215
+            ],
+            "yaw": -2.3102816051968267
+          },
+          {
+            "position": [
+              0.5112980785898393,
+              0.3281253152205543,
+              0.5513471170422568
+            ],
+            "yaw": 2.6519863465560753
+          },
+          {
+            "position": [
+              0.31655584623614796,
+              0.32604902737103847,
+              0.4068401411343041
+            ],
+            "yaw": -2.225210487679014
+          }
+        ],
+        "generation_attempt": 24,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 49,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 60,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010387654703881538,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 60,
+        "actual_command": [
+          0.3399488808882764,
+          -0.43768732192240445,
+          0.3956879643145901,
+          1.19388862965415,
+          0.38821752160369905,
+          1.233118290763186,
+          0.004254303809617249
+        ],
+        "tcp": [
+          0.26156624410079066,
+          0.36859211608643294,
+          0.5316748068927816
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "b67d38fca2568d785b573bf70e0c11caa74c63fb8b83123c78404f9482f5ad52",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210002,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210002,
+        "obstacles": true,
+        "start": [
+          -0.0045293189756627356,
+          -0.24590713891903246,
+          0.008251233515071427,
+          0.8334373197018377,
+          -0.04319618906461813,
+          1.2518624813157992,
+          -0.054742856073342554
+        ],
+        "goal": [
+          0.5901095154308343,
+          0.12091245146676846,
+          0.46763681440662336
+        ],
+        "goal_q": [
+          0.08377927456510215,
+          -0.0015999383037674716,
+          0.10613307013223397,
+          1.2997139764905878,
+          0.0538664035370518,
+          0.7835118317454275,
+          -0.05474285607334256
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5004609052772846,
+              0.055509464426563085,
+              0.3808423673337565
+            ],
+            "yaw": 2.6897003625422435
+          },
+          {
+            "position": [
+              0.6006937332782796,
+              -0.33992973785014363,
+              0.35788075641568506
+            ],
+            "yaw": 2.4028251884591594
+          },
+          {
+            "position": [
+              0.5783137704132064,
+              -0.09316195741935418,
+              0.5387934726291663
+            ],
+            "yaw": 0.6524013436774254
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01800712801794165,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.023998970215000453,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          0.08243151115287681,
+          -0.004188934234377939,
+          0.10651739802851123,
+          1.294534428038447,
+          0.05864632891998062,
+          0.777146134108475,
+          -0.05474266125323529
+        ],
+        "tcp": [
+          0.5862827884061327,
+          0.12018825933859524,
+          0.4500559052863745
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d9168bff645694fab33c5e8be08b2d536b3725219470f61bd3d15aea63c870bb",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210003,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210003,
+        "obstacles": true,
+        "start": [
+          0.02873265715145279,
+          -0.2819403626501064,
+          -0.017414479263328814,
+          0.892929603783157,
+          0.07951311788516335,
+          1.1284291045152999,
+          -0.022213194868673833
+        ],
+        "goal": [
+          0.19448545395791567,
+          -0.3805287313230035,
+          0.18615317192488395
+        ],
+        "goal_q": [
+          -0.44719790740448834,
+          0.1727338561141697,
+          -0.48816048740350115,
+          0.8344226189342145,
+          -0.3957612393101873,
+          0.815849437803633,
+          -0.022213194868673493
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3593378388295251,
+              -0.20771439783144952,
+              0.2527040204542721
+            ],
+            "yaw": -2.2871428343776774
+          },
+          {
+            "position": [
+              0.508813285896976,
+              -0.20179641819757052,
+              0.47069519504879953
+            ],
+            "yaw": 2.8087612018810875
+          },
+          {
+            "position": [
+              0.5718219766075506,
+              -0.007807329254447715,
+              0.5004500727114074
+            ],
+            "yaw": -0.5039558477183204
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 79,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 90,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01221520122098508,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 90,
+        "actual_command": [
+          -0.4482701695067021,
+          0.17318977605625763,
+          -0.4888514953223144,
+          0.8347173302056264,
+          -0.3914453867889972,
+          0.8136762368568704,
+          -0.022212968376874784
+        ],
+        "tcp": [
+          0.18783902936857805,
+          -0.37366855932516113,
+          0.1785390914677688
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "a50fec09e26be7c40dcf425f3e156d6587ce2d05e4413d56ed765e76f8beda53",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210004,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210004,
+        "obstacles": true,
+        "start": [
+          0.098473518730359,
+          -0.17192342315750855,
+          0.09942069189455519,
+          0.9002842591512279,
+          -0.05404207752016095,
+          1.1607436459072735,
+          -0.017984468188596933
+        ],
+        "goal": [
+          0.5000122872078478,
+          -0.20063750732729724,
+          0.606288176295178
+        ],
+        "goal_q": [
+          -0.12557095555854253,
+          -0.2757307573561532,
+          -0.13852300268206535,
+          1.3280658794060545,
+          -0.3265438882985404,
+          0.9660286894469181,
+          -0.017984468188596905
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4901293537529191,
+              -0.06581708637309915,
+              0.4633041036216877
+            ],
+            "yaw": -0.5969507251778876
+          },
+          {
+            "position": [
+              0.2819744192279453,
+              0.37034344808953124,
+              0.5345679992371681
+            ],
+            "yaw": -0.21583785008400236
+          },
+          {
+            "position": [
+              0.3424728408176685,
+              -0.34773813234499723,
+              0.24134257553608618
+            ],
+            "yaw": 1.322243565518061
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 94,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 105,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.014595535473312302,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 105,
+        "actual_command": [
+          -0.12653967437557698,
+          -0.2723001683423605,
+          -0.13831922904644334,
+          1.324916198501435,
+          -0.33249349151430774,
+          0.9535975711645674,
+          -0.017984509618341582
+        ],
+        "tcp": [
+          0.49987198869602173,
+          -0.20037325280425608,
+          0.5916957076340038
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "507b94b570318d2875af3d2ced8ebfda5ecdc59e99e20630f65c94d633fd2234",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210005,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210005,
+        "obstacles": true,
+        "start": [
+          -0.08340313138077747,
+          -0.16893634944257213,
+          0.08895281881726427,
+          0.9792299553843782,
+          -0.00035004555700424156,
+          1.1229664530252679,
+          -0.03870563312710773
+        ],
+        "goal": [
+          0.25578466083334966,
+          -0.24593828967264464,
+          0.6075922946546544
+        ],
+        "goal_q": [
+          -0.38889441622191473,
+          -0.6352003136455242,
+          -0.1543015218121319,
+          1.233800230333427,
+          -0.2632927464852873,
+          1.483408770190938,
+          -0.03870563312710779
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.38214819955881896,
+              -0.16755978030901444,
+              0.5114174137783253
+            ],
+            "yaw": 2.992818385901381
+          },
+          {
+            "position": [
+              0.5271973470628055,
+              0.15836905336255214,
+              0.336837719689818
+            ],
+            "yaw": -1.3357286190281155
+          },
+          {
+            "position": [
+              0.6085023317043389,
+              -0.32366225800346804,
+              0.5333860379086003
+            ],
+            "yaw": 1.6620848328624271
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.007696209960075681,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.3896593299868063,
+          -0.6305344880927958,
+          -0.15125963758725905,
+          1.2382906749080322,
+          -0.26660316787497773,
+          1.4889731993059212,
+          -0.03870568862640099
+        ],
+        "tcp": [
+          0.255341341434582,
+          -0.24523894011019956,
+          0.5999407571719159
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "b993a02ea017a791cd67986d2a7e5e2ac4066441c7134f64181767a8768aef1f",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210006,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210006,
+        "obstacles": true,
+        "start": [
+          -0.059640521765143874,
+          -0.1919951380557397,
+          -0.06436933963356431,
+          0.9401283711613821,
+          0.09943409017018465,
+          1.088694306686234,
+          -0.040134595267734885
+        ],
+        "goal": [
+          0.23916522280201868,
+          -0.2588453217946931,
+          0.5187437473011605
+        ],
+        "goal_q": [
+          -0.37477161468546394,
+          -0.6160363906216357,
+          -0.3167542227720006,
+          1.0813338437663556,
+          -0.16194692603389507,
+          1.4595981588563172,
+          -0.0401345952677348
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3425107886884746,
+              -0.19207741199956888,
+              0.45103921411430486
+            ],
+            "yaw": -1.1058157077155695
+          },
+          {
+            "position": [
+              0.305565634244204,
+              0.2115101059175285,
+              0.523256380548792
+            ],
+            "yaw": 0.4576992823126176
+          },
+          {
+            "position": [
+              0.5816738616581346,
+              0.05573077919813002,
+              0.5529764559343412
+            ],
+            "yaw": -1.2798953264746236
+          }
+        ],
+        "generation_attempt": 14,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 86,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00922748498514982,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.035473708324507976,
+        "success": true,
+        "step": 86,
+        "actual_command": [
+          -0.37465657276701425,
+          -0.6122445397318229,
+          -0.3148319149349277,
+          1.0848456294162314,
+          -0.16445205020232095,
+          1.4646145593995579,
+          -0.040134285909178516
+        ],
+        "tcp": [
+          0.2353846220032506,
+          -0.25612793896897357,
+          0.5107769808724264
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e57ab5018d982d20fea636535de6b4a5e96485fe04f6597ecfe6458dedb6deb4",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210007,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210007,
+        "obstacles": true,
+        "start": [
+          0.05860089459850232,
+          -0.28327823234966404,
+          0.03256797992869637,
+          0.841022521213166,
+          0.0531880374995303,
+          1.1416469993765712,
+          0.08143980422564681
+        ],
+        "goal": [
+          0.26145713735340864,
+          -0.31298978384727794,
+          0.3518016443794277
+        ],
+        "goal_q": [
+          -0.3433067696489414,
+          -0.3052345515208137,
+          -0.378846550354748,
+          0.867801604809854,
+          -0.3505654861685043,
+          1.1222300736466007,
+          0.08143980422564691
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3640411973630084,
+              -0.126613140504982,
+              0.33418024462294416
+            ],
+            "yaw": -0.5719332903917582
+          },
+          {
+            "position": [
+              0.35078354809656354,
+              0.33405211645142985,
+              0.6537282115563523
+            ],
+            "yaw": -1.8549370296779073
+          },
+          {
+            "position": [
+              0.48520247317482534,
+              -0.37334651523211176,
+              0.3480681012862212
+            ],
+            "yaw": -2.081826869671789
+          }
+        ],
+        "generation_attempt": 5,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 80,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 91,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010586296769623771,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 91,
+        "actual_command": [
+          -0.3430577400776069,
+          -0.3049113769679397,
+          -0.3787862432844053,
+          0.8681059711003772,
+          -0.35095095745214555,
+          1.122695112604624,
+          0.08143998802776165
+        ],
+        "tcp": [
+          0.2568662058128594,
+          -0.309182014681114,
+          0.34305556406526705
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "061e159344f098d7646dfd7a08a65672a74ac68c901e7fcbbdffacf16a98d532",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210008,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210008,
+        "obstacles": true,
+        "start": [
+          -0.019889371884582244,
+          -0.2942870315732845,
+          -0.09668360064028847,
+          0.8686543065190552,
+          -0.09629315340380229,
+          1.2348022108427856,
+          0.026667309838453307
+        ],
+        "goal": [
+          0.5157760731370752,
+          0.3479609291824989,
+          0.5805435308473315
+        ],
+        "goal_q": [
+          0.2948077393590508,
+          -0.03708085209311937,
+          0.24152897606318086,
+          1.4606782681098769,
+          0.24559985752026345,
+          0.7975242917351203,
+          0.026667309838453303
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5250355037197745,
+              0.17842444002126734,
+              0.46989207452682785
+            ],
+            "yaw": -2.4458805894869684
+          },
+          {
+            "position": [
+              0.17167974345107415,
+              -0.31912152352827516,
+              0.6143145690208069
+            ],
+            "yaw": -1.8365998218314585
+          },
+          {
+            "position": [
+              0.5408662596222827,
+              0.049540459375098156,
+              0.3033619560416201
+            ],
+            "yaw": -1.0152455335151456
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 78,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 89,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.017816258040859047,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 89,
+        "actual_command": [
+          0.2926549280787467,
+          -0.03775169708892562,
+          0.2420459629386273,
+          1.4591890706388355,
+          0.2532620477148911,
+          0.7966167878437896,
+          0.026667229328756807
+        ],
+        "tcp": [
+          0.5154042078703005,
+          0.34715735260385,
+          0.5627492893213746
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "759df1a2b39b61e676cfb9e5b342fa069bc2eee229e3a4846075bbcba0dd7745",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210009,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210009,
+        "obstacles": true,
+        "start": [
+          0.05365758462953704,
+          -0.28382115463607205,
+          -0.01987931766263233,
+          0.8903781246607206,
+          0.06761969723502578,
+          1.2529358630480396,
+          -0.042742837796015176
+        ],
+        "goal": [
+          0.4834618553002848,
+          -0.26487827588001656,
+          0.645587784626073
+        ],
+        "goal_q": [
+          -0.15140864670992663,
+          -0.2608842320765902,
+          -0.26193614088073497,
+          1.4152303030340416,
+          -0.2076302026841858,
+          0.9350277536483443,
+          -0.04274283779601518
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.46599328669014356,
+              -0.13372679849981192,
+              0.4877638055533796
+            ],
+            "yaw": 1.5257308967627656
+          },
+          {
+            "position": [
+              0.3165178580165665,
+              -0.3795089884701829,
+              0.7135337789156364
+            ],
+            "yaw": -1.666742813815643
+          },
+          {
+            "position": [
+              0.15947297551566722,
+              -0.32488711460685604,
+              0.47397537257325717
+            ],
+            "yaw": -0.4349938625003196
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 62,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 73,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013840448289403161,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.037697878063425054,
+        "success": true,
+        "step": 73,
+        "actual_command": [
+          -0.14573340830837034,
+          -0.26197597839798215,
+          -0.26260294333495293,
+          1.416497825189501,
+          -0.22081543473002035,
+          0.9406645087604159,
+          -0.04274244152132535
+        ],
+        "tcp": [
+          0.48256909932328484,
+          -0.26299579809463547,
+          0.6319050483133057
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "0c7cbbaefd05cd2e2b3c8527cf2ee942a882a0f86dedaa7792d8ce8885c00aa9",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210010,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210010,
+        "obstacles": true,
+        "start": [
+          -0.09694083415931198,
+          -0.20909496575003567,
+          0.0931847656790219,
+          0.8757890908542799,
+          0.06683391510558709,
+          1.105491794468552,
+          0.022248318475814072
+        ],
+        "goal": [
+          0.5846796087840825,
+          -0.020856372304170333,
+          0.7335582493998267
+        ],
+        "goal_q": [
+          -0.11890949771769324,
+          -0.22821719712949887,
+          0.05965628598712369,
+          1.4726443353760825,
+          0.09413390378659085,
+          0.6666247603285255,
+          0.02224831847581405
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.542301388195308,
+              4.685217343085475e-05,
+              0.5505597581933097
+            ],
+            "yaw": -1.6935742549795372
+          },
+          {
+            "position": [
+              0.1615193533553765,
+              0.144410237977868,
+              0.408789446616963
+            ],
+            "yaw": -1.519598839469051
+          },
+          {
+            "position": [
+              0.2758763315468178,
+              -0.08626548942185935,
+              0.38095640681026033
+            ],
+            "yaw": -2.861261391004396
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 62,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 73,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.016687291437478578,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 73,
+        "actual_command": [
+          -0.11850342186826633,
+          -0.22656925267476755,
+          0.05850550382612876,
+          1.4771637696404005,
+          0.09740440518760167,
+          0.6735239173220006,
+          0.022248519730067806
+        ],
+        "tcp": [
+          0.5880429905000639,
+          -0.020648010270875126,
+          0.7172147508693704
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "acdbaf581dc529e79cbb652912d74c8ac1bc8ed3dd62eef790d403544ba3ea1e",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210011,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210011,
+        "obstacles": true,
+        "start": [
+          0.07154870556567192,
+          -0.18340984959733175,
+          -0.012199177479369341,
+          0.8661628317246126,
+          -0.0008282009995361356,
+          1.1752622297174893,
+          -0.059917606754537084
+        ],
+        "goal": [
+          0.6218601981827041,
+          -0.07660095078277943,
+          0.3405141642579779
+        ],
+        "goal_q": [
+          -0.01184698744135119,
+          0.24408128385976519,
+          -0.0963997623182372,
+          1.3200270052269185,
+          -0.08124453212560254,
+          0.7152121228158138,
+          -0.05991760675453704
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5010532192232692,
+              -0.028316079124198798,
+              0.3189389657680738
+            ],
+            "yaw": -1.433123241902061
+          },
+          {
+            "position": [
+              0.23435692012075068,
+              0.34505764958575247,
+              0.6757488850087495
+            ],
+            "yaw": -0.14748228842733635
+          },
+          {
+            "position": [
+              0.22990509121683442,
+              -0.14052745837433045,
+              0.2604507199118442
+            ],
+            "yaw": 2.318751922473866
+          }
+        ],
+        "generation_attempt": 16,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.02014937050547305,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.02143205905566366,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.011694628545450308,
+          0.2428149348045591,
+          -0.09599425962395557,
+          1.3174286395940982,
+          -0.08460412345208401,
+          0.7121439777790923,
+          -0.05991735103732374
+        ],
+        "tcp": [
+          0.6148303662344045,
+          -0.07646570798341702,
+          0.3216313598070836
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d20aa4b6359e8e76f4f60357d8f1f0e5885494c19a014cedce65cd951cd6d239",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210012,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210012,
+        "obstacles": true,
+        "start": [
+          0.07104195718498793,
+          -0.15406320357950354,
+          0.03964332128770526,
+          0.9464148073750125,
+          -0.07560962393864645,
+          1.1978341454793187,
+          -0.016802675743988665
+        ],
+        "goal": [
+          0.5855298927648085,
+          0.16527982421792667,
+          0.6469975960981382
+        ],
+        "goal_q": [
+          0.15282269214635263,
+          -0.13413623220178228,
+          0.12558650059999915,
+          1.448760103287671,
+          -0.04682425167830093,
+          0.7261239252085144,
+          -0.016802675743988634
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5427718303962815,
+              0.1080598525477687,
+              0.47071651147554533
+            ],
+            "yaw": 2.993435776360241
+          },
+          {
+            "position": [
+              0.5008009790963895,
+              0.32153855712619317,
+              0.31964068206472335
+            ],
+            "yaw": 3.1250907092711273
+          },
+          {
+            "position": [
+              0.31100000231978087,
+              0.36624527350567404,
+              0.4973065149016426
+            ],
+            "yaw": -1.2729918448135011
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 69,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 80,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01785685638156768,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 80,
+        "actual_command": [
+          0.15272520964892355,
+          -0.13350946923015417,
+          0.1257039276026395,
+          1.4528618899513293,
+          -0.04631651404160328,
+          0.7340931858674197,
+          -0.01680273832447829
+        ],
+        "tcp": [
+          0.58603932725954,
+          0.1643873897733403,
+          0.6291703316672271
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "dc72a631854eeb7f84752fcbc68fd8b4a8e825fd12121e5cd80e3e030c7dae79",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210013,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210013,
+        "obstacles": true,
+        "start": [
+          -0.028435387715332675,
+          -0.20377281214688442,
+          -0.08285239976525244,
+          0.8998099045932962,
+          -0.09457163831450797,
+          1.153479256470977,
+          0.024457969007467148
+        ],
+        "goal": [
+          0.33176461785110306,
+          0.2186878306596085,
+          0.6092266108877823
+        ],
+        "goal_q": [
+          0.25866270050909984,
+          -0.5694774292107319,
+          0.18032329633893457,
+          1.240143062291308,
+          0.18992611236722412,
+          1.3375739483325466,
+          0.02445796900746717
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40096972441604656,
+              0.1065714194926677,
+              0.4933143208346554
+            ],
+            "yaw": 1.2031705590697648
+          },
+          {
+            "position": [
+              0.44412669367821156,
+              0.31127618897514353,
+              0.5563122095132169
+            ],
+            "yaw": 1.3658533663097447
+          },
+          {
+            "position": [
+              0.18325489959444083,
+              -0.23360494120515823,
+              0.7114134788368001
+            ],
+            "yaw": 2.3264911477313914
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 59,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 70,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009048979759837008,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 70,
+        "actual_command": [
+          0.25947784695077597,
+          -0.5666789150882177,
+          0.1786629520684278,
+          1.2434183266523864,
+          0.19125975290353403,
+          1.3414941365024697,
+          0.024457829925318184
+        ],
+        "tcp": [
+          0.33159744738694985,
+          0.2179086897254281,
+          0.6002127866086797
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "f50014c7358becbbf1da4ee23c6db08b2caff13dc517ed626092238a7aab77dd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210014,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210014,
+        "obstacles": true,
+        "start": [
+          -0.02761480268073127,
+          -0.24555135917442011,
+          -0.03275671284456559,
+          0.8614724363820171,
+          -0.07297569083086425,
+          1.1454847216475952,
+          -0.050473817679809296
+        ],
+        "goal": [
+          0.4594937917129508,
+          0.289759528680252,
+          0.6401436908821483
+        ],
+        "goal_q": [
+          0.22711481655176322,
+          -0.30357593498401725,
+          0.24743435595233948,
+          1.3467208673027808,
+          0.21855187436568818,
+          0.8900691235634444,
+          -0.050473817679809276
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4808658599228205,
+              0.14794150490843305,
+              0.5068182713043808
+            ],
+            "yaw": 2.85251640012906
+          },
+          {
+            "position": [
+              0.5526510132224355,
+              -0.2613351814713356,
+              0.4717019338312152
+            ],
+            "yaw": 2.2198191546661574
+          },
+          {
+            "position": [
+              0.5454020652310817,
+              0.052242253169060116,
+              0.220854672517878
+            ],
+            "yaw": -0.3067721887054695
+          }
+        ],
+        "generation_attempt": 8,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 3,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 87,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013794760039891541,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 87,
+        "actual_command": [
+          0.22817578805946587,
+          -0.3062546296386164,
+          0.24621380955734173,
+          1.3419824966638472,
+          0.22057846971339143,
+          0.884991593551719,
+          -0.05047391255639974
+        ],
+        "tcp": [
+          0.4602181581434096,
+          0.2891568380337381,
+          0.6263811525328024
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "0a19121faf1b3b2e558e7858a9d76e9bf8b3f6836e79c77be5a116226474fa91",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210015,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210015,
+        "obstacles": true,
+        "start": [
+          -0.006579726654778975,
+          -0.15086837556182925,
+          0.015070579326196931,
+          0.8931298903996703,
+          -0.004804100300370526,
+          1.0585314068815497,
+          0.05250600997978547
+        ],
+        "goal": [
+          0.2747767956540394,
+          0.31126201765179573,
+          0.5034591214072074
+        ],
+        "goal_q": [
+          0.3333485008620179,
+          -0.49790710441769254,
+          0.3247044600910069,
+          1.0791325171192998,
+          0.31633453264481814,
+          1.2788999761769269,
+          0.05250600997978553
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.38206168380505967,
+              0.17281249356169953,
+              0.40722136383083857
+            ],
+            "yaw": 1.5354330206920404
+          },
+          {
+            "position": [
+              0.26221186008711517,
+              -0.24919480493277016,
+              0.6312826962434661
+            ],
+            "yaw": -0.9554512093819785
+          },
+          {
+            "position": [
+              0.49640722971965745,
+              -0.11367659911662481,
+              0.21300001250728656
+            ],
+            "yaw": 1.9317247124542822
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 57,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 68,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009392765367674695,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 68,
+        "actual_command": [
+          0.3341551858353034,
+          -0.49571130895005266,
+          0.32196247683256396,
+          1.0825470100706895,
+          0.3179178312883135,
+          1.2845630789185547,
+          0.052506031715977314
+        ],
+        "tcp": [
+          0.27207463302705914,
+          0.3072989194042782,
+          0.49538346597436084
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "69cb3d247c75cb2e1847b4a93e035a0b6d886978085360dc81e20e071cd29276",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210017,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210017,
+        "obstacles": true,
+        "start": [
+          -0.09123520537660364,
+          -0.33365583439975943,
+          -0.029133098728517923,
+          0.8308798873224793,
+          -0.03498100168734586,
+          1.0971668621379351,
+          0.06284380135922771
+        ],
+        "goal": [
+          0.1650887456725244,
+          0.37274279903771623,
+          0.3630829209618527
+        ],
+        "goal_q": [
+          0.42573322424328475,
+          -0.3849903778941214,
+          0.512518879440434,
+          0.8449982605035605,
+          0.5005974543062712,
+          1.144440227609595,
+          0.06284380135922775
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3377922345596913,
+              0.1842800212890647,
+              0.3701435876289456
+            ],
+            "yaw": -2.255115996113246
+          },
+          {
+            "position": [
+              0.20399151903615623,
+              -0.3125034357250651,
+              0.4245301234793173
+            ],
+            "yaw": -0.07548517582896785
+          },
+          {
+            "position": [
+              0.5340987488535386,
+              -0.06279536733452334,
+              0.6168054731942535
+            ],
+            "yaw": -0.9801713697998422
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 77,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009996177959857548,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 77,
+        "actual_command": [
+          0.4253859011302777,
+          -0.38199728054334353,
+          0.5117783279648482,
+          0.8475120170957884,
+          0.5003268938286365,
+          1.147472290125759,
+          0.06284365724084567
+        ],
+        "tcp": [
+          0.16174617990591272,
+          0.368449743954087,
+          0.35469718867719546
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "5287d09b49f0d4b8d95cc062f03569f8bee0468b3be94d5e2309b586f6007310",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210018,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210018,
+        "obstacles": true,
+        "start": [
+          -0.02696318287724797,
+          -0.3006378227606219,
+          -0.09655323781586143,
+          0.8323033422408797,
+          -0.03652012482907932,
+          1.137463463063348,
+          -0.0054466395899236825
+        ],
+        "goal": [
+          0.2840378658523178,
+          0.21614269984950762,
+          0.5603118750461741
+        ],
+        "goal_q": [
+          0.2772182102869058,
+          -0.6668111631695895,
+          0.17618407436210104,
+          1.0909054402223026,
+          0.2532621163633199,
+          1.4057818823707862,
+          -0.0054466395899236695
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.36092368123564117,
+              0.13177405739227308,
+              0.47573501724769884
+            ],
+            "yaw": 0.2520733031654161
+          },
+          {
+            "position": [
+              0.5380957717398854,
+              0.06218276049572763,
+              0.6839230138437509
+            ],
+            "yaw": 0.37525686191011154
+          },
+          {
+            "position": [
+              0.46558104929979616,
+              -0.0907874668431421,
+              0.20490423690558976
+            ],
+            "yaw": 1.7600442681333064
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 68,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00821941414537017,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.0,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          0.27810206752006084,
+          -0.664888020603495,
+          0.17406915479479368,
+          1.0933829193497844,
+          0.2546026388173825,
+          1.4097906750908007,
+          -0.0054466194387017275
+        ],
+        "tcp": [
+          0.28182708021598646,
+          0.2144183712815913,
+          0.5525854342903558
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "625219a20af729858df4a8addcdaba29c61d64f2790688c0f5af05e7bf91ad9c",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210019,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210019,
+        "obstacles": true,
+        "start": [
+          -0.0867949115123286,
+          -0.33490190942831904,
+          -0.03713852790521975,
+          0.99615606408045,
+          -0.006555439845472494,
+          1.1440526688959072,
+          -0.029620364395309823
+        ],
+        "goal": [
+          0.36843691095996567,
+          0.2793897603176395,
+          0.31054116001618276
+        ],
+        "goal_q": [
+          0.23975013369770556,
+          -0.06198332116253947,
+          0.2953592578857037,
+          0.9647533408525625,
+          0.2992869866088426,
+          0.9853622770874916,
+          -0.029620364395309903
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4332846659752308,
+              0.09589434245072567,
+              0.3706921371727375
+            ],
+            "yaw": 1.823138979216579
+          },
+          {
+            "position": [
+              0.2538608600077492,
+              -0.18487487211234527,
+              0.5407592600574719
+            ],
+            "yaw": 0.7213260370673789
+          },
+          {
+            "position": [
+              0.5376622686106031,
+              0.25010651525625505,
+              0.2834308398724975
+            ],
+            "yaw": -0.10599622923052765
+          }
+        ],
+        "generation_attempt": 10,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 92,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 103,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.012737369365204294,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.03698204628391878,
+        "success": true,
+        "step": 103,
+        "actual_command": [
+          0.23993288118293304,
+          -0.05952801438212116,
+          0.2943386366743947,
+          0.9678515599986757,
+          0.2996841218391422,
+          0.9890466660252177,
+          -0.029620617124842825
+        ],
+        "tcp": [
+          0.36189430888718216,
+          0.2757139219257548,
+          0.300249262786828
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "afecdcb54461d0fa9559668674750adf77595a938a6f8c23dbe212ecfcd7c320",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210021,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210021,
+        "obstacles": true,
+        "start": [
+          0.07013110699123273,
+          -0.20206797495817982,
+          0.07314502088030933,
+          0.8993394311659222,
+          -0.05492222280479695,
+          1.1623382885520446,
+          -0.06516087775409292
+        ],
+        "goal": [
+          0.3140401030168163,
+          -0.3305307424823978,
+          0.28403168268526346
+        ],
+        "goal_q": [
+          -0.32241570257359053,
+          -0.012355526128721407,
+          -0.3205014088485806,
+          0.9342861063237696,
+          -0.4382790873324983,
+          0.9866430022866174,
+          -0.06516087775409285
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40796138250248887,
+              -0.11260248119153654,
+              0.31703321248995603
+            ],
+            "yaw": 0.04367872124999295
+          },
+          {
+            "position": [
+              0.3630910984673854,
+              0.37701148851164423,
+              0.677711596487446
+            ],
+            "yaw": -0.9364171238560064
+          },
+          {
+            "position": [
+              0.6035159260068927,
+              0.3456583173948006,
+              0.2157957920456314
+            ],
+            "yaw": 3.1306517661339575
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 77,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 88,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.012612530871438236,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 88,
+        "actual_command": [
+          -0.3222854905843063,
+          -0.011328365618355207,
+          -0.320258595337549,
+          0.9355025476619108,
+          -0.43817320430201345,
+          0.9881636802147092,
+          -0.06516094388307461
+        ],
+        "tcp": [
+          0.3063185501568725,
+          -0.32585778114667135,
+          0.27522163224449514
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "cebcec7905d679578d31902ea9aeb520c67b3f03b2abb3f850e97f574506255d",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210022,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210022,
+        "obstacles": true,
+        "start": [
+          0.05901985688643738,
+          -0.2646929609663293,
+          -0.030228108041550655,
+          0.8100494223255836,
+          -0.007873035800401926,
+          1.1443095542477881,
+          0.006317103403714969
+        ],
+        "goal": [
+          0.5999837055836007,
+          0.0769503209053935,
+          0.608232376570601
+        ],
+        "goal_q": [
+          0.10560038244831406,
+          -0.16182042556716592,
+          0.015965032955495704,
+          1.317408094993011,
+          0.03212234006791413,
+          0.6369666231453777,
+          0.006317103403714953
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.541845900053917,
+              0.06124905338127137,
+              0.4804026973067693
+            ],
+            "yaw": 0.9794535107286126
+          },
+          {
+            "position": [
+              0.1592286459996846,
+              -0.30556931849810426,
+              0.3124353482888876
+            ],
+            "yaw": 1.0273855465812982
+          },
+          {
+            "position": [
+              0.6374613450912184,
+              -0.15496902345962932,
+              0.4110666938509293
+            ],
+            "yaw": -2.443654431076414
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.016934252197844075,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          0.10574760529683441,
+          -0.16456243090287564,
+          0.015672493997622522,
+          1.3122345189015097,
+          0.0335382562937806,
+          0.6311609010805875,
+          0.006317238190128725
+        ],
+        "tcp": [
+          0.5996515527298408,
+          0.07745066988223359,
+          0.5913087769864906
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ec09afc0b006c869364dc53d9a8a953777005e2af77dd124908d026b8480ccfd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210023,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210023,
+        "obstacles": true,
+        "start": [
+          0.07190446165140796,
+          -0.3407395037587984,
+          0.04532106897787025,
+          0.9766728040619326,
+          -0.005237697828566937,
+          1.2523331090802925,
+          0.09615255041598383
+        ],
+        "goal": [
+          0.5931485644105055,
+          -0.09017495100589829,
+          0.5598181859489002
+        ],
+        "goal_q": [
+          -0.04163011651490439,
+          -0.08633786052833853,
+          -0.07383211628621705,
+          1.3912252126504074,
+          -0.13634242846339276,
+          0.834210241190588,
+          0.09615255041598388
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5017379324284796,
+              -0.01286502541761201,
+              0.4685785787522599
+            ],
+            "yaw": 1.3033369625363465
+          },
+          {
+            "position": [
+              0.3810372366846755,
+              -0.30916004989037504,
+              0.2630691818071567
+            ],
+            "yaw": 1.065440254819051
+          },
+          {
+            "position": [
+              0.6389579056962369,
+              0.34019061445752685,
+              0.563103317755111
+            ],
+            "yaw": -0.9721871841877254
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 87,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 98,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01632735986413835,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.03911842008556578,
+        "success": true,
+        "step": 98,
+        "actual_command": [
+          -0.04066540309832173,
+          -0.0903498043307623,
+          -0.07380738471015336,
+          1.385062470699559,
+          -0.141143367287919,
+          0.8285519930232114,
+          0.09615242478037064
+        ],
+        "tcp": [
+          0.5904764945837544,
+          -0.08909038040781148,
+          0.5437475160937943
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "08d7b3122ffc441162623ad3b183538a61d10f1a10907c8caf517a6fc7db3960",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210024,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210024,
+        "obstacles": true,
+        "start": [
+          -0.09667331570088694,
+          -0.1721031590902337,
+          -0.06973245434067826,
+          0.9244573154693673,
+          0.0795504386429968,
+          1.0654439360888026,
+          -0.07348157308130632
+        ],
+        "goal": [
+          0.2588859913812466,
+          -0.371344262931805,
+          0.6048835584614883
+        ],
+        "goal_q": [
+          -0.4302699727114599,
+          -0.5095356443520382,
+          -0.37095975633240563,
+          1.2450876938653797,
+          -0.23974095586509786,
+          1.1717086257350695,
+          -0.07348157308130629
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.365001175023787,
+              -0.2698516627437184,
+              0.4994409026817996
+            ],
+            "yaw": 1.1087667525061997
+          },
+          {
+            "position": [
+              0.6153919252471597,
+              0.1617979487668948,
+              0.2827224451580886
+            ],
+            "yaw": -2.9577125492001155
+          },
+          {
+            "position": [
+              0.28437660450517077,
+              0.16769718433132752,
+              0.346761672814271
+            ],
+            "yaw": -2.8910161448067138
+          }
+        ],
+        "generation_attempt": 12,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 74,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 85,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010250699307819513,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 85,
+        "actual_command": [
+          -0.4318592972197211,
+          -0.5072873897731276,
+          -0.36849656461904245,
+          1.2474491468729265,
+          -0.24154832151676842,
+          1.175020842407361,
+          -0.07348131773822791
+        ],
+        "tcp": [
+          0.2582204028574709,
+          -0.3705270612623216,
+          0.594687186084621
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e22963734d9f738dac1d62628b0ec0a657a165a06f9bb5b74d4ff53b3613d5a1",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210025,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210025,
+        "obstacles": true,
+        "start": [
+          0.05088826411077624,
+          -0.3452501153161599,
+          0.09645603323063742,
+          0.9305568410043282,
+          -0.010480252556337957,
+          1.2066624594370468,
+          -0.08232592549795999
+        ],
+        "goal": [
+          0.35114449728969055,
+          -0.28614268632939427,
+          0.546809057254906
+        ],
+        "goal_q": [
+          -0.2624181355806372,
+          -0.44661266569242114,
+          -0.2465438573240719,
+          1.154191542358274,
+          -0.3326898863863113,
+          1.172892193239822,
+          -0.08232592549795999
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40098475659428595,
+              -0.1377345349318349,
+              0.4739764466294028
+            ],
+            "yaw": 3.1164232762591197
+          },
+          {
+            "position": [
+              0.30936618287024675,
+              -0.2783060086756646,
+              0.32299773686092975
+            ],
+            "yaw": -3.0018933196820736
+          },
+          {
+            "position": [
+              0.6227622677725126,
+              0.023844964277456804,
+              0.670186401799264
+            ],
+            "yaw": 1.5596127287851997
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010872268551329074,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.04478968734746672,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          -0.262725380248574,
+          -0.44413318616896436,
+          -0.24501984584396755,
+          1.1570874655733192,
+          -0.3341789548694987,
+          1.1767951660749316,
+          -0.08232615434141444
+        ],
+        "tcp": [
+          0.34922912175178744,
+          -0.2845499583402662,
+          0.5362260152747536
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d7ed2cdff57b7c46ac99b9156d104dfdc0c15b7353972d0926a13599330c1593",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210027,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210027,
+        "obstacles": true,
+        "start": [
+          -0.0077092557673019285,
+          -0.29540846422893907,
+          -0.06553624678376624,
+          0.8594475217092937,
+          0.013119662142239294,
+          1.2554701442771776,
+          -0.06944457047811932
+        ],
+        "goal": [
+          0.24601055844737194,
+          -0.3743357927309743,
+          0.47441914931138474
+        ],
+        "goal_q": [
+          -0.35995191970704105,
+          -0.3768478374057366,
+          -0.4388876926911259,
+          1.1142503358433598,
+          -0.3635469447776529,
+          1.232891686252772,
+          -0.06944457047811929
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3440718500023915,
+              -0.21491436525131838,
+              0.4036859969167025
+            ],
+            "yaw": -2.567589512510514
+          },
+          {
+            "position": [
+              0.6398159055188157,
+              0.10017370331468228,
+              0.6891057620777599
+            ],
+            "yaw": -1.2988097176131785
+          },
+          {
+            "position": [
+              0.47999606618961344,
+              0.12274148285050002,
+              0.31059906260973685
+            ],
+            "yaw": -2.7595975184071175
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 90,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 101,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010785792601909351,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 101,
+        "actual_command": [
+          -0.35923550169576346,
+          -0.3738533168126962,
+          -0.4388532243530313,
+          1.1175669164160156,
+          -0.3635089705640231,
+          1.2368682258870243,
+          -0.06944425384762076
+        ],
+        "tcp": [
+          0.24285609728007046,
+          -0.37044220532325345,
+          0.4648680931449795
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "66e272662e2d65d05df4cb8dd5943601b87924de4efc3dc5d0c5518c40c80dcb",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210028,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210028,
+        "obstacles": true,
+        "start": [
+          -0.0584897361968924,
+          -0.2729668185060209,
+          0.06063286156732936,
+          0.8625848047629998,
+          0.05162889173846641,
+          1.1288979855770005,
+          -0.04747249804325711
+        ],
+        "goal": [
+          0.5682362258347669,
+          0.040223281040887765,
+          0.5109384981975451
+        ],
+        "goal_q": [
+          -0.03664501788694111,
+          -0.1599056047022932,
+          0.08480759548227682,
+          1.2099872650205932,
+          0.08704793710897932,
+          0.7800675134109929,
+          -0.04747249804325713
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.509481270198434,
+              0.0370227723165466,
+              0.4277413929942759
+            ],
+            "yaw": 0.0759820690739792
+          },
+          {
+            "position": [
+              0.20217382460768743,
+              -0.18867121089828653,
+              0.5174424079084211
+            ],
+            "yaw": 2.6779800384038426
+          },
+          {
+            "position": [
+              0.4107284345300988,
+              -0.3623581900839965,
+              0.4036473156708871
+            ],
+            "yaw": 0.012706621731117362
+          }
+        ],
+        "generation_attempt": 11,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.015511064406959409,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.017045974503080315,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          -0.036866609964134496,
+          -0.16314923915579596,
+          0.08502529753485497,
+          1.2036692918756406,
+          0.08826995136712557,
+          0.7719894575250258,
+          -0.04747237096329027
+        ],
+        "tcp": [
+          0.565726302183182,
+          0.04052427168331431,
+          0.49563481214047933
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "23e32f8c94aabc223a380d3b75e8418d8c915c09b843881413a9499106fbc409",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210030,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210030,
+        "obstacles": true,
+        "start": [
+          -0.07706879177226421,
+          -0.3017227891555595,
+          -0.028619738550338683,
+          0.8575450784913025,
+          0.022432230675418594,
+          1.0910425964736388,
+          0.0577974326064781
+        ],
+        "goal": [
+          0.6216954765280459,
+          0.005870469837439808,
+          0.5848608618234286
+        ],
+        "goal_q": [
+          -0.0259971529101673,
+          -0.09709240840097096,
+          0.02333973385317617,
+          1.3385315924355807,
+          0.0750295906012137,
+          0.6229552615128359,
+          0.05779743260647807
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5282335612791701,
+              -0.016752421396932858,
+              0.4608030527250949
+            ],
+            "yaw": -0.1770513922531407
+          },
+          {
+            "position": [
+              0.30675519326597545,
+              -0.24690281918749746,
+              0.43176514265798
+            ],
+            "yaw": -2.049671875540942
+          },
+          {
+            "position": [
+              0.186807117151243,
+              0.3456582337019044,
+              0.5213493750820226
+            ],
+            "yaw": 2.3703914843499883
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.018051954633608622,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.026420910961797286,
+          -0.09911992067353406,
+          0.02364810218535215,
+          1.3337959200484633,
+          0.07698949357819308,
+          0.6167099416557366,
+          0.05779747011811964
+        ],
+        "tcp": [
+          0.6211750621805233,
+          0.006238956281373338,
+          0.5668201730133694
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "919a0a8d310cadc5590b5c8ebfdd054e6d60a826f89f405111eb5b0d8b92386e",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210031,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210031,
+        "obstacles": true,
+        "start": [
+          0.0771999822039835,
+          -0.32339393302890385,
+          -0.08807382500328964,
+          0.8479800261631584,
+          0.08855591163735041,
+          1.0865410602477663,
+          0.04944008772495295
+        ],
+        "goal": [
+          0.616458413461344,
+          -0.015575733970030634,
+          0.5626823647349428
+        ],
+        "goal_q": [
+          0.06300172537263304,
+          -0.09653974637186147,
+          -0.1053045584970818,
+          1.3067355137876966,
+          0.12184014396242218,
+          0.6358807483004278,
+          0.049440087724952904
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.545465422479556,
+              -0.004850364265812388,
+              0.4719715486890991
+            ],
+            "yaw": -2.513822339575427
+          },
+          {
+            "position": [
+              0.3692499727852484,
+              -0.3630416420892039,
+              0.6135306153520637
+            ],
+            "yaw": -2.9952355609179317
+          },
+          {
+            "position": [
+              0.46802590573017644,
+              0.3347055470706616,
+              0.6298668931824176
+            ],
+            "yaw": -2.787898005407294
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 68,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 79,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.017301490928483522,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.024641671439023953,
+        "success": true,
+        "step": 79,
+        "actual_command": [
+          0.06362272273226231,
+          -0.09852785310094644,
+          -0.10577321537688217,
+          1.3022077693635727,
+          0.12316965772603267,
+          0.629865339190146,
+          0.049440389735299656
+        ],
+        "tcp": [
+          0.6155071820165567,
+          -0.015760738942238194,
+          0.5454080334816901
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e47af2ee4913fecc388759e88cd21950f3df175309740c58fdb83f525fa053f1",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210032,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210032,
+        "obstacles": true,
+        "start": [
+          0.09736164953173512,
+          -0.17038769497947776,
+          0.046247633921350256,
+          0.8856886288198574,
+          -0.003423285733450826,
+          1.2112026441169903,
+          0.08573217739702943
+        ],
+        "goal": [
+          0.22483957849385272,
+          -0.25597906888222094,
+          0.634972950948637
+        ],
+        "goal_q": [
+          -0.286798131479906,
+          -0.6795643331736884,
+          -0.20899872237043907,
+          1.2920475887458347,
+          -0.37789353118636715,
+          1.5642643616618237,
+          0.08573217739702929
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.34766374875767836,
+              -0.14333036095855975,
+              0.5127885799907593
+            ],
+            "yaw": 0.5282457531997191
+          },
+          {
+            "position": [
+              0.3720529348099003,
+              -0.2074034421941742,
+              0.7172876736252445
+            ],
+            "yaw": 1.4961689253279626
+          },
+          {
+            "position": [
+              0.6370224846632178,
+              -0.1229319535306087,
+              0.4011978200876626
+            ],
+            "yaw": -0.20134807169063906
+          }
+        ],
+        "generation_attempt": 5,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 83,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 93,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00665653042268861,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 93,
+        "actual_command": [
+          -0.28723905734763866,
+          -0.6752345550320341,
+          -0.2054735607283005,
+          1.295249706799098,
+          -0.3825151189687663,
+          1.5694334325225505,
+          0.08573235025065752
+        ],
+        "tcp": [
+          0.22400552921039965,
+          -0.2553776111694823,
+          0.6283963250902855
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e177b4d83afe6ba38dd72a61b77dbe91ac2ba5dfe936757b33869fa2b32b0506",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210033,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210033,
+        "obstacles": true,
+        "start": [
+          0.09789648006583598,
+          -0.27971275986467165,
+          0.06413145890301111,
+          0.954495809945416,
+          0.05756637275628171,
+          1.0956886316164585,
+          0.08251187101363397
+        ],
+        "goal": [
+          0.250760925335324,
+          -0.23150431741767452,
+          0.24378311292546023
+        ],
+        "goal_q": [
+          -0.26603906933538696,
+          -0.13082890858472665,
+          -0.30539633037098574,
+          0.7338814064486842,
+          -0.3159814504990363,
+          1.1261253273016127,
+          0.08251187101363396
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3990390535319007,
+              -0.07001119071710984,
+              0.3311554949671227
+            ],
+            "yaw": 2.0799723202420086
+          },
+          {
+            "position": [
+              0.5137135901846694,
+              -0.37213898020629177,
+              0.4461542145324655
+            ],
+            "yaw": -2.7099782014493417
+          },
+          {
+            "position": [
+              0.39238654799479855,
+              0.32909824733845094,
+              0.484165426423421
+            ],
+            "yaw": 0.5377931825193949
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 7,
+        "command_steps": 107,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 118,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01105077546035444,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 118,
+        "actual_command": [
+          -0.26710292763755433,
+          -0.13186644093162816,
+          -0.30500374942898284,
+          0.732696465662473,
+          -0.3159447420794149,
+          1.1237294272769651,
+          0.08251185977939929
+        ],
+        "tcp": [
+          0.2428087109970233,
+          -0.22701611556231827,
+          0.23755912951461527
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ea93dbc1a60fc477ea705a92fc94b142cad19b1dc53f9abfd10c7857a87af8dd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210035,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210035,
+        "obstacles": true,
+        "start": [
+          -0.03194694240221396,
+          -0.2685908592243184,
+          -0.040446252304914415,
+          0.9719414590177923,
+          0.03116360660705253,
+          1.2513944344338521,
+          -0.06077523581666473
+        ],
+        "goal": [
+          0.2676610695374834,
+          -0.32695318084445035,
+          0.6319389783305277
+        ],
+        "goal_q": [
+          -0.32787470692204446,
+          -0.5492898370096461,
+          -0.3326917138328197,
+          1.318009503622992,
+          -0.28619645293354357,
+          1.3199275810554736,
+          -0.060775235816664754
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3787859768823972,
+              -0.20856250136587187,
+              0.5174273736151072
+            ],
+            "yaw": -0.44443744524260653
+          },
+          {
+            "position": [
+              0.6404238113560814,
+              0.013571061748432811,
+              0.20687877005794986
+            ],
+            "yaw": 2.130811209331598
+          },
+          {
+            "position": [
+              0.4663687161749209,
+              0.18988061821640212,
+              0.5870365580425402
+            ],
+            "yaw": 2.2932376722176473
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 55,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 66,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.008386155112051909,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 66,
+        "actual_command": [
+          -0.328291665745045,
+          -0.5504388955465517,
+          -0.33126711667795194,
+          1.3170117122228584,
+          -0.28766974652515565,
+          1.3197737787593642,
+          -0.06077504661757901
+        ],
+        "tcp": [
+          0.2665118382099861,
+          -0.3243306924331366,
+          0.6240567565972968
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "f63c7033df589f719b4d2efc48d2bf548ffe5441e9339ccee7fd62179a6e160d",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210036,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210036,
+        "obstacles": true,
+        "start": [
+          0.04941745829010419,
+          -0.19875030574362101,
+          -0.06591736018579772,
+          0.9012403724475516,
+          -0.06717994384504707,
+          1.208211802736604,
+          0.03499055116831476
+        ],
+        "goal": [
+          0.4975139509815062,
+          -0.16453815237027974,
+          0.7017756432241692
+        ],
+        "goal_q": [
+          -0.05923927390446177,
+          -0.35334163347930037,
+          -0.15737916592366918,
+          1.4175113151675205,
+          -0.2457423315293439,
+          0.9298669900627343,
+          0.034990551168314774
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.47876666504861765,
+              -0.10938920127536463,
+              0.5327775008384308
+            ],
+            "yaw": 2.2975316433445805
+          },
+          {
+            "position": [
+              0.34649455662839324,
+              0.3128526250721593,
+              0.4808205097253069
+            ],
+            "yaw": 0.5931710912533839
+          },
+          {
+            "position": [
+              0.6125127038155295,
+              -0.37075527195298413,
+              0.4682164185680127
+            ],
+            "yaw": -1.7312030164081205
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 53,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 64,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013427947471032034,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 64,
+        "actual_command": [
+          -0.058707653040851876,
+          -0.3538277267648504,
+          -0.1543362884390891,
+          1.4184384565923498,
+          -0.256032013975829,
+          0.9345613200335523,
+          0.03499056236696746
+        ],
+        "tcp": [
+          0.4979728691813809,
+          -0.16365508656471994,
+          0.6883846252586197
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ae1ee6554f52a1c93d9bd71f99a259f7fea39d62136a0f622f4e81a57c95dcef",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    }
+  ],
+  "attempts": [
+    {
+      "seed": 1210000,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210000,
+        "obstacles": true,
+        "start": [
+          0.08483260585972016,
+          -0.2541221169369605,
+          -0.07635068138538424,
+          0.9863831162795544,
+          0.038107374347039036,
+          1.1248396819939455,
+          -0.09771608026926777
+        ],
+        "goal": [
+          0.20432626499185294,
+          -0.3029410999847637,
+          0.29951928561184016
+        ],
+        "goal_q": [
+          -0.3143866643975082,
+          -0.24474553076698072,
+          -0.48189109926748447,
+          0.8089318285612132,
+          -0.36593040999912274,
+          1.1956591735767759,
+          -0.09771608026926774
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.37500975965206257,
+              -0.13127901940053277,
+              0.3502927353001104
+            ],
+            "yaw": 2.0026288499162206
+          },
+          {
+            "position": [
+              0.3183078593353117,
+              0.13624152244903565,
+              0.37133818239494787
+            ],
+            "yaw": 0.7298111315105471
+          },
+          {
+            "position": [
+              0.5121866149065247,
+              0.1547332601563366,
+              0.5870651835027563
+            ],
+            "yaw": -1.2762461744059934
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 87,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009479023925211574,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 87,
+        "actual_command": [
+          -0.3144555852486751,
+          -0.2460010290070676,
+          -0.482261061079503,
+          0.8079122271428943,
+          -0.36599294309576463,
+          1.1944945222589132,
+          -0.09771607676960875
+        ],
+        "tcp": [
+          0.19961263068887755,
+          -0.29864059952796895,
+          0.29250934680656837
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "5852a89d29ee097c6a7a92955aed82d86dde5eec93c2bcd03a7d118c1f14c178",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210001,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210001,
+        "obstacles": true,
+        "start": [
+          -0.058884205871223366,
+          -0.21112122871437738,
+          -0.043673745043996307,
+          0.9947073798289161,
+          -0.046155813052099974,
+          1.167247005453027,
+          0.004254452328396982
+        ],
+        "goal": [
+          0.26263274270235726,
+          0.37081267842804483,
+          0.5417661424766844
+        ],
+        "goal_q": [
+          0.34171677244529575,
+          -0.43741409845693074,
+          0.39617040033630624,
+          1.19418581549664,
+          0.3843247615219032,
+          1.2318865892709212,
+          0.004254452328397058
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.405606220787189,
+              0.14706821721367225,
+              0.44151221475630215
+            ],
+            "yaw": -2.3102816051968267
+          },
+          {
+            "position": [
+              0.5112980785898393,
+              0.3281253152205543,
+              0.5513471170422568
+            ],
+            "yaw": 2.6519863465560753
+          },
+          {
+            "position": [
+              0.31655584623614796,
+              0.32604902737103847,
+              0.4068401411343041
+            ],
+            "yaw": -2.225210487679014
+          }
+        ],
+        "generation_attempt": 24,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 49,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 60,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010387654703881538,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 60,
+        "actual_command": [
+          0.3399488808882764,
+          -0.43768732192240445,
+          0.3956879643145901,
+          1.19388862965415,
+          0.38821752160369905,
+          1.233118290763186,
+          0.004254303809617249
+        ],
+        "tcp": [
+          0.26156624410079066,
+          0.36859211608643294,
+          0.5316748068927816
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "b67d38fca2568d785b573bf70e0c11caa74c63fb8b83123c78404f9482f5ad52",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210002,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210002,
+        "obstacles": true,
+        "start": [
+          -0.0045293189756627356,
+          -0.24590713891903246,
+          0.008251233515071427,
+          0.8334373197018377,
+          -0.04319618906461813,
+          1.2518624813157992,
+          -0.054742856073342554
+        ],
+        "goal": [
+          0.5901095154308343,
+          0.12091245146676846,
+          0.46763681440662336
+        ],
+        "goal_q": [
+          0.08377927456510215,
+          -0.0015999383037674716,
+          0.10613307013223397,
+          1.2997139764905878,
+          0.0538664035370518,
+          0.7835118317454275,
+          -0.05474285607334256
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5004609052772846,
+              0.055509464426563085,
+              0.3808423673337565
+            ],
+            "yaw": 2.6897003625422435
+          },
+          {
+            "position": [
+              0.6006937332782796,
+              -0.33992973785014363,
+              0.35788075641568506
+            ],
+            "yaw": 2.4028251884591594
+          },
+          {
+            "position": [
+              0.5783137704132064,
+              -0.09316195741935418,
+              0.5387934726291663
+            ],
+            "yaw": 0.6524013436774254
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01800712801794165,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.023998970215000453,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          0.08243151115287681,
+          -0.004188934234377939,
+          0.10651739802851123,
+          1.294534428038447,
+          0.05864632891998062,
+          0.777146134108475,
+          -0.05474266125323529
+        ],
+        "tcp": [
+          0.5862827884061327,
+          0.12018825933859524,
+          0.4500559052863745
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d9168bff645694fab33c5e8be08b2d536b3725219470f61bd3d15aea63c870bb",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210003,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210003,
+        "obstacles": true,
+        "start": [
+          0.02873265715145279,
+          -0.2819403626501064,
+          -0.017414479263328814,
+          0.892929603783157,
+          0.07951311788516335,
+          1.1284291045152999,
+          -0.022213194868673833
+        ],
+        "goal": [
+          0.19448545395791567,
+          -0.3805287313230035,
+          0.18615317192488395
+        ],
+        "goal_q": [
+          -0.44719790740448834,
+          0.1727338561141697,
+          -0.48816048740350115,
+          0.8344226189342145,
+          -0.3957612393101873,
+          0.815849437803633,
+          -0.022213194868673493
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3593378388295251,
+              -0.20771439783144952,
+              0.2527040204542721
+            ],
+            "yaw": -2.2871428343776774
+          },
+          {
+            "position": [
+              0.508813285896976,
+              -0.20179641819757052,
+              0.47069519504879953
+            ],
+            "yaw": 2.8087612018810875
+          },
+          {
+            "position": [
+              0.5718219766075506,
+              -0.007807329254447715,
+              0.5004500727114074
+            ],
+            "yaw": -0.5039558477183204
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 79,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 90,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01221520122098508,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 90,
+        "actual_command": [
+          -0.4482701695067021,
+          0.17318977605625763,
+          -0.4888514953223144,
+          0.8347173302056264,
+          -0.3914453867889972,
+          0.8136762368568704,
+          -0.022212968376874784
+        ],
+        "tcp": [
+          0.18783902936857805,
+          -0.37366855932516113,
+          0.1785390914677688
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "a50fec09e26be7c40dcf425f3e156d6587ce2d05e4413d56ed765e76f8beda53",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210004,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210004,
+        "obstacles": true,
+        "start": [
+          0.098473518730359,
+          -0.17192342315750855,
+          0.09942069189455519,
+          0.9002842591512279,
+          -0.05404207752016095,
+          1.1607436459072735,
+          -0.017984468188596933
+        ],
+        "goal": [
+          0.5000122872078478,
+          -0.20063750732729724,
+          0.606288176295178
+        ],
+        "goal_q": [
+          -0.12557095555854253,
+          -0.2757307573561532,
+          -0.13852300268206535,
+          1.3280658794060545,
+          -0.3265438882985404,
+          0.9660286894469181,
+          -0.017984468188596905
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4901293537529191,
+              -0.06581708637309915,
+              0.4633041036216877
+            ],
+            "yaw": -0.5969507251778876
+          },
+          {
+            "position": [
+              0.2819744192279453,
+              0.37034344808953124,
+              0.5345679992371681
+            ],
+            "yaw": -0.21583785008400236
+          },
+          {
+            "position": [
+              0.3424728408176685,
+              -0.34773813234499723,
+              0.24134257553608618
+            ],
+            "yaw": 1.322243565518061
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 94,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 105,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.014595535473312302,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 105,
+        "actual_command": [
+          -0.12653967437557698,
+          -0.2723001683423605,
+          -0.13831922904644334,
+          1.324916198501435,
+          -0.33249349151430774,
+          0.9535975711645674,
+          -0.017984509618341582
+        ],
+        "tcp": [
+          0.49987198869602173,
+          -0.20037325280425608,
+          0.5916957076340038
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "507b94b570318d2875af3d2ced8ebfda5ecdc59e99e20630f65c94d633fd2234",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210005,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210005,
+        "obstacles": true,
+        "start": [
+          -0.08340313138077747,
+          -0.16893634944257213,
+          0.08895281881726427,
+          0.9792299553843782,
+          -0.00035004555700424156,
+          1.1229664530252679,
+          -0.03870563312710773
+        ],
+        "goal": [
+          0.25578466083334966,
+          -0.24593828967264464,
+          0.6075922946546544
+        ],
+        "goal_q": [
+          -0.38889441622191473,
+          -0.6352003136455242,
+          -0.1543015218121319,
+          1.233800230333427,
+          -0.2632927464852873,
+          1.483408770190938,
+          -0.03870563312710779
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.38214819955881896,
+              -0.16755978030901444,
+              0.5114174137783253
+            ],
+            "yaw": 2.992818385901381
+          },
+          {
+            "position": [
+              0.5271973470628055,
+              0.15836905336255214,
+              0.336837719689818
+            ],
+            "yaw": -1.3357286190281155
+          },
+          {
+            "position": [
+              0.6085023317043389,
+              -0.32366225800346804,
+              0.5333860379086003
+            ],
+            "yaw": 1.6620848328624271
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.007696209960075681,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.3896593299868063,
+          -0.6305344880927958,
+          -0.15125963758725905,
+          1.2382906749080322,
+          -0.26660316787497773,
+          1.4889731993059212,
+          -0.03870568862640099
+        ],
+        "tcp": [
+          0.255341341434582,
+          -0.24523894011019956,
+          0.5999407571719159
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "b993a02ea017a791cd67986d2a7e5e2ac4066441c7134f64181767a8768aef1f",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210006,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210006,
+        "obstacles": true,
+        "start": [
+          -0.059640521765143874,
+          -0.1919951380557397,
+          -0.06436933963356431,
+          0.9401283711613821,
+          0.09943409017018465,
+          1.088694306686234,
+          -0.040134595267734885
+        ],
+        "goal": [
+          0.23916522280201868,
+          -0.2588453217946931,
+          0.5187437473011605
+        ],
+        "goal_q": [
+          -0.37477161468546394,
+          -0.6160363906216357,
+          -0.3167542227720006,
+          1.0813338437663556,
+          -0.16194692603389507,
+          1.4595981588563172,
+          -0.0401345952677348
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3425107886884746,
+              -0.19207741199956888,
+              0.45103921411430486
+            ],
+            "yaw": -1.1058157077155695
+          },
+          {
+            "position": [
+              0.305565634244204,
+              0.2115101059175285,
+              0.523256380548792
+            ],
+            "yaw": 0.4576992823126176
+          },
+          {
+            "position": [
+              0.5816738616581346,
+              0.05573077919813002,
+              0.5529764559343412
+            ],
+            "yaw": -1.2798953264746236
+          }
+        ],
+        "generation_attempt": 14,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 86,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00922748498514982,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.035473708324507976,
+        "success": true,
+        "step": 86,
+        "actual_command": [
+          -0.37465657276701425,
+          -0.6122445397318229,
+          -0.3148319149349277,
+          1.0848456294162314,
+          -0.16445205020232095,
+          1.4646145593995579,
+          -0.040134285909178516
+        ],
+        "tcp": [
+          0.2353846220032506,
+          -0.25612793896897357,
+          0.5107769808724264
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e57ab5018d982d20fea636535de6b4a5e96485fe04f6597ecfe6458dedb6deb4",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210007,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210007,
+        "obstacles": true,
+        "start": [
+          0.05860089459850232,
+          -0.28327823234966404,
+          0.03256797992869637,
+          0.841022521213166,
+          0.0531880374995303,
+          1.1416469993765712,
+          0.08143980422564681
+        ],
+        "goal": [
+          0.26145713735340864,
+          -0.31298978384727794,
+          0.3518016443794277
+        ],
+        "goal_q": [
+          -0.3433067696489414,
+          -0.3052345515208137,
+          -0.378846550354748,
+          0.867801604809854,
+          -0.3505654861685043,
+          1.1222300736466007,
+          0.08143980422564691
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3640411973630084,
+              -0.126613140504982,
+              0.33418024462294416
+            ],
+            "yaw": -0.5719332903917582
+          },
+          {
+            "position": [
+              0.35078354809656354,
+              0.33405211645142985,
+              0.6537282115563523
+            ],
+            "yaw": -1.8549370296779073
+          },
+          {
+            "position": [
+              0.48520247317482534,
+              -0.37334651523211176,
+              0.3480681012862212
+            ],
+            "yaw": -2.081826869671789
+          }
+        ],
+        "generation_attempt": 5,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 80,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 91,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010586296769623771,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 91,
+        "actual_command": [
+          -0.3430577400776069,
+          -0.3049113769679397,
+          -0.3787862432844053,
+          0.8681059711003772,
+          -0.35095095745214555,
+          1.122695112604624,
+          0.08143998802776165
+        ],
+        "tcp": [
+          0.2568662058128594,
+          -0.309182014681114,
+          0.34305556406526705
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "061e159344f098d7646dfd7a08a65672a74ac68c901e7fcbbdffacf16a98d532",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210008,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210008,
+        "obstacles": true,
+        "start": [
+          -0.019889371884582244,
+          -0.2942870315732845,
+          -0.09668360064028847,
+          0.8686543065190552,
+          -0.09629315340380229,
+          1.2348022108427856,
+          0.026667309838453307
+        ],
+        "goal": [
+          0.5157760731370752,
+          0.3479609291824989,
+          0.5805435308473315
+        ],
+        "goal_q": [
+          0.2948077393590508,
+          -0.03708085209311937,
+          0.24152897606318086,
+          1.4606782681098769,
+          0.24559985752026345,
+          0.7975242917351203,
+          0.026667309838453303
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5250355037197745,
+              0.17842444002126734,
+              0.46989207452682785
+            ],
+            "yaw": -2.4458805894869684
+          },
+          {
+            "position": [
+              0.17167974345107415,
+              -0.31912152352827516,
+              0.6143145690208069
+            ],
+            "yaw": -1.8365998218314585
+          },
+          {
+            "position": [
+              0.5408662596222827,
+              0.049540459375098156,
+              0.3033619560416201
+            ],
+            "yaw": -1.0152455335151456
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 78,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 89,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.017816258040859047,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 89,
+        "actual_command": [
+          0.2926549280787467,
+          -0.03775169708892562,
+          0.2420459629386273,
+          1.4591890706388355,
+          0.2532620477148911,
+          0.7966167878437896,
+          0.026667229328756807
+        ],
+        "tcp": [
+          0.5154042078703005,
+          0.34715735260385,
+          0.5627492893213746
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "759df1a2b39b61e676cfb9e5b342fa069bc2eee229e3a4846075bbcba0dd7745",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210009,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210009,
+        "obstacles": true,
+        "start": [
+          0.05365758462953704,
+          -0.28382115463607205,
+          -0.01987931766263233,
+          0.8903781246607206,
+          0.06761969723502578,
+          1.2529358630480396,
+          -0.042742837796015176
+        ],
+        "goal": [
+          0.4834618553002848,
+          -0.26487827588001656,
+          0.645587784626073
+        ],
+        "goal_q": [
+          -0.15140864670992663,
+          -0.2608842320765902,
+          -0.26193614088073497,
+          1.4152303030340416,
+          -0.2076302026841858,
+          0.9350277536483443,
+          -0.04274283779601518
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.46599328669014356,
+              -0.13372679849981192,
+              0.4877638055533796
+            ],
+            "yaw": 1.5257308967627656
+          },
+          {
+            "position": [
+              0.3165178580165665,
+              -0.3795089884701829,
+              0.7135337789156364
+            ],
+            "yaw": -1.666742813815643
+          },
+          {
+            "position": [
+              0.15947297551566722,
+              -0.32488711460685604,
+              0.47397537257325717
+            ],
+            "yaw": -0.4349938625003196
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 62,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 73,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013840448289403161,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.037697878063425054,
+        "success": true,
+        "step": 73,
+        "actual_command": [
+          -0.14573340830837034,
+          -0.26197597839798215,
+          -0.26260294333495293,
+          1.416497825189501,
+          -0.22081543473002035,
+          0.9406645087604159,
+          -0.04274244152132535
+        ],
+        "tcp": [
+          0.48256909932328484,
+          -0.26299579809463547,
+          0.6319050483133057
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "0c7cbbaefd05cd2e2b3c8527cf2ee942a882a0f86dedaa7792d8ce8885c00aa9",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210010,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210010,
+        "obstacles": true,
+        "start": [
+          -0.09694083415931198,
+          -0.20909496575003567,
+          0.0931847656790219,
+          0.8757890908542799,
+          0.06683391510558709,
+          1.105491794468552,
+          0.022248318475814072
+        ],
+        "goal": [
+          0.5846796087840825,
+          -0.020856372304170333,
+          0.7335582493998267
+        ],
+        "goal_q": [
+          -0.11890949771769324,
+          -0.22821719712949887,
+          0.05965628598712369,
+          1.4726443353760825,
+          0.09413390378659085,
+          0.6666247603285255,
+          0.02224831847581405
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.542301388195308,
+              4.685217343085475e-05,
+              0.5505597581933097
+            ],
+            "yaw": -1.6935742549795372
+          },
+          {
+            "position": [
+              0.1615193533553765,
+              0.144410237977868,
+              0.408789446616963
+            ],
+            "yaw": -1.519598839469051
+          },
+          {
+            "position": [
+              0.2758763315468178,
+              -0.08626548942185935,
+              0.38095640681026033
+            ],
+            "yaw": -2.861261391004396
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 62,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 73,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.016687291437478578,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 73,
+        "actual_command": [
+          -0.11850342186826633,
+          -0.22656925267476755,
+          0.05850550382612876,
+          1.4771637696404005,
+          0.09740440518760167,
+          0.6735239173220006,
+          0.022248519730067806
+        ],
+        "tcp": [
+          0.5880429905000639,
+          -0.020648010270875126,
+          0.7172147508693704
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "acdbaf581dc529e79cbb652912d74c8ac1bc8ed3dd62eef790d403544ba3ea1e",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210011,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210011,
+        "obstacles": true,
+        "start": [
+          0.07154870556567192,
+          -0.18340984959733175,
+          -0.012199177479369341,
+          0.8661628317246126,
+          -0.0008282009995361356,
+          1.1752622297174893,
+          -0.059917606754537084
+        ],
+        "goal": [
+          0.6218601981827041,
+          -0.07660095078277943,
+          0.3405141642579779
+        ],
+        "goal_q": [
+          -0.01184698744135119,
+          0.24408128385976519,
+          -0.0963997623182372,
+          1.3200270052269185,
+          -0.08124453212560254,
+          0.7152121228158138,
+          -0.05991760675453704
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5010532192232692,
+              -0.028316079124198798,
+              0.3189389657680738
+            ],
+            "yaw": -1.433123241902061
+          },
+          {
+            "position": [
+              0.23435692012075068,
+              0.34505764958575247,
+              0.6757488850087495
+            ],
+            "yaw": -0.14748228842733635
+          },
+          {
+            "position": [
+              0.22990509121683442,
+              -0.14052745837433045,
+              0.2604507199118442
+            ],
+            "yaw": 2.318751922473866
+          }
+        ],
+        "generation_attempt": 16,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.02014937050547305,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.02143205905566366,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.011694628545450308,
+          0.2428149348045591,
+          -0.09599425962395557,
+          1.3174286395940982,
+          -0.08460412345208401,
+          0.7121439777790923,
+          -0.05991735103732374
+        ],
+        "tcp": [
+          0.6148303662344045,
+          -0.07646570798341702,
+          0.3216313598070836
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d20aa4b6359e8e76f4f60357d8f1f0e5885494c19a014cedce65cd951cd6d239",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210012,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210012,
+        "obstacles": true,
+        "start": [
+          0.07104195718498793,
+          -0.15406320357950354,
+          0.03964332128770526,
+          0.9464148073750125,
+          -0.07560962393864645,
+          1.1978341454793187,
+          -0.016802675743988665
+        ],
+        "goal": [
+          0.5855298927648085,
+          0.16527982421792667,
+          0.6469975960981382
+        ],
+        "goal_q": [
+          0.15282269214635263,
+          -0.13413623220178228,
+          0.12558650059999915,
+          1.448760103287671,
+          -0.04682425167830093,
+          0.7261239252085144,
+          -0.016802675743988634
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5427718303962815,
+              0.1080598525477687,
+              0.47071651147554533
+            ],
+            "yaw": 2.993435776360241
+          },
+          {
+            "position": [
+              0.5008009790963895,
+              0.32153855712619317,
+              0.31964068206472335
+            ],
+            "yaw": 3.1250907092711273
+          },
+          {
+            "position": [
+              0.31100000231978087,
+              0.36624527350567404,
+              0.4973065149016426
+            ],
+            "yaw": -1.2729918448135011
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 69,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 80,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01785685638156768,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 80,
+        "actual_command": [
+          0.15272520964892355,
+          -0.13350946923015417,
+          0.1257039276026395,
+          1.4528618899513293,
+          -0.04631651404160328,
+          0.7340931858674197,
+          -0.01680273832447829
+        ],
+        "tcp": [
+          0.58603932725954,
+          0.1643873897733403,
+          0.6291703316672271
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "dc72a631854eeb7f84752fcbc68fd8b4a8e825fd12121e5cd80e3e030c7dae79",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210013,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210013,
+        "obstacles": true,
+        "start": [
+          -0.028435387715332675,
+          -0.20377281214688442,
+          -0.08285239976525244,
+          0.8998099045932962,
+          -0.09457163831450797,
+          1.153479256470977,
+          0.024457969007467148
+        ],
+        "goal": [
+          0.33176461785110306,
+          0.2186878306596085,
+          0.6092266108877823
+        ],
+        "goal_q": [
+          0.25866270050909984,
+          -0.5694774292107319,
+          0.18032329633893457,
+          1.240143062291308,
+          0.18992611236722412,
+          1.3375739483325466,
+          0.02445796900746717
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40096972441604656,
+              0.1065714194926677,
+              0.4933143208346554
+            ],
+            "yaw": 1.2031705590697648
+          },
+          {
+            "position": [
+              0.44412669367821156,
+              0.31127618897514353,
+              0.5563122095132169
+            ],
+            "yaw": 1.3658533663097447
+          },
+          {
+            "position": [
+              0.18325489959444083,
+              -0.23360494120515823,
+              0.7114134788368001
+            ],
+            "yaw": 2.3264911477313914
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 59,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 70,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009048979759837008,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 70,
+        "actual_command": [
+          0.25947784695077597,
+          -0.5666789150882177,
+          0.1786629520684278,
+          1.2434183266523864,
+          0.19125975290353403,
+          1.3414941365024697,
+          0.024457829925318184
+        ],
+        "tcp": [
+          0.33159744738694985,
+          0.2179086897254281,
+          0.6002127866086797
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "f50014c7358becbbf1da4ee23c6db08b2caff13dc517ed626092238a7aab77dd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210014,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210014,
+        "obstacles": true,
+        "start": [
+          -0.02761480268073127,
+          -0.24555135917442011,
+          -0.03275671284456559,
+          0.8614724363820171,
+          -0.07297569083086425,
+          1.1454847216475952,
+          -0.050473817679809296
+        ],
+        "goal": [
+          0.4594937917129508,
+          0.289759528680252,
+          0.6401436908821483
+        ],
+        "goal_q": [
+          0.22711481655176322,
+          -0.30357593498401725,
+          0.24743435595233948,
+          1.3467208673027808,
+          0.21855187436568818,
+          0.8900691235634444,
+          -0.050473817679809276
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4808658599228205,
+              0.14794150490843305,
+              0.5068182713043808
+            ],
+            "yaw": 2.85251640012906
+          },
+          {
+            "position": [
+              0.5526510132224355,
+              -0.2613351814713356,
+              0.4717019338312152
+            ],
+            "yaw": 2.2198191546661574
+          },
+          {
+            "position": [
+              0.5454020652310817,
+              0.052242253169060116,
+              0.220854672517878
+            ],
+            "yaw": -0.3067721887054695
+          }
+        ],
+        "generation_attempt": 8,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 3,
+        "command_steps": 76,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 87,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013794760039891541,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 87,
+        "actual_command": [
+          0.22817578805946587,
+          -0.3062546296386164,
+          0.24621380955734173,
+          1.3419824966638472,
+          0.22057846971339143,
+          0.884991593551719,
+          -0.05047391255639974
+        ],
+        "tcp": [
+          0.4602181581434096,
+          0.2891568380337381,
+          0.6263811525328024
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "0a19121faf1b3b2e558e7858a9d76e9bf8b3f6836e79c77be5a116226474fa91",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210015,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210015,
+        "obstacles": true,
+        "start": [
+          -0.006579726654778975,
+          -0.15086837556182925,
+          0.015070579326196931,
+          0.8931298903996703,
+          -0.004804100300370526,
+          1.0585314068815497,
+          0.05250600997978547
+        ],
+        "goal": [
+          0.2747767956540394,
+          0.31126201765179573,
+          0.5034591214072074
+        ],
+        "goal_q": [
+          0.3333485008620179,
+          -0.49790710441769254,
+          0.3247044600910069,
+          1.0791325171192998,
+          0.31633453264481814,
+          1.2788999761769269,
+          0.05250600997978553
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.38206168380505967,
+              0.17281249356169953,
+              0.40722136383083857
+            ],
+            "yaw": 1.5354330206920404
+          },
+          {
+            "position": [
+              0.26221186008711517,
+              -0.24919480493277016,
+              0.6312826962434661
+            ],
+            "yaw": -0.9554512093819785
+          },
+          {
+            "position": [
+              0.49640722971965745,
+              -0.11367659911662481,
+              0.21300001250728656
+            ],
+            "yaw": 1.9317247124542822
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 57,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 68,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009392765367674695,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 68,
+        "actual_command": [
+          0.3341551858353034,
+          -0.49571130895005266,
+          0.32196247683256396,
+          1.0825470100706895,
+          0.3179178312883135,
+          1.2845630789185547,
+          0.052506031715977314
+        ],
+        "tcp": [
+          0.27207463302705914,
+          0.3072989194042782,
+          0.49538346597436084
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "69cb3d247c75cb2e1847b4a93e035a0b6d886978085360dc81e20e071cd29276",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210016,
+      "split": "obstacle_val",
+      "accepted": false,
+      "reason": "teacher_or_layout_rejected",
+      "error": "AssertionError()",
+      "steps": 0
+    },
+    {
+      "seed": 1210017,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210017,
+        "obstacles": true,
+        "start": [
+          -0.09123520537660364,
+          -0.33365583439975943,
+          -0.029133098728517923,
+          0.8308798873224793,
+          -0.03498100168734586,
+          1.0971668621379351,
+          0.06284380135922771
+        ],
+        "goal": [
+          0.1650887456725244,
+          0.37274279903771623,
+          0.3630829209618527
+        ],
+        "goal_q": [
+          0.42573322424328475,
+          -0.3849903778941214,
+          0.512518879440434,
+          0.8449982605035605,
+          0.5005974543062712,
+          1.144440227609595,
+          0.06284380135922775
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3377922345596913,
+              0.1842800212890647,
+              0.3701435876289456
+            ],
+            "yaw": -2.255115996113246
+          },
+          {
+            "position": [
+              0.20399151903615623,
+              -0.3125034357250651,
+              0.4245301234793173
+            ],
+            "yaw": -0.07548517582896785
+          },
+          {
+            "position": [
+              0.5340987488535386,
+              -0.06279536733452334,
+              0.6168054731942535
+            ],
+            "yaw": -0.9801713697998422
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 77,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.009996177959857548,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 77,
+        "actual_command": [
+          0.4253859011302777,
+          -0.38199728054334353,
+          0.5117783279648482,
+          0.8475120170957884,
+          0.5003268938286365,
+          1.147472290125759,
+          0.06284365724084567
+        ],
+        "tcp": [
+          0.16174617990591272,
+          0.368449743954087,
+          0.35469718867719546
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "5287d09b49f0d4b8d95cc062f03569f8bee0468b3be94d5e2309b586f6007310",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210018,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210018,
+        "obstacles": true,
+        "start": [
+          -0.02696318287724797,
+          -0.3006378227606219,
+          -0.09655323781586143,
+          0.8323033422408797,
+          -0.03652012482907932,
+          1.137463463063348,
+          -0.0054466395899236825
+        ],
+        "goal": [
+          0.2840378658523178,
+          0.21614269984950762,
+          0.5603118750461741
+        ],
+        "goal_q": [
+          0.2772182102869058,
+          -0.6668111631695895,
+          0.17618407436210104,
+          1.0909054402223026,
+          0.2532621163633199,
+          1.4057818823707862,
+          -0.0054466395899236695
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.36092368123564117,
+              0.13177405739227308,
+              0.47573501724769884
+            ],
+            "yaw": 0.2520733031654161
+          },
+          {
+            "position": [
+              0.5380957717398854,
+              0.06218276049572763,
+              0.6839230138437509
+            ],
+            "yaw": 0.37525686191011154
+          },
+          {
+            "position": [
+              0.46558104929979616,
+              -0.0907874668431421,
+              0.20490423690558976
+            ],
+            "yaw": 1.7600442681333064
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 68,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00821941414537017,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.0,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          0.27810206752006084,
+          -0.664888020603495,
+          0.17406915479479368,
+          1.0933829193497844,
+          0.2546026388173825,
+          1.4097906750908007,
+          -0.0054466194387017275
+        ],
+        "tcp": [
+          0.28182708021598646,
+          0.2144183712815913,
+          0.5525854342903558
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "625219a20af729858df4a8addcdaba29c61d64f2790688c0f5af05e7bf91ad9c",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210019,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210019,
+        "obstacles": true,
+        "start": [
+          -0.0867949115123286,
+          -0.33490190942831904,
+          -0.03713852790521975,
+          0.99615606408045,
+          -0.006555439845472494,
+          1.1440526688959072,
+          -0.029620364395309823
+        ],
+        "goal": [
+          0.36843691095996567,
+          0.2793897603176395,
+          0.31054116001618276
+        ],
+        "goal_q": [
+          0.23975013369770556,
+          -0.06198332116253947,
+          0.2953592578857037,
+          0.9647533408525625,
+          0.2992869866088426,
+          0.9853622770874916,
+          -0.029620364395309903
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.4332846659752308,
+              0.09589434245072567,
+              0.3706921371727375
+            ],
+            "yaw": 1.823138979216579
+          },
+          {
+            "position": [
+              0.2538608600077492,
+              -0.18487487211234527,
+              0.5407592600574719
+            ],
+            "yaw": 0.7213260370673789
+          },
+          {
+            "position": [
+              0.5376622686106031,
+              0.25010651525625505,
+              0.2834308398724975
+            ],
+            "yaw": -0.10599622923052765
+          }
+        ],
+        "generation_attempt": 10,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 92,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 103,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.012737369365204294,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.03698204628391878,
+        "success": true,
+        "step": 103,
+        "actual_command": [
+          0.23993288118293304,
+          -0.05952801438212116,
+          0.2943386366743947,
+          0.9678515599986757,
+          0.2996841218391422,
+          0.9890466660252177,
+          -0.029620617124842825
+        ],
+        "tcp": [
+          0.36189430888718216,
+          0.2757139219257548,
+          0.300249262786828
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "afecdcb54461d0fa9559668674750adf77595a938a6f8c23dbe212ecfcd7c320",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210020,
+      "split": "obstacle_val",
+      "accepted": false,
+      "reason": "teacher_or_layout_rejected",
+      "error": "AssertionError()",
+      "steps": 0
+    },
+    {
+      "seed": 1210021,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210021,
+        "obstacles": true,
+        "start": [
+          0.07013110699123273,
+          -0.20206797495817982,
+          0.07314502088030933,
+          0.8993394311659222,
+          -0.05492222280479695,
+          1.1623382885520446,
+          -0.06516087775409292
+        ],
+        "goal": [
+          0.3140401030168163,
+          -0.3305307424823978,
+          0.28403168268526346
+        ],
+        "goal_q": [
+          -0.32241570257359053,
+          -0.012355526128721407,
+          -0.3205014088485806,
+          0.9342861063237696,
+          -0.4382790873324983,
+          0.9866430022866174,
+          -0.06516087775409285
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40796138250248887,
+              -0.11260248119153654,
+              0.31703321248995603
+            ],
+            "yaw": 0.04367872124999295
+          },
+          {
+            "position": [
+              0.3630910984673854,
+              0.37701148851164423,
+              0.677711596487446
+            ],
+            "yaw": -0.9364171238560064
+          },
+          {
+            "position": [
+              0.6035159260068927,
+              0.3456583173948006,
+              0.2157957920456314
+            ],
+            "yaw": 3.1306517661339575
+          }
+        ],
+        "generation_attempt": 3,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 77,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 88,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.012612530871438236,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 88,
+        "actual_command": [
+          -0.3222854905843063,
+          -0.011328365618355207,
+          -0.320258595337549,
+          0.9355025476619108,
+          -0.43817320430201345,
+          0.9881636802147092,
+          -0.06516094388307461
+        ],
+        "tcp": [
+          0.3063185501568725,
+          -0.32585778114667135,
+          0.27522163224449514
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "cebcec7905d679578d31902ea9aeb520c67b3f03b2abb3f850e97f574506255d",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210022,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210022,
+        "obstacles": true,
+        "start": [
+          0.05901985688643738,
+          -0.2646929609663293,
+          -0.030228108041550655,
+          0.8100494223255836,
+          -0.007873035800401926,
+          1.1443095542477881,
+          0.006317103403714969
+        ],
+        "goal": [
+          0.5999837055836007,
+          0.0769503209053935,
+          0.608232376570601
+        ],
+        "goal_q": [
+          0.10560038244831406,
+          -0.16182042556716592,
+          0.015965032955495704,
+          1.317408094993011,
+          0.03212234006791413,
+          0.6369666231453777,
+          0.006317103403714953
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.541845900053917,
+              0.06124905338127137,
+              0.4804026973067693
+            ],
+            "yaw": 0.9794535107286126
+          },
+          {
+            "position": [
+              0.1592286459996846,
+              -0.30556931849810426,
+              0.3124353482888876
+            ],
+            "yaw": 1.0273855465812982
+          },
+          {
+            "position": [
+              0.6374613450912184,
+              -0.15496902345962932,
+              0.4110666938509293
+            ],
+            "yaw": -2.443654431076414
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.016934252197844075,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          0.10574760529683441,
+          -0.16456243090287564,
+          0.015672493997622522,
+          1.3122345189015097,
+          0.0335382562937806,
+          0.6311609010805875,
+          0.006317238190128725
+        ],
+        "tcp": [
+          0.5996515527298408,
+          0.07745066988223359,
+          0.5913087769864906
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ec09afc0b006c869364dc53d9a8a953777005e2af77dd124908d026b8480ccfd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210023,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210023,
+        "obstacles": true,
+        "start": [
+          0.07190446165140796,
+          -0.3407395037587984,
+          0.04532106897787025,
+          0.9766728040619326,
+          -0.005237697828566937,
+          1.2523331090802925,
+          0.09615255041598383
+        ],
+        "goal": [
+          0.5931485644105055,
+          -0.09017495100589829,
+          0.5598181859489002
+        ],
+        "goal_q": [
+          -0.04163011651490439,
+          -0.08633786052833853,
+          -0.07383211628621705,
+          1.3912252126504074,
+          -0.13634242846339276,
+          0.834210241190588,
+          0.09615255041598388
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5017379324284796,
+              -0.01286502541761201,
+              0.4685785787522599
+            ],
+            "yaw": 1.3033369625363465
+          },
+          {
+            "position": [
+              0.3810372366846755,
+              -0.30916004989037504,
+              0.2630691818071567
+            ],
+            "yaw": 1.065440254819051
+          },
+          {
+            "position": [
+              0.6389579056962369,
+              0.34019061445752685,
+              0.563103317755111
+            ],
+            "yaw": -0.9721871841877254
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 87,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 98,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01632735986413835,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.03911842008556578,
+        "success": true,
+        "step": 98,
+        "actual_command": [
+          -0.04066540309832173,
+          -0.0903498043307623,
+          -0.07380738471015336,
+          1.385062470699559,
+          -0.141143367287919,
+          0.8285519930232114,
+          0.09615242478037064
+        ],
+        "tcp": [
+          0.5904764945837544,
+          -0.08909038040781148,
+          0.5437475160937943
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "08d7b3122ffc441162623ad3b183538a61d10f1a10907c8caf517a6fc7db3960",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210024,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210024,
+        "obstacles": true,
+        "start": [
+          -0.09667331570088694,
+          -0.1721031590902337,
+          -0.06973245434067826,
+          0.9244573154693673,
+          0.0795504386429968,
+          1.0654439360888026,
+          -0.07348157308130632
+        ],
+        "goal": [
+          0.2588859913812466,
+          -0.371344262931805,
+          0.6048835584614883
+        ],
+        "goal_q": [
+          -0.4302699727114599,
+          -0.5095356443520382,
+          -0.37095975633240563,
+          1.2450876938653797,
+          -0.23974095586509786,
+          1.1717086257350695,
+          -0.07348157308130629
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.365001175023787,
+              -0.2698516627437184,
+              0.4994409026817996
+            ],
+            "yaw": 1.1087667525061997
+          },
+          {
+            "position": [
+              0.6153919252471597,
+              0.1617979487668948,
+              0.2827224451580886
+            ],
+            "yaw": -2.9577125492001155
+          },
+          {
+            "position": [
+              0.28437660450517077,
+              0.16769718433132752,
+              0.346761672814271
+            ],
+            "yaw": -2.8910161448067138
+          }
+        ],
+        "generation_attempt": 12,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 74,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 85,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010250699307819513,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 85,
+        "actual_command": [
+          -0.4318592972197211,
+          -0.5072873897731276,
+          -0.36849656461904245,
+          1.2474491468729265,
+          -0.24154832151676842,
+          1.175020842407361,
+          -0.07348131773822791
+        ],
+        "tcp": [
+          0.2582204028574709,
+          -0.3705270612623216,
+          0.594687186084621
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e22963734d9f738dac1d62628b0ec0a657a165a06f9bb5b74d4ff53b3613d5a1",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210025,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210025,
+        "obstacles": true,
+        "start": [
+          0.05088826411077624,
+          -0.3452501153161599,
+          0.09645603323063742,
+          0.9305568410043282,
+          -0.010480252556337957,
+          1.2066624594370468,
+          -0.08232592549795999
+        ],
+        "goal": [
+          0.35114449728969055,
+          -0.28614268632939427,
+          0.546809057254906
+        ],
+        "goal_q": [
+          -0.2624181355806372,
+          -0.44661266569242114,
+          -0.2465438573240719,
+          1.154191542358274,
+          -0.3326898863863113,
+          1.172892193239822,
+          -0.08232592549795999
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.40098475659428595,
+              -0.1377345349318349,
+              0.4739764466294028
+            ],
+            "yaw": 3.1164232762591197
+          },
+          {
+            "position": [
+              0.30936618287024675,
+              -0.2783060086756646,
+              0.32299773686092975
+            ],
+            "yaw": -3.0018933196820736
+          },
+          {
+            "position": [
+              0.6227622677725126,
+              0.023844964277456804,
+              0.670186401799264
+            ],
+            "yaw": 1.5596127287851997
+          }
+        ],
+        "generation_attempt": 2,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010872268551329074,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.04478968734746672,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          -0.262725380248574,
+          -0.44413318616896436,
+          -0.24501984584396755,
+          1.1570874655733192,
+          -0.3341789548694987,
+          1.1767951660749316,
+          -0.08232615434141444
+        ],
+        "tcp": [
+          0.34922912175178744,
+          -0.2845499583402662,
+          0.5362260152747536
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "d7ed2cdff57b7c46ac99b9156d104dfdc0c15b7353972d0926a13599330c1593",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210026,
+      "split": "obstacle_val",
+      "accepted": false,
+      "reason": "teacher_or_layout_rejected",
+      "error": "AssertionError(('Reset collision', 1210026))",
+      "steps": 0
+    },
+    {
+      "seed": 1210027,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210027,
+        "obstacles": true,
+        "start": [
+          -0.0077092557673019285,
+          -0.29540846422893907,
+          -0.06553624678376624,
+          0.8594475217092937,
+          0.013119662142239294,
+          1.2554701442771776,
+          -0.06944457047811932
+        ],
+        "goal": [
+          0.24601055844737194,
+          -0.3743357927309743,
+          0.47441914931138474
+        ],
+        "goal_q": [
+          -0.35995191970704105,
+          -0.3768478374057366,
+          -0.4388876926911259,
+          1.1142503358433598,
+          -0.3635469447776529,
+          1.232891686252772,
+          -0.06944457047811929
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3440718500023915,
+              -0.21491436525131838,
+              0.4036859969167025
+            ],
+            "yaw": -2.567589512510514
+          },
+          {
+            "position": [
+              0.6398159055188157,
+              0.10017370331468228,
+              0.6891057620777599
+            ],
+            "yaw": -1.2988097176131785
+          },
+          {
+            "position": [
+              0.47999606618961344,
+              0.12274148285050002,
+              0.31059906260973685
+            ],
+            "yaw": -2.7595975184071175
+          }
+        ],
+        "generation_attempt": 1,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 90,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 101,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.010785792601909351,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 101,
+        "actual_command": [
+          -0.35923550169576346,
+          -0.3738533168126962,
+          -0.4388532243530313,
+          1.1175669164160156,
+          -0.3635089705640231,
+          1.2368682258870243,
+          -0.06944425384762076
+        ],
+        "tcp": [
+          0.24285609728007046,
+          -0.37044220532325345,
+          0.4648680931449795
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "66e272662e2d65d05df4cb8dd5943601b87924de4efc3dc5d0c5518c40c80dcb",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210028,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210028,
+        "obstacles": true,
+        "start": [
+          -0.0584897361968924,
+          -0.2729668185060209,
+          0.06063286156732936,
+          0.8625848047629998,
+          0.05162889173846641,
+          1.1288979855770005,
+          -0.04747249804325711
+        ],
+        "goal": [
+          0.5682362258347669,
+          0.040223281040887765,
+          0.5109384981975451
+        ],
+        "goal_q": [
+          -0.03664501788694111,
+          -0.1599056047022932,
+          0.08480759548227682,
+          1.2099872650205932,
+          0.08704793710897932,
+          0.7800675134109929,
+          -0.04747249804325713
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.509481270198434,
+              0.0370227723165466,
+              0.4277413929942759
+            ],
+            "yaw": 0.0759820690739792
+          },
+          {
+            "position": [
+              0.20217382460768743,
+              -0.18867121089828653,
+              0.5174424079084211
+            ],
+            "yaw": 2.6779800384038426
+          },
+          {
+            "position": [
+              0.4107284345300988,
+              -0.3623581900839965,
+              0.4036473156708871
+            ],
+            "yaw": 0.012706621731117362
+          }
+        ],
+        "generation_attempt": 11,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 70,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 81,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.015511064406959409,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.017045974503080315,
+        "success": true,
+        "step": 81,
+        "actual_command": [
+          -0.036866609964134496,
+          -0.16314923915579596,
+          0.08502529753485497,
+          1.2036692918756406,
+          0.08826995136712557,
+          0.7719894575250258,
+          -0.04747237096329027
+        ],
+        "tcp": [
+          0.565726302183182,
+          0.04052427168331431,
+          0.49563481214047933
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "23e32f8c94aabc223a380d3b75e8418d8c915c09b843881413a9499106fbc409",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210029,
+      "split": "obstacle_val",
+      "accepted": false,
+      "reason": "teacher_or_layout_rejected",
+      "error": "AssertionError(('Reset collision', 1210029))",
+      "steps": 0
+    },
+    {
+      "seed": 1210030,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210030,
+        "obstacles": true,
+        "start": [
+          -0.07706879177226421,
+          -0.3017227891555595,
+          -0.028619738550338683,
+          0.8575450784913025,
+          0.022432230675418594,
+          1.0910425964736388,
+          0.0577974326064781
+        ],
+        "goal": [
+          0.6216954765280459,
+          0.005870469837439808,
+          0.5848608618234286
+        ],
+        "goal_q": [
+          -0.0259971529101673,
+          -0.09709240840097096,
+          0.02333973385317617,
+          1.3385315924355807,
+          0.0750295906012137,
+          0.6229552615128359,
+          0.05779743260647807
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.5282335612791701,
+              -0.016752421396932858,
+              0.4608030527250949
+            ],
+            "yaw": -0.1770513922531407
+          },
+          {
+            "position": [
+              0.30675519326597545,
+              -0.24690281918749746,
+              0.43176514265798
+            ],
+            "yaw": -2.049671875540942
+          },
+          {
+            "position": [
+              0.186807117151243,
+              0.3456582337019044,
+              0.5213493750820226
+            ],
+            "yaw": 2.3703914843499883
+          }
+        ],
+        "generation_attempt": 0,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 67,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 78,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.018051954633608622,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 78,
+        "actual_command": [
+          -0.026420910961797286,
+          -0.09911992067353406,
+          0.02364810218535215,
+          1.3337959200484633,
+          0.07698949357819308,
+          0.6167099416557366,
+          0.05779747011811964
+        ],
+        "tcp": [
+          0.6211750621805233,
+          0.006238956281373338,
+          0.5668201730133694
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "919a0a8d310cadc5590b5c8ebfdd054e6d60a826f89f405111eb5b0d8b92386e",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210031,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210031,
+        "obstacles": true,
+        "start": [
+          0.0771999822039835,
+          -0.32339393302890385,
+          -0.08807382500328964,
+          0.8479800261631584,
+          0.08855591163735041,
+          1.0865410602477663,
+          0.04944008772495295
+        ],
+        "goal": [
+          0.616458413461344,
+          -0.015575733970030634,
+          0.5626823647349428
+        ],
+        "goal_q": [
+          0.06300172537263304,
+          -0.09653974637186147,
+          -0.1053045584970818,
+          1.3067355137876966,
+          0.12184014396242218,
+          0.6358807483004278,
+          0.049440087724952904
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.545465422479556,
+              -0.004850364265812388,
+              0.4719715486890991
+            ],
+            "yaw": -2.513822339575427
+          },
+          {
+            "position": [
+              0.3692499727852484,
+              -0.3630416420892039,
+              0.6135306153520637
+            ],
+            "yaw": -2.9952355609179317
+          },
+          {
+            "position": [
+              0.46802590573017644,
+              0.3347055470706616,
+              0.6298668931824176
+            ],
+            "yaw": -2.787898005407294
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 68,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 79,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.017301490928483522,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.024641671439023953,
+        "success": true,
+        "step": 79,
+        "actual_command": [
+          0.06362272273226231,
+          -0.09852785310094644,
+          -0.10577321537688217,
+          1.3022077693635727,
+          0.12316965772603267,
+          0.629865339190146,
+          0.049440389735299656
+        ],
+        "tcp": [
+          0.6155071820165567,
+          -0.015760738942238194,
+          0.5454080334816901
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e47af2ee4913fecc388759e88cd21950f3df175309740c58fdb83f525fa053f1",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210032,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210032,
+        "obstacles": true,
+        "start": [
+          0.09736164953173512,
+          -0.17038769497947776,
+          0.046247633921350256,
+          0.8856886288198574,
+          -0.003423285733450826,
+          1.2112026441169903,
+          0.08573217739702943
+        ],
+        "goal": [
+          0.22483957849385272,
+          -0.25597906888222094,
+          0.634972950948637
+        ],
+        "goal_q": [
+          -0.286798131479906,
+          -0.6795643331736884,
+          -0.20899872237043907,
+          1.2920475887458347,
+          -0.37789353118636715,
+          1.5642643616618237,
+          0.08573217739702929
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.34766374875767836,
+              -0.14333036095855975,
+              0.5127885799907593
+            ],
+            "yaw": 0.5282457531997191
+          },
+          {
+            "position": [
+              0.3720529348099003,
+              -0.2074034421941742,
+              0.7172876736252445
+            ],
+            "yaw": 1.4961689253279626
+          },
+          {
+            "position": [
+              0.6370224846632178,
+              -0.1229319535306087,
+              0.4011978200876626
+            ],
+            "yaw": -0.20134807169063906
+          }
+        ],
+        "generation_attempt": 5,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 83,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 93,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.00665653042268861,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 93,
+        "actual_command": [
+          -0.28723905734763866,
+          -0.6752345550320341,
+          -0.2054735607283005,
+          1.295249706799098,
+          -0.3825151189687663,
+          1.5694334325225505,
+          0.08573235025065752
+        ],
+        "tcp": [
+          0.22400552921039965,
+          -0.2553776111694823,
+          0.6283963250902855
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "e177b4d83afe6ba38dd72a61b77dbe91ac2ba5dfe936757b33869fa2b32b0506",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210033,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210033,
+        "obstacles": true,
+        "start": [
+          0.09789648006583598,
+          -0.27971275986467165,
+          0.06413145890301111,
+          0.954495809945416,
+          0.05756637275628171,
+          1.0956886316164585,
+          0.08251187101363397
+        ],
+        "goal": [
+          0.250760925335324,
+          -0.23150431741767452,
+          0.24378311292546023
+        ],
+        "goal_q": [
+          -0.26603906933538696,
+          -0.13082890858472665,
+          -0.30539633037098574,
+          0.7338814064486842,
+          -0.3159814504990363,
+          1.1261253273016127,
+          0.08251187101363396
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3990390535319007,
+              -0.07001119071710984,
+              0.3311554949671227
+            ],
+            "yaw": 2.0799723202420086
+          },
+          {
+            "position": [
+              0.5137135901846694,
+              -0.37213898020629177,
+              0.4461542145324655
+            ],
+            "yaw": -2.7099782014493417
+          },
+          {
+            "position": [
+              0.39238654799479855,
+              0.32909824733845094,
+              0.484165426423421
+            ],
+            "yaw": 0.5377931825193949
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 7,
+        "command_steps": 107,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 118,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.01105077546035444,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 118,
+        "actual_command": [
+          -0.26710292763755433,
+          -0.13186644093162816,
+          -0.30500374942898284,
+          0.732696465662473,
+          -0.3159447420794149,
+          1.1237294272769651,
+          0.08251185977939929
+        ],
+        "tcp": [
+          0.2428087109970233,
+          -0.22701611556231827,
+          0.23755912951461527
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ea93dbc1a60fc477ea705a92fc94b142cad19b1dc53f9abfd10c7857a87af8dd",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210034,
+      "split": "obstacle_val",
+      "accepted": false,
+      "reason": "teacher_or_layout_rejected",
+      "error": "AssertionError()",
+      "steps": 0
+    },
+    {
+      "seed": 1210035,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210035,
+        "obstacles": true,
+        "start": [
+          -0.03194694240221396,
+          -0.2685908592243184,
+          -0.040446252304914415,
+          0.9719414590177923,
+          0.03116360660705253,
+          1.2513944344338521,
+          -0.06077523581666473
+        ],
+        "goal": [
+          0.2676610695374834,
+          -0.32695318084445035,
+          0.6319389783305277
+        ],
+        "goal_q": [
+          -0.32787470692204446,
+          -0.5492898370096461,
+          -0.3326917138328197,
+          1.318009503622992,
+          -0.28619645293354357,
+          1.3199275810554736,
+          -0.060775235816664754
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.3787859768823972,
+              -0.20856250136587187,
+              0.5174273736151072
+            ],
+            "yaw": -0.44443744524260653
+          },
+          {
+            "position": [
+              0.6404238113560814,
+              0.013571061748432811,
+              0.20687877005794986
+            ],
+            "yaw": 2.130811209331598
+          },
+          {
+            "position": [
+              0.4663687161749209,
+              0.18988061821640212,
+              0.5870365580425402
+            ],
+            "yaw": 2.2932376722176473
+          }
+        ],
+        "generation_attempt": 4,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 4,
+        "command_steps": 55,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 66,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.008386155112051909,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 66,
+        "actual_command": [
+          -0.328291665745045,
+          -0.5504388955465517,
+          -0.33126711667795194,
+          1.3170117122228584,
+          -0.28766974652515565,
+          1.3197737787593642,
+          -0.06077504661757901
+        ],
+        "tcp": [
+          0.2665118382099861,
+          -0.3243306924331366,
+          0.6240567565972968
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "f63c7033df589f719b4d2efc48d2bf548ffe5441e9339ccee7fd62179a6e160d",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    },
+    {
+      "seed": 1210036,
+      "split": "obstacle_val",
+      "accepted": true,
+      "layout": {
+        "seed": 1210036,
+        "obstacles": true,
+        "start": [
+          0.04941745829010419,
+          -0.19875030574362101,
+          -0.06591736018579772,
+          0.9012403724475516,
+          -0.06717994384504707,
+          1.208211802736604,
+          0.03499055116831476
+        ],
+        "goal": [
+          0.4975139509815062,
+          -0.16453815237027974,
+          0.7017756432241692
+        ],
+        "goal_q": [
+          -0.05923927390446177,
+          -0.35334163347930037,
+          -0.15737916592366918,
+          1.4175113151675205,
+          -0.2457423315293439,
+          0.9298669900627343,
+          0.034990551168314774
+        ],
+        "boxes": [
+          {
+            "position": [
+              0.47876666504861765,
+              -0.10938920127536463,
+              0.5327775008384308
+            ],
+            "yaw": 2.2975316433445805
+          },
+          {
+            "position": [
+              0.34649455662839324,
+              0.3128526250721593,
+              0.4808205097253069
+            ],
+            "yaw": 0.5931710912533839
+          },
+          {
+            "position": [
+              0.6125127038155295,
+              -0.37075527195298413,
+              0.4682164185680127
+            ],
+            "yaw": -1.7312030164081205
+          }
+        ],
+        "generation_attempt": 6,
+        "direct_path_blocked": true
+      },
+      "planner": {
+        "waypoints": 5,
+        "command_steps": 53,
+        "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+      },
+      "steps": 64,
+      "any_collision": false,
+      "last": {
+        "position_error_m": 0.013427947471032034,
+        "obstacle_collision": false,
+        "self_collision": false,
+        "minimum_obstacle_clearance_m": 0.05,
+        "success": true,
+        "step": 64,
+        "actual_command": [
+          -0.058707653040851876,
+          -0.3538277267648504,
+          -0.1543362884390891,
+          1.4184384565923498,
+          -0.256032013975829,
+          0.9345613200335523,
+          0.03499056236696746
+        ],
+        "tcp": [
+          0.4979728691813809,
+          -0.16365508656471994,
+          0.6883846252586197
+        ]
+      },
+      "reason": "qualified",
+      "raw_sha256": "ae1ee6554f52a1c93d9bd71f99a259f7fea39d62136a0f622f4e81a57c95dcef",
+      "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+    }
+  ],
+  "count": 32,
+  "total_steps": 2667,
+  "normalizers_fitted": false,
+  "continuous_actual_execution": true
+}

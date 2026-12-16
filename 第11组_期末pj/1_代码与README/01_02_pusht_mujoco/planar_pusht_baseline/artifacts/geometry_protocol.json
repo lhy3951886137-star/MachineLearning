@@ -1,0 +1,79 @@
+{
+  "registered_utc": "2026-11-05T23:39:18.324881+00:00",
+  "configuration": {
+    "name": "D3 predicted-keypoint geometry pilot; one seed, no configuration grid",
+    "parent_protocol_sha256": "69a08b3c612e4eee9045149fc93e03895abc58c4c5f2e3adb5876127f8301c90",
+    "physical_gpus": [
+      4,
+      7
+    ],
+    "concurrent_training_limit": 1,
+    "original_split_sha256": "fc07ad6c1ffc5142f4f75b82330c8af0f98fc2802e12a57424ee8367ae195efa",
+    "train_episodes": 164,
+    "validation_episodes": 21,
+    "sealed_demonstration_test": true,
+    "final_test_used": false,
+    "predictor": {
+      "label": "D3_keypoint_cnn_s42",
+      "architecture": "GroupNorm heatmap U-Net channels32/64/128/256; 9 ordered keypoints",
+      "input": "single96RGB only, white padding16, output128 heatmaps; no external weights",
+      "target": "recorded data/keypoint world coordinates; train164 labels only",
+      "seed": 42,
+      "epochs": 120,
+      "batch_size": 64,
+      "optimizer": "AdamW",
+      "lr": 0.0003,
+      "weight_decay": 1e-05,
+      "scheduler": "cosine,100 update warmup",
+      "heatmap_sigma_render_px": 1.5,
+      "coordinate_loss_weight": 10,
+      "checkpoint_selection": "lowest mean validation keypoint Euclidean error",
+      "validation_gate": {
+        "mean_world_px_max": 8.0,
+        "p95_world_px_max": 20.0
+      }
+    },
+    "interface_gate": {
+      "zero_lag_keypoint_rmse_world_px_max": 0.1,
+      "render_same_frame_mae_max": 0.75,
+      "coordinate_roundtrip_world_px_max": 0.0001,
+      "sequence_alignment_checks": 100,
+      "off_lag_moving_error_ratio_min": 3.0,
+      "truth_actor_inputs": false
+    },
+    "diffusion": {
+      "label": "D3_predicted_keypoint_dp_s42",
+      "seed": 42,
+      "epochs": 3050,
+      "batch_size": 64,
+      "horizon": 16,
+      "n_obs_steps": 2,
+      "n_action_steps": 8,
+      "first_action_index": 1,
+      "ddpm_steps": 100,
+      "down_dims": [
+        512,
+        1024,
+        2048
+      ],
+      "kernel_size": 5,
+      "diffusion_step_embed_dim": 128,
+      "optimizer": "AdamW betas .95,.999 wd1e-6",
+      "lr": 0.0001,
+      "warmup_steps": 500,
+      "ema_power": 0.75,
+      "conditioning": "two frozen CNN-predicted nine-keypoint sets + two pusher positions; no truth keypoints/pose/velocity",
+      "normalization": "limits fitted on train164 predicted features and original absolute actions only",
+      "padding_loss": "mask both future padding and pre-episode repeated action; D1 original loss remains unchanged",
+      "comparison_caveat": "D3 is a geometry baseline, not an isolated representation-only causal comparison because padding is masked",
+      "rollout_every_epochs": 50,
+      "checkpoint_selection": "highest development840000 mean maximum coverage",
+      "development_gate": {
+        "success_min": 0.5,
+        "mean_max_coverage_min": 0.8
+      }
+    },
+    "next": "After this geometry stage, separately preregister continuous expert recovery and equal-budget D1C/D2; not started here",
+    "final_rule": "910000-910049 sealed until ALL included models/controllers frozen; single-seed exploratory"
+  }
+}

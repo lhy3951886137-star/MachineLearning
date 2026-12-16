@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "steps": 930250,
+  "total_steps": 930250,
+  "epochs": 3050,
+  "best_max_coverage": 0.9439276118545955,
+  "best_epoch": 500,
+  "best_checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+  "training_seed": 42,
+  "train_episodes": 164,
+  "final_test_used": false
+}

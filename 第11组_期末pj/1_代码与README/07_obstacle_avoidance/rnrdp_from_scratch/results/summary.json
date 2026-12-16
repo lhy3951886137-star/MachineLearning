@@ -1,0 +1,97 @@
+{
+  "status": "complete",
+  "policy": "RNRDP_scratch_official_state",
+  "episodes": 100,
+  "successes": 35,
+  "success_rate": 0.35,
+  "success_wilson95": [
+    0.26364248243097527,
+    0.44745556703112027
+  ],
+  "collision_rate": 0.26,
+  "timeout_rate": 0.39,
+  "mean_maximum_coverage": 0.6512848480790854,
+  "mean_final_coverage": 0.5138666668627411,
+  "fingerprints": {
+    "before": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742",
+    "after": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742"
+  },
+  "optimizer_updates_during_test": 0,
+  "paired_initial_states_equal_to_previous_100_layouts": true,
+  "batch_statistics": [
+    {
+      "wall_seconds": 12.597893965023104,
+      "inference_batch_mean_ms": 18.67396857123822,
+      "inference_batch_p95_ms": 16.406429884955287,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30088704
+    },
+    {
+      "wall_seconds": 12.131142241996713,
+      "inference_batch_mean_ms": 18.97366605233401,
+      "inference_batch_p95_ms": 20.6205014284933,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30160896
+    },
+    {
+      "wall_seconds": 11.711760446021799,
+      "inference_batch_mean_ms": 17.616949864604976,
+      "inference_batch_p95_ms": 15.884489892050624,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30233088
+    },
+    {
+      "wall_seconds": 11.797390213992912,
+      "inference_batch_mean_ms": 17.931356873887125,
+      "inference_batch_p95_ms": 16.82363016589079,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30305280
+    },
+    {
+      "wall_seconds": 11.65645614604,
+      "inference_batch_mean_ms": 17.81042235525092,
+      "inference_batch_p95_ms": 16.191991031519134,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30377472
+    },
+    {
+      "wall_seconds": 11.789107513963245,
+      "inference_batch_mean_ms": 17.677461972925812,
+      "inference_batch_p95_ms": 16.168853687122464,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30449664
+    },
+    {
+      "wall_seconds": 11.816154517990071,
+      "inference_batch_mean_ms": 17.55634227738483,
+      "inference_batch_p95_ms": 16.278793651144948,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30521856
+    },
+    {
+      "wall_seconds": 14.285700176027603,
+      "inference_batch_mean_ms": 23.628155254700687,
+      "inference_batch_p95_ms": 22.088756161974736,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30594048
+    },
+    {
+      "wall_seconds": 14.029479317017831,
+      "inference_batch_mean_ms": 23.714463442738634,
+      "inference_batch_p95_ms": 21.517392725218084,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30666240
+    },
+    {
+      "wall_seconds": 11.953235065971967,
+      "inference_batch_mean_ms": 17.95821490493836,
+      "inference_batch_p95_ms": 16.71040286310017,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 30738432
+    }
+  ],
+  "checkpoint_sha256": "c3f1aa99fd941eaf65c86da9ef1c6df2c00504584620280a54c7395463901541",
+  "training_iterations": 100000,
+  "selected_checkpoint_iteration": 90000,
+  "protocol_sha256": "8497dacb6d8e1415c7fb318dc0020b671462f71d0d821f864874eb1148ff1f98"
+}

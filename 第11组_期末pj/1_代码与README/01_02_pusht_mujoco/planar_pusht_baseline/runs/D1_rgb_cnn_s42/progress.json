@@ -1,0 +1,15 @@
+{
+  "step": 930240,
+  "total_steps": 930250,
+  "epoch": 3050,
+  "total_epochs": 3050,
+  "loss": 0.00024629218387417495,
+  "lr": 2.8543511998435635e-14,
+  "elapsed_seconds": 112952.02245092392,
+  "updated_unix": 1793891604.243069,
+  "physical_gpu": 4,
+  "best_development_max_coverage": 0.9439276118545955,
+  "best_epoch": 500,
+  "training_seed": 42,
+  "model": "D1_standard_RGB_CNN_DP"
+}

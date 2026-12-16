@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checked_beijing": "2026-11-16T14:37:23.990041+08:00",
+  "downloaded_evidence_files": 1110,
+  "evidence_archive_sha256": "5c6f6ba05af085dc881fbcfe4f3e652b007947d6e7e2372b256105f2690c55c9",
+  "frozen_source_files": 17,
+  "frozen_assets": 30,
+  "selected_checkpoints": 2,
+  "safetensors_exports": 2,
+  "same_run_videos": 103,
+  "preserved_pre_repair_episode_files": 30,
+  "counts": {
+    "base": {
+      "episodes": 50,
+      "success": 0,
+      "collision": 50,
+      "timeout": 0
+    },
+    "finetune": {
+      "episodes": 50,
+      "success": 0,
+      "collision": 25,
+      "timeout": 25
+    }
+  },
+  "same_initial_physics_and_RGB": true,
+  "raw_frame_and_state_continuity": true,
+  "protocol_model_source_data_and_archive_hashes_verified": true,
+  "training_or_actor_reruns": 0
+}

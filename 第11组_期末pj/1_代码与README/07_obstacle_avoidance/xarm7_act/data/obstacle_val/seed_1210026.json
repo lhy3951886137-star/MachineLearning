@@ -1,0 +1,8 @@
+{
+  "seed": 1210026,
+  "split": "obstacle_val",
+  "accepted": false,
+  "reason": "teacher_or_layout_rejected",
+  "error": "AssertionError(('Reset collision', 1210026))",
+  "steps": 0
+}

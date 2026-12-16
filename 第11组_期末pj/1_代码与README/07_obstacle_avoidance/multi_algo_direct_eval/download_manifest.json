@@ -1,0 +1,278 @@
+{
+  "rain_repo": "https://github.com/rain-policy/RAIN",
+  "rain_commit": "3ed0eeb4379cce3f886ad625e2adfe120eb647d5",
+  "rain_tag": "v0.1.0",
+  "ppo_url": "https://huggingface.co/datasets/haosulab/ManiSkill_Demonstrations/resolve/d674485bbffdd533914e52d272fdda34c0515608/demos/PushT-v1/rl/ppo_pd_ee_delta_pose_ckpt.pt",
+  "files": [
+    {
+      "path": "models/official_ppo_pose.pt",
+      "bytes": 1131554,
+      "sha256": "86f00ce334ac3949c63bd0e74db0a25af0743f7f5d2401498edbfe0df2070afe"
+    },
+    {
+      "path": "models/pusht/flow.pt",
+      "bytes": 40784152,
+      "sha256": "d34bcbbec246f9cf689e9ccea7c1c2768660d6f9b0ef5ffc6a2d56a4834ca267"
+    },
+    {
+      "path": "models/pusht/heads.pt",
+      "bytes": 1799612,
+      "sha256": "22f7276cbfcac6f5e172388bbf1332da308e380d11822743a5cd9d0d181892bc"
+    },
+    {
+      "path": "models/pusht/route.json",
+      "bytes": 4789,
+      "sha256": "88ce8e942626d3770b1b57aeaf1120a989338a1d8f42a038fc75de8cc3912454"
+    },
+    {
+      "path": "models/pusht/uact.pt",
+      "bytes": 33964978,
+      "sha256": "b363c2d2e3b9dd231120b7ee2c613e3015b2c5dac7e0ba114a63a47339a723ff"
+    },
+    {
+      "path": "vendor/rain/docs/data.md",
+      "bytes": 2806,
+      "sha256": "ec41c47455fe3d93ca73772a62d323ff67988a480b41ed924362d05eecc195ec"
+    },
+    {
+      "path": "vendor/rain/docs/evaluation.md",
+      "bytes": 3138,
+      "sha256": "eccf142421f7fed625f0531881ea672df46a8c97b9ac0e07be099f7eb4823347"
+    },
+    {
+      "path": "vendor/rain/docs/installation.md",
+      "bytes": 3756,
+      "sha256": "a702deee4af280d820ba45ae9d4779122643749d69e230dfbe363281c2196c85"
+    },
+    {
+      "path": "vendor/rain/docs/models.md",
+      "bytes": 2356,
+      "sha256": "40abbf47c2ed4748f292ddb3733e80a92a93fca39a9af791f00c20dd0b105eeb"
+    },
+    {
+      "path": "vendor/rain/docs/validation.md",
+      "bytes": 3942,
+      "sha256": "704c760e6cdd7937e4418e5a31aba665724a6c3595a835e96173388853c9f028"
+    },
+    {
+      "path": "vendor/rain/manifests/release.json",
+      "bytes": 278,
+      "sha256": "0a34c4aedebfaf97c7f1e7f3fe89b4fcae3033637a70f37349f4a266f6a28d6f"
+    },
+    {
+      "path": "vendor/rain/manifests/simulator.json",
+      "bytes": 398,
+      "sha256": "81a82cf3006d5032ac1e1ca3a6200322ed139cbf4a50e786a8fbbe9b80c15866"
+    },
+    {
+      "path": "vendor/rain/manifests/tasks.json",
+      "bytes": 8880,
+      "sha256": "98db7c04827a9c6a2f63f23dfbc33c7465772a5001aa3535c23818d632f87db1"
+    },
+    {
+      "path": "vendor/rain/requirements.txt",
+      "bytes": 189,
+      "sha256": "c75bcda400255fca3fdc359ebf9c712b3476375809bbdef53e11716a367b83c5"
+    },
+    {
+      "path": "vendor/rain/run.py",
+      "bytes": 4874,
+      "sha256": "5b5109f0ba5296bd5c8b66da7e248d322c249d1eb82d916448646fb6e323b44d"
+    },
+    {
+      "path": "vendor/rain/scripts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/rain/scripts/_record_meta.py",
+      "bytes": 6236,
+      "sha256": "6a4aa5f4a41b0e9550783dd89a55d1ea44c33239e4a0185fddaf5c24a96fc9d3"
+    },
+    {
+      "path": "vendor/rain/scripts/cache_maniskill_uact_ta_action_chunks.py",
+      "bytes": 13007,
+      "sha256": "dc68b607d1f0388dbd942d4aba16e0a627099ad455f9c8456063cedccdf2f7d7"
+    },
+    {
+      "path": "vendor/rain/scripts/cache_maniskill_uact_ta_current_actions.py",
+      "bytes": 1976,
+      "sha256": "c4c7095904c99d71bde632cd10154598d0b76f799c3e37267cc66112c7d30caa"
+    },
+    {
+      "path": "vendor/rain/scripts/checkpoint_cache_identity.py",
+      "bytes": 2370,
+      "sha256": "32fc028688dd7d635d2909240495d9ba30254733f6f557401ae0f478d31fa596"
+    },
+    {
+      "path": "vendor/rain/scripts/evaluate_rain.py",
+      "bytes": 28955,
+      "sha256": "b0e8aa7b83ab69bcc357be6fd170760caf99a6c8482079477802d567015587e2"
+    },
+    {
+      "path": "vendor/rain/scripts/fit_maniskill_uact_fm_preonly_route.py",
+      "bytes": 2128,
+      "sha256": "1841ce5097c4979aa32a7527e98ac54feb8b3e7bdb6bcea7679b3c6be7ec4cd2"
+    },
+    {
+      "path": "vendor/rain/scripts/fit_peg_uact_fm_fully_learned_route.py",
+      "bytes": 15928,
+      "sha256": "6ab3257f785cfefa81c56ce247532c53889ffb8326236a53710199cf0bb507ea"
+    },
+    {
+      "path": "vendor/rain/scripts/load_refiner.py",
+      "bytes": 1674,
+      "sha256": "9120e22135a182993f7f8482d0a07c343ada370f2388fb25383d0154bb21813f"
+    },
+    {
+      "path": "vendor/rain/scripts/rollout_utils.py",
+      "bytes": 1398,
+      "sha256": "718914a8efc6e5a906a5bd6b9751a3949f29d6cb5687275b5f475221576194ce"
+    },
+    {
+      "path": "vendor/rain/scripts/run_directory.py",
+      "bytes": 1763,
+      "sha256": "f0e58a105492ebf93b183f1f651b08ed70043a0aa43b23a3590ae96ce7b05454"
+    },
+    {
+      "path": "vendor/rain/scripts/score_maniskill_uact_mars_c0123_offline.py",
+      "bytes": 968,
+      "sha256": "214a3739ca37d20ee48a1f4ca970ba35151d668cc84ff99dc9dcebaba629d1b5"
+    },
+    {
+      "path": "vendor/rain/scripts/score_maniskill_uact_mars_counterfactual_benefits.py",
+      "bytes": 9781,
+      "sha256": "ef54046c5ef52ea219828eaa8763be346cd096d7f2167a50c9e5f89cb7f373b9"
+    },
+    {
+      "path": "vendor/rain/scripts/train_maniskill_uncertain_act.py",
+      "bytes": 25691,
+      "sha256": "9250be42dc3e4348e3da56fb098dfbfa9bd3b1bac0df7915df943aa359e07382"
+    },
+    {
+      "path": "vendor/rain/scripts/train_maniskill_uncertain_act_gpu_resident_v2.py",
+      "bytes": 5753,
+      "sha256": "0e5d61be867932f8702c617925c5921fdd86fbc25f2be4db7e0b5daff5d6a626"
+    },
+    {
+      "path": "vendor/rain/scripts/train_peg_uact25_joint_refiner.py",
+      "bytes": 31557,
+      "sha256": "06ebbdc75363d530cb8947e1ef15822ea1b29a47da13a3e698e635715f4b0aa4"
+    },
+    {
+      "path": "vendor/rain/scripts/train_peg_uact_fm_fully_learned_route.py",
+      "bytes": 15612,
+      "sha256": "8bf2959f73272e2288f23751ba29596497f01e2617aa1b07a80f780b83600402"
+    },
+    {
+      "path": "vendor/rain/scripts/train_peg_uact_fm_stop_head.py",
+      "bytes": 15264,
+      "sha256": "813eea0d47eb835b1b9039a11d1a3a7593dfbb741ceb1bf03af09d7c003cfe90"
+    },
+    {
+      "path": "vendor/rain/scripts/training_utils.py",
+      "bytes": 1452,
+      "sha256": "0666ae02dceb8736bafbf12e54ff8e45f6a9bfaaf43e4b76e0cb2dc224fd9a5c"
+    },
+    {
+      "path": "vendor/rain/src/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/rain/src/data/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/rain/src/data/maniskill_uncertain_act_dataset.py",
+      "bytes": 6891,
+      "sha256": "9518301f93dda4411b954561a2628498135ab3fb7848788a376c076a109d0cfa"
+    },
+    {
+      "path": "vendor/rain/src/policies/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_current_action_flow.py",
+      "bytes": 2229,
+      "sha256": "172ac50fdab6ca8417e17c4c63126e20d976c87b92de86334cbd61cc9239611e"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_fm_hierarchical_route.py",
+      "bytes": 5282,
+      "sha256": "ed9928dd2ec25b79d0aef20d6351504a06d3b6baa6d254c5b71a28a4ee00c3bf"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_fm_learned_route.py",
+      "bytes": 8596,
+      "sha256": "7a5abbfa138306e33b66611daf9988c2c5687d55eca4309b85764d648e13f262"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_fresh_flow.py",
+      "bytes": 2275,
+      "sha256": "d2b569bc074859c25a63a3df8b12d28ce3ac403c6ed057ec0938960a9ea1e6ec"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_joint_refiner.py",
+      "bytes": 4856,
+      "sha256": "5f1763ac068ac84111240b547360b0b2be5ebe34c67566adb5e7445d6203739d"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uact_mars_action_flow.py",
+      "bytes": 19727,
+      "sha256": "5fc9c879a9eca98a74fa010e058ba006d323ccca06001832742e3e7363f5504c"
+    },
+    {
+      "path": "vendor/rain/src/policies/maniskill_uncertain_act.py",
+      "bytes": 12212,
+      "sha256": "9e354e490233462dbd1b39f186f7ca5734bf84671fb51bba44623e9ca08089be"
+    },
+    {
+      "path": "vendor/rain/src/runtime/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "vendor/rain/src/runtime/maniskill_fair_inference.py",
+      "bytes": 19239,
+      "sha256": "2b322b6c7f60280533d246d0286e5e8a42a357c0ce0f351af3edf5fa39494ad9"
+    },
+    {
+      "path": "vendor/rain/tests/test_maniskill_fair_inference.py",
+      "bytes": 6158,
+      "sha256": "332550d2777ecccaf0f40f7f82fa8e064498c4ffb070256d2a0fb77dbaf6ef49"
+    },
+    {
+      "path": "vendor/rain/tests/test_maniskill_uact_fm_learned_route.py",
+      "bytes": 3598,
+      "sha256": "8d52aec3acdfc7f39b6ac6d15b40a4ec5b853c10c62ff78aff194608352b82d2"
+    },
+    {
+      "path": "vendor/rain/tests/test_release_contract.py",
+      "bytes": 1945,
+      "sha256": "28880d8c3cd9c160655b7b4f6acf79e5410ee751f187a02431a91a8d1d920006"
+    },
+    {
+      "path": "vendor/rain/tests/test_simulator_install.py",
+      "bytes": 1893,
+      "sha256": "bf01050650ea220a9fbc95644bce0b17800437dbad04a8d16f4f2f88ee1a893e"
+    },
+    {
+      "path": "vendor/rain/tools/download_models.py",
+      "bytes": 3685,
+      "sha256": "a533178e5dbaee3e56f78a4feb996e81c4abd7744c9b7affeb4cf33978f481f9"
+    },
+    {
+      "path": "vendor/rain/tools/install_simulator.py",
+      "bytes": 3650,
+      "sha256": "600f174c6a69515bb4a0e7d4463e057776c379208f40009fbbbfc8fddc907c00"
+    },
+    {
+      "path": "vendor/rain/train.py",
+      "bytes": 6275,
+      "sha256": "122222e004b722ff8dc0ca369cc956fa6bd2d501acfdbdf1d67c7e43e5d18ce7"
+    }
+  ]
+}

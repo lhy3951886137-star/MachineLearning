@@ -1,0 +1,47 @@
+{
+  "max_chunk": 4,
+  "contact_recovery_supervised_prefix": 2,
+  "free_space_prefix": 4,
+  "steps": 5000,
+  "batch_size": 36,
+  "seed": 43,
+  "initial_checkpoint": "/home/catlab/mujoco_robosuite/experiments/colorlift_conditional_v1/model/policy.pt",
+  "normalization": "preserved old training statistics",
+  "sampling_probabilities": {
+    "approach": 0.05,
+    "precise_align": 0.3,
+    "closing_contact": 0.3,
+    "recovery": 0.3,
+    "lift_hold": 0.05
+  },
+  "source_sampling": "recovery:new only; other categories old/new 50:50",
+  "masked_actions": "all injected offset actions, future horizons crossing injections and episode boundaries",
+  "action_labels": "ACT task macro target; new phase0/1 XY uses observed expert target body pose, phase1 nominal grasp Z; temporary IK retreat goals remain separate in raw records",
+  "loss": "normalized XYZ L1 with weights(2,2,1) + .25 phase CE +10 KL +.5 recognition CE",
+  "lr_ACT": 3e-05,
+  "lr_recognizer_embedding": 1e-05,
+  "lr_backbone": 3e-06,
+  "new_data_counts": {
+    "train": {
+      "red": 80,
+      "yellow": 80,
+      "blue": 80
+    },
+    "val": {
+      "red": 15,
+      "yellow": 15,
+      "blue": 15
+    }
+  },
+  "train_frames": 68286,
+  "train_valid_frames": 64395,
+  "validation_frames": 11914,
+  "query_schedule": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "physical_gpu": "1",
+  "selection": "minimum fixed phase-balanced validation prior action loss"
+}

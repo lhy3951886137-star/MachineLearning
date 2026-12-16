@@ -1,0 +1,303 @@
+{
+  "checked_beijing": "2026-11-07T18:22:43.395698+08:00",
+  "geometry_training": {
+    "D3_keypoint_cnn_s42": {
+      "progress": {
+        "step": 38760,
+        "total_steps": 38760,
+        "epoch": 120,
+        "total_epochs": 120,
+        "loss": 3.64896821975708,
+        "lr": 0.0,
+        "best_validation_mean_world_px": 0.3781087100505829,
+        "best_epoch": 102,
+        "elapsed_seconds": 3556.024354696274,
+        "updated_unix": 1793925771.1042747,
+        "physical_gpu": 4,
+        "model": "D3_visual_keypoint_estimator",
+        "training_seed": 42
+      },
+      "validation": {
+        "mean_world_px": 0.3795965909957886,
+        "p95_world_px": 0.892926740646362,
+        "median_world_px": 0.3216034770011902,
+        "per_keypoint_mean_world_px": [
+          0.34548652172088623,
+          0.45096710324287415,
+          0.4699690043926239,
+          0.325365275144577,
+          0.41666269302368164,
+          0.35747823119163513,
+          0.3411196172237396,
+          0.30947762727737427,
+          0.3998428285121918
+        ],
+        "frames": 2816,
+        "episodes": 21,
+        "epoch": 120,
+        "step": 38760,
+        "best_mean_world_px": 0.3781087100505829,
+        "best_epoch": 102
+      },
+      "best_validation": {
+        "mean_world_px": 0.3781087100505829,
+        "p95_world_px": 0.8830362945795059,
+        "median_world_px": 0.32157522439956665,
+        "per_keypoint_mean_world_px": [
+          0.34652644395828247,
+          0.4505928158760071,
+          0.47078192234039307,
+          0.32250648736953735,
+          0.40886127948760986,
+          0.35290446877479553,
+          0.34079983830451965,
+          0.3097287118434906,
+          0.40027743577957153
+        ],
+        "frames": 2816,
+        "episodes": 21,
+        "epoch": 102,
+        "step": 32946,
+        "checkpoint_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593"
+      },
+      "train_complete": {
+        "status": "complete",
+        "steps": 38760,
+        "total_steps": 38760,
+        "epochs": 120,
+        "accepted": true,
+        "best_validation": {
+          "mean_world_px": 0.3781087100505829,
+          "p95_world_px": 0.8830362945795059,
+          "median_world_px": 0.32157522439956665,
+          "per_keypoint_mean_world_px": [
+            0.34652644395828247,
+            0.4505928158760071,
+            0.47078192234039307,
+            0.32250648736953735,
+            0.40886127948760986,
+            0.35290446877479553,
+            0.34079983830451965,
+            0.3097287118434906,
+            0.40027743577957153
+          ],
+          "frames": 2816,
+          "episodes": 21,
+          "epoch": 102,
+          "step": 32946,
+          "checkpoint_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593"
+        },
+        "thresholds": {
+          "mean_world_px_max": 8.0,
+          "p95_world_px_max": 20.0
+        },
+        "final_test_used": false
+      }
+    },
+    "D3_predicted_keypoint_dp_s42": {
+      "progress": {
+        "step": 930250,
+        "total_steps": 930250,
+        "epoch": 3050,
+        "total_epochs": 3050,
+        "loss": 0.0001869458210421726,
+        "lr": 0.0,
+        "best_development_max_coverage": 0.9621930814243964,
+        "best_epoch": 650,
+        "elapsed_seconds": 92434.82684445381,
+        "updated_unix": 1794018237.55266,
+        "physical_gpu": 4,
+        "model": "D3_predicted_keypoint_diffusion",
+        "training_seed": 42
+      },
+      "validation": {
+        "n": 20,
+        "success": 0.7,
+        "max_coverage": 0.9079302555007789,
+        "final_coverage": 0.8706045241220759,
+        "final_translation_px": 16.21233964166449,
+        "final_rotation_deg": 9.70643253302135,
+        "inference_calls": 27.65,
+        "inference_latency_ms": 1247.5833041512929,
+        "pusher_direction_reversals": 4.25,
+        "action_total_variation_px": 2134.8051489866098,
+        "coverage_cumulative_decline": 0.3445355416150515,
+        "block_angular_velocity_total_variation_rad_s": 6.547688310038841,
+        "pusher_path_length_px": 1863.280574208722,
+        "reversals_per100steps": 1.749921703568262,
+        "action_TV_per100steps_px": 975.7207531582324,
+        "coverage_decline_per100steps": 0.14114719489902278,
+        "angular_velocity_TV_per100steps": 3.0240091843037527,
+        "angular_velocity_rms_rad_s": 0.23357005504644426,
+        "high_coverage_steps": 49.8,
+        "steps": 218.15,
+        "initial_coverage_verified": 1.0,
+        "physics_angular_velocity_TV_rad_s": 8.026373795730603,
+        "epoch": 3050,
+        "step": 930250,
+        "best_max_coverage": 0.9621930814243964,
+        "best_epoch": 650,
+        "checkpoint_sha256": "f5e7c9e07d25c735306d9c7c6bfbf7d155ea28bf2d16d10dd9b338e63981b693"
+      },
+      "best_validation": {
+        "n": 20,
+        "success": 0.9,
+        "max_coverage": 0.9621930814243964,
+        "final_coverage": 0.9399134148764411,
+        "final_translation_px": 2.6474668068880582,
+        "final_rotation_deg": 1.202723731499697,
+        "inference_calls": 24.65,
+        "inference_latency_ms": 1246.9634123922544,
+        "pusher_direction_reversals": 2.6,
+        "action_total_variation_px": 1880.2995742917024,
+        "coverage_cumulative_decline": 0.20232228489960474,
+        "block_angular_velocity_total_variation_rad_s": 5.635034553983042,
+        "pusher_path_length_px": 1676.2960980879138,
+        "reversals_per100steps": 1.2337421038353957,
+        "action_TV_per100steps_px": 965.882712495405,
+        "coverage_decline_per100steps": 0.09280663510421075,
+        "angular_velocity_TV_per100steps": 2.850858925339584,
+        "angular_velocity_rms_rad_s": 0.23576931824218592,
+        "high_coverage_steps": 52.5,
+        "steps": 194.75,
+        "initial_coverage_verified": 1.0,
+        "physics_angular_velocity_TV_rad_s": 7.035591853829399,
+        "epoch": 650,
+        "step": 198250,
+        "checkpoint_sha256": "5a41d505ca73397269f39d50c84a84501f0eaf7f223f1ec208e16325075f4514",
+        "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593"
+      },
+      "train_complete": {
+        "status": "complete",
+        "steps": 930250,
+        "total_steps": 930250,
+        "epochs": 3050,
+        "best_max_coverage": 0.9621930814243964,
+        "best_epoch": 650,
+        "best_checkpoint_sha256": "5a41d505ca73397269f39d50c84a84501f0eaf7f223f1ec208e16325075f4514",
+        "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+        "training_seed": 42,
+        "final_test_used": false
+      }
+    }
+  },
+  "D3_evaluation_progress": {
+    "path": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/D3/development/epoch_3050/progress.json",
+    "completed": 20,
+    "total": 20,
+    "kind": "dp",
+    "elapsed_seconds": 204.6873574256897,
+    "updated_unix": 1794018446.7544425
+  },
+  "latest_control_comparison": {
+    "cohort": "840000 development only",
+    "D1_best": {
+      "epoch": 500,
+      "n": 20,
+      "success": 0.75,
+      "max_coverage": 0.9439276118545955,
+      "pusher_direction_reversals": 3.6,
+      "action_total_variation_px": 2375.4289285511795,
+      "coverage_cumulative_decline": 0.3741133622387188,
+      "block_angular_velocity_total_variation_rad_s": 7.659899987184538
+    },
+    "D3_latest": {
+      "n": 20,
+      "success": 0.7,
+      "max_coverage": 0.9079302555007789,
+      "final_coverage": 0.8706045241220759,
+      "final_translation_px": 16.21233964166449,
+      "final_rotation_deg": 9.70643253302135,
+      "inference_calls": 27.65,
+      "inference_latency_ms": 1247.5833041512929,
+      "pusher_direction_reversals": 4.25,
+      "action_total_variation_px": 2134.8051489866098,
+      "coverage_cumulative_decline": 0.3445355416150515,
+      "block_angular_velocity_total_variation_rad_s": 6.547688310038841,
+      "pusher_path_length_px": 1863.280574208722,
+      "reversals_per100steps": 1.749921703568262,
+      "action_TV_per100steps_px": 975.7207531582324,
+      "coverage_decline_per100steps": 0.14114719489902278,
+      "angular_velocity_TV_per100steps": 3.0240091843037527,
+      "angular_velocity_rms_rad_s": 0.23357005504644426,
+      "high_coverage_steps": 49.8,
+      "steps": 218.15,
+      "initial_coverage_verified": 1.0,
+      "physics_angular_velocity_TV_rad_s": 8.026373795730603,
+      "epoch": 3050,
+      "step": 930250,
+      "best_max_coverage": 0.9621930814243964,
+      "best_epoch": 650,
+      "checkpoint_sha256": "f5e7c9e07d25c735306d9c7c6bfbf7d155ea28bf2d16d10dd9b338e63981b693"
+    },
+    "same_initial_states": true,
+    "note": "Different checkpoints; D3 also masks padding loss; cumulative metrics depend on episode length"
+  },
+  "selected_best_development_comparison": {
+    "cohort": "840000 development only; best checkpoints selected on this cohort",
+    "n": 20,
+    "initial_states_identical": true,
+    "differences": [
+      {
+        "metric": "success",
+        "difference_D3_minus_D1": 0.15,
+        "ci95": [
+          -0.05,
+          0.35
+        ]
+      },
+      {
+        "metric": "max_coverage",
+        "difference_D3_minus_D1": 0.018265469569801164,
+        "ci95": [
+          -0.002170409866627132,
+          0.04896744778325219
+        ]
+      },
+      {
+        "metric": "final_coverage",
+        "difference_D3_minus_D1": 0.027467509416053814,
+        "ci95": [
+          -0.03346218365260293,
+          0.09101467880988916
+        ]
+      },
+      {
+        "metric": "pusher_direction_reversals",
+        "difference_D3_minus_D1": -1.0,
+        "ci95": [
+          -2.4,
+          0.6
+        ]
+      },
+      {
+        "metric": "action_total_variation_px",
+        "difference_D3_minus_D1": -495.12935425947734,
+        "ci95": [
+          -861.9996206291846,
+          -118.24315608397602
+        ]
+      },
+      {
+        "metric": "coverage_cumulative_decline",
+        "difference_D3_minus_D1": -0.17179107733911414,
+        "ci95": [
+          -0.30295235238377494,
+          -0.046998260724588084
+        ]
+      },
+      {
+        "metric": "block_angular_velocity_total_variation_rad_s",
+        "difference_D3_minus_D1": -2.024865433201497,
+        "ci95": [
+          -4.256557402391621,
+          -0.33057988104844116
+        ]
+      }
+    ],
+    "single_seed_exploratory": true,
+    "caveat": "D3 also masks padded loss; not an isolated representation-only causal comparison",
+    "final_test_used": false
+  },
+  "final_test_used": true
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://diffusion-policy.cs.columbia.edu/data/experiments/image/pusht/diffusion_policy_cnn/train_0/checkpoints/epoch=0500-test_mean_score=0.884.ckpt",
+  "sha256": "bac7221f7e34cd51162dc1972e1a39ffcddc87de1dc1780c44ffa61b88c4ff76",
+  "bytes": 4293295813,
+  "public_training_seed_index": 0,
+  "selection": "first official image CNN training seed; published best checkpoint, no local score selection",
+  "public_score_note": "0.884 is the published mean maximum reward, NOT 88.4% task success",
+  "checkpoint_role": "external pretrained reference; training demonstrations can overlap our held-out demonstration split"
+}

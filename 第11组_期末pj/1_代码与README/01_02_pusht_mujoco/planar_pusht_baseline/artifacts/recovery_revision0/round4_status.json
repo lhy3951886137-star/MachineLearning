@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "stage": "stage3_audit_continuous_expert_data",
+  "pid": 2104626,
+  "running": {},
+  "completed_training": [
+    "D1_rgb_cnn_s42",
+    "D3_keypoint_cnn_s42",
+    "D3_predicted_keypoint_dp_s42"
+  ],
+  "planned_training_models": 3,
+  "physical_gpus": [
+    4,
+    7
+  ],
+  "final_test_used": false,
+  "started_utc": "2026-11-04T07:39:43.688861+00:00",
+  "updated_utc": "2026-11-07T04:37:50.683318+00:00",
+  "reason": "Registered continuous training-source Oracle recovery; no policy training before data quality gate",
+  "agent_continuation_required": false,
+  "planned_training_tasks": [
+    "D1_rgb_cnn_s42",
+    "D3_keypoint_cnn_s42",
+    "D3_predicted_keypoint_dp_s42"
+  ],
+  "geometry_development_gate_passed": true,
+  "recovery_training_started": false,
+  "error": "RuntimeError('continuous_recovery_quality exited 1; see /home/catlab/pusht_act_20261101/round4_dp_20261104/logs/continuous_recovery_quality.log')"
+}

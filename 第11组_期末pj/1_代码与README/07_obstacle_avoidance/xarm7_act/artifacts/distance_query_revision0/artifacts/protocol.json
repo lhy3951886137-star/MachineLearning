@@ -1,0 +1,193 @@
+{
+  "registered_beijing": "2026-11-16T10:39:38.487175+08:00",
+  "task": "xArm7 reach a commanded3D position while avoiding three fixed random cubes",
+  "physical_gpu": 2,
+  "initialization": {
+    "repo": "shashuo0104/act-pusht",
+    "revision": "83ebfe795dc05ecf493aa202734ddd73e835bb3f",
+    "path": "checkpoints/last/pretrained_model/model.safetensors",
+    "sha256": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930",
+    "bytes": 206463376,
+    "shared_tensors": 226,
+    "reinitialized_interface_tensors": 8
+  },
+  "robot": {
+    "source": "google-deepmind/mujoco_menagerie/ufactory_xarm7",
+    "revision": "370c43965323c0944b433b202aac5058b5f907a9",
+    "full_original_meshes": true,
+    "seven_arm_joints": true,
+    "gripper": "held open; not predicted",
+    "mujoco_version": "3.3.7"
+  },
+  "environment": {
+    "control_hz": 20,
+    "physics_timestep": 0.002,
+    "substeps": 25,
+    "max_steps": 240,
+    "box_count": 3,
+    "box_edge_m": 0.1,
+    "boxes": "mocap fixed per episode in3D workspace; random positions and yaw; at least one blocks direct joint interpolation",
+    "geometry_rejection": "fixed goal/start joint limits, collision-free endpoints, goal in recorded workspace and displacement0.2-0.5m; no policy-based rejection",
+    "goal_workspace_m": {
+      "x": [
+        0.16,
+        0.7
+      ],
+      "y": [
+        -0.45,
+        0.45
+      ],
+      "z": [
+        0.18,
+        0.75
+      ]
+    },
+    "success_position_error_m": 0.025,
+    "success_quiet_joint_velocity_norm_rad_s": 0.18,
+    "success_hold_steps": 10,
+    "any_obstacle_or_self_collision_means_failure": true,
+    "collision_signed_distance_threshold_m": 0.0,
+    "max_actuator_target_delta_per_step_rad": 0.06,
+    "teacher_clearance_m": 0.03,
+    "teacher_max_target_increment_rad": 0.015
+  },
+  "actor": {
+    "inputs": "only current causal front/side RGB128, own7 joint positions and7 velocities, commanded3D goal",
+    "state_dimension": 17,
+    "action_dimension": 7,
+    "no_obstacle_pose_or_teacher_input": true,
+    "chunk": 50,
+    "execute_prefix": 5,
+    "latent": 32,
+    "hidden": 512,
+    "encoder_layers": 4,
+    "decoder_layers": 1,
+    "vae_encoder_layers": 4,
+    "heads": 8,
+    "feedforward": 3200,
+    "normalization": "image stats retained from checkpoint; proprio/actions fitted only on base_train and frozen thereafter",
+    "future_padding_loss_masked": true,
+    "loss": "valid-action normalized L1 +10KL",
+    "inference": "zero latent; no planner fallback or truth-based shielding"
+  },
+  "demonstrations": {
+    "base_train": {
+      "count": 96,
+      "seed_start": 1100000,
+      "attempt_budget": 192,
+      "obstacles": false
+    },
+    "base_val": {
+      "count": 16,
+      "seed_start": 1110000,
+      "attempt_budget": 48,
+      "obstacles": false
+    },
+    "obstacle_train": {
+      "count": 160,
+      "seed_start": 1200000,
+      "attempt_budget": 480,
+      "obstacles": true
+    },
+    "obstacle_val": {
+      "count": 32,
+      "seed_start": 1210000,
+      "attempt_budget": 96,
+      "obstacles": true
+    }
+  },
+  "teacher": {
+    "planner": "joint-space RRT-Connect max4000 iterations, deterministic shortcutting; truth is teacher-only",
+    "acceptance": "actual executed continuous trajectory reaches goal and holds10 steps; zero obstacle/self collisions; preserve all rejected attempts",
+    "labels": "same real continuous executed7-joint actuator targets; no stitched branches; RGB sampled before each command"
+  },
+  "training": {
+    "base": {
+      "updates": 3000,
+      "batch": 16,
+      "lr": 1e-05,
+      "interface_lr": 0.0001,
+      "train_split": "base_train",
+      "validation_split": "base_val",
+      "validation_every": 500
+    },
+    "finetune": {
+      "updates": 6000,
+      "batch": 16,
+      "lr": 1e-05,
+      "interface_lr": 1e-05,
+      "train_split": "obstacle_train",
+      "validation_split": "obstacle_val",
+      "validation_every": 500
+    }
+  },
+  "optimizer": "AdamW wd1e-4; clip grad norm1;100-update warmup then cosine to10%lr;FP32 AMP/TF32off;seed42;one training at a time",
+  "selection": "Strict lower supervised prior masked normalized L1, four fixed time windows per every validation parent; step0 parent is candidate; no final layout selection",
+  "final_layout_seeds": [
+    1300000,
+    1300001,
+    1300002,
+    1300003,
+    1300004,
+    1300005,
+    1300006,
+    1300007,
+    1300008,
+    1300009,
+    1300010,
+    1300011,
+    1300012,
+    1300013,
+    1300014,
+    1300015,
+    1300016,
+    1300017,
+    1300018,
+    1300019,
+    1300020,
+    1300021,
+    1300022,
+    1300023,
+    1300024,
+    1300025,
+    1300026,
+    1300027,
+    1300028,
+    1300029,
+    1300030,
+    1300031,
+    1300032,
+    1300033,
+    1300034,
+    1300035,
+    1300036,
+    1300037,
+    1300038,
+    1300039,
+    1300040,
+    1300041,
+    1300042,
+    1300043,
+    1300044,
+    1300045,
+    1300046,
+    1300047,
+    1300048,
+    1300049
+  ],
+  "final_models": [
+    "base",
+    "finetune"
+  ],
+  "maximum_actual_final_episodes": 100,
+  "model_alias_rule": "If selected finetune retains step0, tensor-content equality must hold; alias_of base reuses the same raw evaluations",
+  "final_unseal": "only after both training tasks truly complete and selected models+controllers freeze; no test tuning/replacement/rerun",
+  "statistics": "success/collision Wilson95; mean and paired layout differences bootstrap10000 seed20261116; one training seed, exploratory",
+  "videos": "All failures and fixed first5 independent layouts per result label, from same-run raw frames, no model/simulator rerun",
+  "smoke_seeds": [
+    1999000,
+    1999001,
+    1999002
+  ],
+  "PushT_BID_GPU0_or_frozen_artifacts_modified": false
+}

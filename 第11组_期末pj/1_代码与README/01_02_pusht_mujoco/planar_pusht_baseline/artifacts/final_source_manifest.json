@@ -1,0 +1,27 @@
+{
+  "protocol_sha256": "744ac377745e318d8bf2aefb651826876ba46801a29bee05d556e63c023bf527",
+  "model_catalog_sha256": "562a3b7f79693e47c215bee879288631f158edecccc5f30ddb16c9b88d5f85b4",
+  "files": {
+    "final_common.py": "4cd1bd7bf589acde9a47fe8319f73ad34c2ebb3e75da8fae59563a4236e422b8",
+    "register_final.py": "dff24d55e5d6e35bedbb663c906818bde8f8036499110a4f439f79e5e0d2fc7d",
+    "audit_final.py": "79f2c393231e764f0d98eb949f2d4672057024ed6d4a634ef17b55cdac07cacc",
+    "evaluate_final.py": "d86079b5d4773960cb0a166690b6e296ae1fc4707cfbf8a85aa794bbef41158b",
+    "run_final.py": "a5c43714efe8d239a58688e3e6b372b28fc6883d6765dc08128f94d9064b679c",
+    "finalize_round4.py": "01192942b5a7dfe47cdb83acbbe0ba0367afeab084f8182d929da37b420edec4",
+    "export_final_videos.py": "6edc60556f3d688d6edd36f6e159846fd3eeaddcf4b333c8492df472311cca38",
+    "monitor_final.py": "a97ef4c204866b046bcd87df4e79e0e42393f42b5292727fbaad93e21d762c11"
+  },
+  "frozen_evidence": {
+    "artifacts/protocol.json": "69a08b3c612e4eee9045149fc93e03895abc58c4c5f2e3adb5876127f8301c90",
+    "artifacts/source_manifest.json": "aa4e588bd11c6ce6284e0059ac7a6e2098e10dc8636fae9dc5633cb22395d21e",
+    "artifacts/geometry_protocol.json": "03a8dc6531f9013003bf25455e854cacb9afc53c22b60a7a2b900d86c2e52731",
+    "artifacts/geometry_source_manifest.json": "32d41a83f05a1098ba5e55f25ed68dedcae86c5563360d88865f8d167866e59a",
+    "artifacts/finetune_protocol.json": "c2c2f2d481608353efba7cc1997ce3bac89fc5b0c81d8bb6051fbb111c27e26b",
+    "artifacts/finetune_source_manifest.json": "7bc32fa5eb7c6f74c021a4dfad321b8b9f7ed83856e1e54bca69e74288fff6af",
+    "artifacts/finetune_decision.json": "400b1e2d5ea69f9ee4155998504ee65f70643762befd8542ee6fb3aa70dc09f9",
+    "artifacts/candidate_stage_decision.json": "a0167939ea01b50646cf10b8b81e266d6ac82d9d0d39bcd5e52888f0371b2f68",
+    "geometry/frozen_D3.json": "59263936806b1b08ca4bb4bb1dcfeab854c61ad5154627980c521d0fe8c077e4",
+    "finetune/frozen_D1C.json": "0ea43944428f5501032aa908a828ecd0564e384b88989ee99824dc14eb48d5cb",
+    "finetune/frozen_D2.json": "65ae9d0bf2c5ee1cf897f481dc5239d407375e8c32c5eb971faa9cfad37de2d0"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "raw_episodes": 200,
+  "paired_full_initial_physics_state_front_wrist_review_RGB_exact": true,
+  "state_and_full_physics_continuity": true,
+  "ACT_FIFO50_verified": true,
+  "ACT_source_state_conversion_max_error": 0.0,
+  "ACT_executed_command_conversion_max_error": 5.960464477539063e-08,
+  "optimizer_updates": 0,
+  "aggregate": {
+    "official_PPO_original": {
+      "n": 100,
+      "success": 67,
+      "collisions": 29,
+      "timeouts": 4,
+      "T_moved_less_than_1cm": 14,
+      "mean_T_max_planar_displacement_m": 0.1087972958518634,
+      "mean_reversals_including_last_control": 0.1
+    },
+    "nonofficial_ACT_original": {
+      "n": 100,
+      "success": 0,
+      "collisions": 9,
+      "timeouts": 91,
+      "T_moved_less_than_1cm": 88,
+      "mean_T_max_planar_displacement_m": 0.005441316751589902,
+      "mean_reversals_including_last_control": 0.57
+    }
+  },
+  "reversal_count_last_interval_audit": {
+    "changed_episodes": [],
+    "note": "Original statistics use differences of pre-control positions; full-control counts include the final actual displacement. Main success/collision/coverage statistics are unaffected."
+  }
+}

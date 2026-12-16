@@ -1,0 +1,14 @@
+{
+  "pid": 83034,
+  "command": [
+    "/home/catlab/maniskill_pusht_obstacles_20261116/.venv/bin/python",
+    "/home/catlab/pusht_multi_alg_direct_20261116/evaluate_frozen.py",
+    "--episodes",
+    "100",
+    "--batch-size",
+    "10"
+  ],
+  "log": "/home/catlab/pusht_multi_alg_direct_20261116/logs/evaluation.log",
+  "optimizer_updates": 0,
+  "started_beijing": "2026-11-16T19:34:55.954964+08:00"
+}

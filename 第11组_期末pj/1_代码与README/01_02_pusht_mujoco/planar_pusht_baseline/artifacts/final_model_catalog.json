@@ -1,0 +1,139 @@
+{
+  "models": {
+    "A0": {
+      "title": "原RGB-ACT",
+      "kind": "rgb",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round3_20261103/frozen/rgb_n164_k16_s0/best.pt",
+      "checkpoint_sha256": "69aed9988490ed94e300b92f67cbf229c20d16e5659497c92298c8c794cf33c0",
+      "role": "primary",
+      "training_seed": 0,
+      "observation": "single RGB+pusher",
+      "selection": "previous frozen checkpoint",
+      "first_executed_action_index": 0
+    },
+    "A1": {
+      "title": "原State-ACT（真值状态参考）",
+      "kind": "state",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round3_20261103/frozen/state_n164_k16_s0/best.pt",
+      "checkpoint_sha256": "597d1a2519a6f25b691549e6db0c8941c7e72a9886a69d66c6e5b28db4cf67b5",
+      "role": "primary",
+      "training_seed": 0,
+      "observation": "true5D state encoded6D",
+      "selection": "previous frozen checkpoint",
+      "first_executed_action_index": 0
+    },
+    "D0": {
+      "title": "官方外部预训练RGB-DP",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/public/D0_ema.pt",
+      "checkpoint_sha256": "5c668509e311710b03f73fbf8ca7e8986224ce09337ce5ef924326ab68f28194",
+      "role": "primary_external_reference",
+      "training_seed": 0,
+      "external_source": {
+        "url": "https://diffusion-policy.cs.columbia.edu/data/experiments/image/pusht/diffusion_policy_cnn/train_0/checkpoints/epoch=0500-test_mean_score=0.884.ckpt",
+        "sha256": "bac7221f7e34cd51162dc1972e1a39ffcddc87de1dc1780c44ffa61b88c4ff76",
+        "bytes": 4293295813,
+        "public_training_seed_index": 0,
+        "selection": "first official image CNN training seed; published best checkpoint, no local score selection",
+        "public_score_note": "0.884 is the published mean maximum reward, NOT 88.4% task success",
+        "checkpoint_role": "external pretrained reference; training demonstrations can overlap our held-out demonstration split"
+      },
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "first official image-CNN seed, published checkpoint",
+      "first_executed_action_index": 1
+    },
+    "D1": {
+      "title": "标准RGB-DP",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D1_rgb_cnn_s42/best.pt",
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "role": "primary",
+      "training_seed": 42,
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "development best epoch500",
+      "first_executed_action_index": 1
+    },
+    "D3": {
+      "title": "预测关键点DP",
+      "kind": "predicted_keypoint",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D3_predicted_keypoint_dp_s42/best.pt",
+      "checkpoint_sha256": "5a41d505ca73397269f39d50c84a84501f0eaf7f223f1ec208e16325075f4514",
+      "predictor_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D3_keypoint_cnn_s42/best.pt",
+      "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+      "role": "primary",
+      "training_seed": 42,
+      "observation": "two causal CNN-predicted9 keypoints+pusher; no true object pose",
+      "selection": "development best epoch650",
+      "first_executed_action_index": 1
+    },
+    "D1C": {
+      "title": "D1C开发选中模型",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D1C_rgb_cnn_cont_s42/best.pt",
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "role": "primary_selected_pipeline",
+      "training_seed": 42,
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "development best finetune step0",
+      "selected_parent_unchanged": true,
+      "first_executed_action_index": 1,
+      "alias_of": "D1"
+    },
+    "D1C_last": {
+      "title": "D1C固定10000步末轮诊断",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/final/frozen/D1C_step10000.pt",
+      "checkpoint_sha256": "69b667aa5db4af1dcdc3c91a81e166c96712aece2223125d29405962257b112c",
+      "role": "predeclared_fixed_budget_diagnostic",
+      "training_seed": 42,
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "fixed10000 updates; not selected or tuned using final tests",
+      "first_executed_action_index": 1
+    },
+    "D2": {
+      "title": "D2开发选中模型",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D2_rgb_cnn_neargoal_s42/best.pt",
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "role": "primary_selected_pipeline",
+      "training_seed": 42,
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "development best finetune step0",
+      "selected_parent_unchanged": true,
+      "first_executed_action_index": 1,
+      "alias_of": "D1"
+    },
+    "D2_last": {
+      "title": "D2固定10000步末轮诊断",
+      "kind": "dp",
+      "checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/final/frozen/D2_step10000.pt",
+      "checkpoint_sha256": "a3b29df300c354d99f9817afc43cae7e4d4005cabe6176929cf67a9e68549ca0",
+      "role": "predeclared_fixed_budget_diagnostic",
+      "training_seed": 42,
+      "observation": "RGB[t-1,t]+pusher[t-1,t]",
+      "selection": "fixed10000 updates; not selected or tuned using final tests",
+      "first_executed_action_index": 1
+    }
+  },
+  "label_order": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C",
+    "D2",
+    "D1C_last",
+    "D2_last"
+  ],
+  "canonical_models": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C_last",
+    "D2_last"
+  ],
+  "alias_note": "Identical selected weights/controllers share exact same-run results and raw frames; aliases are not extra independent models"
+}

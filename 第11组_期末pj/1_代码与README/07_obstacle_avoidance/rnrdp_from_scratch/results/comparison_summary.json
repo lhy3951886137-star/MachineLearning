@@ -1,0 +1,371 @@
+{
+  "previous": {
+    "official_PPO_pose_original": {
+      "description": "Official reward-trained PPO; no demonstration-initialization claim",
+      "episodes": 100,
+      "successes": 46,
+      "success_rate": 0.46,
+      "success_wilson95": [
+        0.36560808309024106,
+        0.5573513967663177
+      ],
+      "collision_rate": 0.28,
+      "collision_wilson95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "timeout_rate": 0.26,
+      "mean_maximum_coverage": 0.7140727278310806,
+      "mean_final_coverage": 0.6850303062517196,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.085607456043363,
+          "inference_batch_mean_ms": 0.2593000544584356,
+          "inference_batch_p95_ms": 0.286417844472453,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89640448
+        },
+        {
+          "wall_seconds": 7.869008049950935,
+          "inference_batch_mean_ms": 0.3122532964334823,
+          "inference_batch_p95_ms": 0.34667800646275276,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89712640
+        },
+        {
+          "wall_seconds": 1.1693890519673005,
+          "inference_batch_mean_ms": 0.33579600155995837,
+          "inference_batch_p95_ms": 0.37054860731586814,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89784832
+        },
+        {
+          "wall_seconds": 6.501257176976651,
+          "inference_batch_mean_ms": 0.24735032784519717,
+          "inference_batch_p95_ms": 0.28443104529287666,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89857024
+        },
+        {
+          "wall_seconds": 7.847723653016146,
+          "inference_batch_mean_ms": 0.30895560747012496,
+          "inference_batch_p95_ms": 0.3376777371158823,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 89929216
+        },
+        {
+          "wall_seconds": 6.516852767963428,
+          "inference_batch_mean_ms": 0.2516868684324436,
+          "inference_batch_p95_ms": 0.2729701140196994,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90001408
+        },
+        {
+          "wall_seconds": 6.401416009000968,
+          "inference_batch_mean_ms": 0.24778403079835698,
+          "inference_batch_p95_ms": 0.2797048917273059,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90073600
+        },
+        {
+          "wall_seconds": 6.4935484289890155,
+          "inference_batch_mean_ms": 0.252212019986473,
+          "inference_batch_p95_ms": 0.28995320899412025,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90145792
+        },
+        {
+          "wall_seconds": 6.348867952998262,
+          "inference_batch_mean_ms": 0.24356380716199055,
+          "inference_batch_p95_ms": 0.27393426571507007,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90217984
+        },
+        {
+          "wall_seconds": 6.397702993010171,
+          "inference_batch_mean_ms": 0.2514096369850449,
+          "inference_batch_p95_ms": 0.2874748490285128,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 90290176
+        }
+      ]
+    },
+    "ACT_UACT_proposal_C0": {
+      "description": "RAIN's released U-ACT proposal, no refinement; ACT-derived baseline",
+      "episodes": 100,
+      "successes": 22,
+      "success_rate": 0.22,
+      "success_wilson95": [
+        0.150012823846054,
+        0.31070353514985793
+      ],
+      "collision_rate": 0.28,
+      "collision_wilson95": [
+        0.20139685211186212,
+        0.3748802870992116
+      ],
+      "timeout_rate": 0.5,
+      "mean_maximum_coverage": 0.5479636347386986,
+      "mean_final_coverage": 0.438399999095127,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.2134268209920265,
+          "inference_batch_mean_ms": 1.2323920484050177,
+          "inference_batch_p95_ms": 8.639784963452257,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116267008
+        },
+        {
+          "wall_seconds": 6.717724336020183,
+          "inference_batch_mean_ms": 1.1952336810645647,
+          "inference_batch_p95_ms": 8.908778862678446,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116339200
+        },
+        {
+          "wall_seconds": 6.345116838987451,
+          "inference_batch_mean_ms": 1.1637967321439646,
+          "inference_batch_p95_ms": 8.690252073574811,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116411392
+        },
+        {
+          "wall_seconds": 6.6788009669980966,
+          "inference_batch_mean_ms": 1.161943610641174,
+          "inference_batch_p95_ms": 8.653399493778124,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116483584
+        },
+        {
+          "wall_seconds": 6.595214652013965,
+          "inference_batch_mean_ms": 1.1650657004793175,
+          "inference_batch_p95_ms": 8.676955496775918,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116555776
+        },
+        {
+          "wall_seconds": 6.782945899001788,
+          "inference_batch_mean_ms": 1.1261250122333877,
+          "inference_batch_p95_ms": 8.482459158403799,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116627968
+        },
+        {
+          "wall_seconds": 6.663095238967799,
+          "inference_batch_mean_ms": 1.1411703369230963,
+          "inference_batch_p95_ms": 8.535542467143387,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116664320
+        },
+        {
+          "wall_seconds": 6.574668812972959,
+          "inference_batch_mean_ms": 1.15046479011653,
+          "inference_batch_p95_ms": 8.655334502691403,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116700672
+        },
+        {
+          "wall_seconds": 6.442682392022107,
+          "inference_batch_mean_ms": 1.1493391104158945,
+          "inference_batch_p95_ms": 8.615371264750138,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116737024
+        },
+        {
+          "wall_seconds": 6.531898100976832,
+          "inference_batch_mean_ms": 1.1450704757589847,
+          "inference_batch_p95_ms": 8.659394315327518,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 116773376
+        }
+      ]
+    },
+    "RAIN_original": {
+      "description": "Released RAIN",
+      "episodes": 100,
+      "successes": 43,
+      "success_rate": 0.43,
+      "success_wilson95": [
+        0.33733298524110106,
+        0.5278461045078768
+      ],
+      "collision_rate": 0.33,
+      "collision_wilson95": [
+        0.24563122734128034,
+        0.4269465620490947
+      ],
+      "timeout_rate": 0.24,
+      "mean_maximum_coverage": 0.625357577400282,
+      "mean_final_coverage": 0.5530666681285947,
+      "batch_statistics": [
+        {
+          "wall_seconds": 7.417725620034616,
+          "inference_batch_mean_ms": 2.3255526670254767,
+          "inference_batch_p95_ms": 17.58540682203602,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127877120
+        },
+        {
+          "wall_seconds": 6.787600922980346,
+          "inference_batch_mean_ms": 2.891631444217637,
+          "inference_batch_p95_ms": 22.78605446626898,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127913472
+        },
+        {
+          "wall_seconds": 3.9217805689550005,
+          "inference_batch_mean_ms": 2.271703064616304,
+          "inference_batch_p95_ms": 17.57823425286915,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127949824
+        },
+        {
+          "wall_seconds": 6.833207294985186,
+          "inference_batch_mean_ms": 2.3532613427960314,
+          "inference_batch_p95_ms": 17.634832768817432,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 127986176
+        },
+        {
+          "wall_seconds": 6.614958680002019,
+          "inference_batch_mean_ms": 2.24160526326159,
+          "inference_batch_p95_ms": 17.407879151869565,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128022528
+        },
+        {
+          "wall_seconds": 6.943519925989676,
+          "inference_batch_mean_ms": 2.260043524147477,
+          "inference_batch_p95_ms": 17.280368853244,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128058880
+        },
+        {
+          "wall_seconds": 6.835223697009496,
+          "inference_batch_mean_ms": 2.252306170121301,
+          "inference_batch_p95_ms": 17.319654315360822,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128095232
+        },
+        {
+          "wall_seconds": 6.77591211796971,
+          "inference_batch_mean_ms": 2.2903440354275517,
+          "inference_batch_p95_ms": 17.38062151998747,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128131584
+        },
+        {
+          "wall_seconds": 6.649770118005108,
+          "inference_batch_mean_ms": 2.2811183729209006,
+          "inference_batch_p95_ms": 17.481314649921842,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128167936
+        },
+        {
+          "wall_seconds": 6.802389790012967,
+          "inference_batch_mean_ms": 2.274237420060672,
+          "inference_batch_p95_ms": 17.54719785240013,
+          "episodes": 10,
+          "max_memory_allocated_bytes": 128204288
+        }
+      ]
+    }
+  },
+  "new_RNRDP": {
+    "status": "complete",
+    "policy": "RNRDP_scratch_official_state",
+    "episodes": 100,
+    "successes": 35,
+    "success_rate": 0.35,
+    "success_wilson95": [
+      0.26364248243097527,
+      0.44745556703112027
+    ],
+    "collision_rate": 0.26,
+    "timeout_rate": 0.39,
+    "mean_maximum_coverage": 0.6512848480790854,
+    "mean_final_coverage": 0.5138666668627411,
+    "fingerprints": {
+      "before": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742",
+      "after": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742"
+    },
+    "optimizer_updates_during_test": 0,
+    "paired_initial_states_equal_to_previous_100_layouts": true,
+    "batch_statistics": [
+      {
+        "wall_seconds": 12.597893965023104,
+        "inference_batch_mean_ms": 18.67396857123822,
+        "inference_batch_p95_ms": 16.406429884955287,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30088704
+      },
+      {
+        "wall_seconds": 12.131142241996713,
+        "inference_batch_mean_ms": 18.97366605233401,
+        "inference_batch_p95_ms": 20.6205014284933,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30160896
+      },
+      {
+        "wall_seconds": 11.711760446021799,
+        "inference_batch_mean_ms": 17.616949864604976,
+        "inference_batch_p95_ms": 15.884489892050624,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30233088
+      },
+      {
+        "wall_seconds": 11.797390213992912,
+        "inference_batch_mean_ms": 17.931356873887125,
+        "inference_batch_p95_ms": 16.82363016589079,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30305280
+      },
+      {
+        "wall_seconds": 11.65645614604,
+        "inference_batch_mean_ms": 17.81042235525092,
+        "inference_batch_p95_ms": 16.191991031519134,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30377472
+      },
+      {
+        "wall_seconds": 11.789107513963245,
+        "inference_batch_mean_ms": 17.677461972925812,
+        "inference_batch_p95_ms": 16.168853687122464,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30449664
+      },
+      {
+        "wall_seconds": 11.816154517990071,
+        "inference_batch_mean_ms": 17.55634227738483,
+        "inference_batch_p95_ms": 16.278793651144948,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30521856
+      },
+      {
+        "wall_seconds": 14.285700176027603,
+        "inference_batch_mean_ms": 23.628155254700687,
+        "inference_batch_p95_ms": 22.088756161974736,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30594048
+      },
+      {
+        "wall_seconds": 14.029479317017831,
+        "inference_batch_mean_ms": 23.714463442738634,
+        "inference_batch_p95_ms": 21.517392725218084,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30666240
+      },
+      {
+        "wall_seconds": 11.953235065971967,
+        "inference_batch_mean_ms": 17.95821490493836,
+        "inference_batch_p95_ms": 16.71040286310017,
+        "episodes": 10,
+        "max_memory_allocated_bytes": 30738432
+      }
+    ],
+    "checkpoint_sha256": "c3f1aa99fd941eaf65c86da9ef1c6df2c00504584620280a54c7395463901541",
+    "training_iterations": 100000,
+    "selected_checkpoint_iteration": 90000,
+    "protocol_sha256": "8497dacb6d8e1415c7fb318dc0020b671462f71d0d821f864874eb1148ff1f98"
+  }
+}

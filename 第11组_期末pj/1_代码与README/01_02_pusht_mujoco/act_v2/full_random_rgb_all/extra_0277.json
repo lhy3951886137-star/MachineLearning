@@ -1,0 +1,11 @@
+{
+  "uid": "extra_0277",
+  "source_group": "extra",
+  "seed": 30010353,
+  "frames": 1991,
+  "partition": "train",
+  "rgb_rel": "full_random_rgb_all/extra_0277_rgb.npy",
+  "meta_rel": "full_random_rgb_all/extra_0277.npz",
+  "max_replay_error": 0.0,
+  "rgb_bytes": 195723392
+}

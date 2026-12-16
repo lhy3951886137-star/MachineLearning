@@ -1,0 +1,2 @@
+# Additional official noise schedulers for the conditional diffusion comparison.
+diffusers==0.35.1

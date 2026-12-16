@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "files": 432,
+  "videos": 137,
+  "optimizer_updates": 0,
+  "report": "DIRECT_EVAL_REPORT.md",
+  "source_model_hashes": {
+    "vendor/official_ppo.pt": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+    "vendor/nonofficial_act/model.safetensors": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930"
+  },
+  "raw_episodes": 200,
+  "inventory": "direct_download_inventory.json"
+}

@@ -1,0 +1,16 @@
+{
+  "common.py": "6023c6c8aa89615f1c7c10106af79229c95de870580f4b8316fc9b94c756db9c",
+  "native_preflight.py": "01c8cc5fe01cd973f0f1a0c8d7b07b682b64154321c1941f87211a503abf84bf",
+  "official_ppo.py": "5dfe109c10b0f3a4244af91797485ca403d6bdefc5576fa63ce8a430dfae21f3",
+  "logs/native_preflight_offline_runtime.log": "766adba6d4f6409a0dc92c696c86fec8300a9f18759d0ff3771074dd52dffea8",
+  "preflight/native_progress.json": "d053c1678b9a587221bffadb434f1665ee22b0682e10d363c170132f827744be",
+  "preflight/native_initial_batch_3.npz": "910246e2aac2bdd38630272fc3f9f65f9cfd97b13cf777bd15078365fe3e8990",
+  "preflight/native_initial_batch_4.npz": "17ab4c9e4e42e4e46c7fbcaafcca58acf000e2d25aea5efcaf5107bfde56756a",
+  "preflight/native_initial_batch_1.npz": "5643c924f04974022c1c8b36a0910fe30bfa2a8c76e46af9c580c6c7eba59ba2",
+  "preflight/native_initial_batch_0.npz": "0014fe02cf207a2845976675b7ff41cb79c334b2ff959a4655861c910220e8a6",
+  "preflight/native_official_result.json": "1b0b38b382e0abd581edf83978e063d8ba6616c8461c60370eb2b0bed6270be4",
+  "preflight/native_initial_batch_2.npz": "b8110e02f8b428f5d50f57babfbb3339760d52169d43b0f3313bc4ccdb925982",
+  "preflight/initialization_audit.json": "ce9f837df79c5e0af6ca472da159967a0316014d40ed9179f4bae3fc591f9919",
+  "preflight/device_binding.json": "1154e62c6cf6d3fb51601723bcec71b2106cf857b350f730d8adbd567fe4ad16",
+  "preflight/native_official_seed_2300000.mp4": "b21b941fc7f9c27a47a812a7adc901cbb6ed6a7e3a7f0195f90cac3b3da8f65f"
+}

@@ -1,0 +1,15 @@
+{
+  "step": 38760,
+  "total_steps": 38760,
+  "epoch": 120,
+  "total_epochs": 120,
+  "loss": 3.64896821975708,
+  "lr": 0.0,
+  "best_validation_mean_world_px": 0.3781087100505829,
+  "best_epoch": 102,
+  "elapsed_seconds": 3556.024354696274,
+  "updated_unix": 1793925771.1042747,
+  "physical_gpu": 4,
+  "model": "D3_visual_keypoint_estimator",
+  "training_seed": 42
+}

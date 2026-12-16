@@ -1,0 +1,2164 @@
+{
+  "cohort": "910000-910049 final paired environment test",
+  "n_per_policy": 50,
+  "results": {
+    "A0": {
+      "title": "原RGB-ACT",
+      "role": "primary",
+      "n": 50,
+      "checkpoint_sha256": "69aed9988490ed94e300b92f67cbf229c20d16e5659497c92298c8c794cf33c0",
+      "alias_of": null,
+      "canonical_model": "A0",
+      "point_estimates": {
+        "success": 0.22,
+        "max_coverage": 0.6294630955857982,
+        "final_coverage": 0.48910347140863114,
+        "pusher_direction_reversals": 12.52,
+        "action_total_variation_px": 2456.887481442678,
+        "coverage_cumulative_decline": 0.3887794154751019,
+        "block_angular_velocity_total_variation_rad_s": 9.776170070310126,
+        "reversals_per100steps": 4.297056863171732,
+        "action_TV_per100steps_px": 903.2686097902773,
+        "coverage_decline_per100steps": 0.139521629512828,
+        "angular_velocity_TV_per100steps": 3.478501621057914,
+        "inference_latency_ms": 17.841867873404556,
+        "steps": 275.82,
+        "final_translation_px": 79.64663571209248,
+        "final_rotation_deg": 38.345507113400984,
+        "pusher_path_length_px": 1859.2206885622657,
+        "angular_velocity_rms_rad_s": 0.1912173045415643
+      },
+      "ci95": {
+        "success": [
+          0.1275391597021442,
+          0.3524154958125367
+        ],
+        "max_coverage": [
+          0.5209774825296009,
+          0.7344602133274429
+        ],
+        "final_coverage": [
+          0.3820516139851998,
+          0.597260772739159
+        ],
+        "pusher_direction_reversals": [
+          9.08,
+          16.44
+        ],
+        "action_total_variation_px": [
+          2247.1293857843916,
+          2661.661790167376
+        ],
+        "coverage_cumulative_decline": [
+          0.29424875330941136,
+          0.4838792037074191
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          7.839653536316447,
+          11.955784376958972
+        ],
+        "reversals_per100steps": [
+          3.183669387696056,
+          5.5819419383289395
+        ],
+        "action_TV_per100steps_px": [
+          834.6264958756235,
+          967.9265771373757
+        ],
+        "coverage_decline_per100steps": [
+          0.108389967888999,
+          0.17088093603194682
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.8592168587757523,
+          4.165598584182438
+        ],
+        "inference_latency_ms": [
+          17.44993036548401,
+          18.28542438280386
+        ],
+        "steps": [
+          261.56,
+          288.84049999999996
+        ],
+        "final_translation_px": [
+          52.53331150634185,
+          109.0782624709859
+        ],
+        "final_rotation_deg": [
+          24.139103987925083,
+          53.739104187239235
+        ],
+        "pusher_path_length_px": [
+          1693.8841271106114,
+          2019.696488548513
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.16860494088361888,
+          0.2145245941997208
+        ]
+      },
+      "failed_episodes": 39,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/A0",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round3_20261103/frozen/rgb_n164_k16_s0/best.pt",
+      "observation": "single RGB+pusher"
+    },
+    "A1": {
+      "title": "原State-ACT（真值状态参考）",
+      "role": "primary",
+      "n": 50,
+      "checkpoint_sha256": "597d1a2519a6f25b691549e6db0c8941c7e72a9886a69d66c6e5b28db4cf67b5",
+      "alias_of": null,
+      "canonical_model": "A1",
+      "point_estimates": {
+        "success": 0.54,
+        "max_coverage": 0.8856802966360058,
+        "final_coverage": 0.8811077665570097,
+        "pusher_direction_reversals": 8.94,
+        "action_total_variation_px": 1844.4088211439177,
+        "coverage_cumulative_decline": 0.10917099754038911,
+        "block_angular_velocity_total_variation_rad_s": 4.5663033624355345,
+        "reversals_per100steps": 3.388642231414147,
+        "action_TV_per100steps_px": 862.0560233049241,
+        "coverage_decline_per100steps": 0.047632464866509044,
+        "angular_velocity_TV_per100steps": 2.2348030865891326,
+        "inference_latency_ms": 12.862567637302968,
+        "steps": 222.46,
+        "final_translation_px": 10.536632470780866,
+        "final_rotation_deg": 6.374328138897215,
+        "pusher_path_length_px": 1462.487971717017,
+        "angular_velocity_rms_rad_s": 0.20181260813518823
+      },
+      "ci95": {
+        "success": [
+          0.40398871399157477,
+          0.6703034780777566
+        ],
+        "max_coverage": [
+          0.8181870460716645,
+          0.9386250728032145
+        ],
+        "final_coverage": [
+          0.814209818118778,
+          0.9335171337617066
+        ],
+        "pusher_direction_reversals": [
+          6.3,
+          11.98
+        ],
+        "action_total_variation_px": [
+          1649.203077821952,
+          2048.69055392648
+        ],
+        "coverage_cumulative_decline": [
+          0.07131898683607456,
+          0.1499878156116131
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          3.9829031496252107,
+          5.138178575319845
+        ],
+        "reversals_per100steps": [
+          2.5474428595662455,
+          4.366068905312352
+        ],
+        "action_TV_per100steps_px": [
+          805.6364645299319,
+          918.6431620556464
+        ],
+        "coverage_decline_per100steps": [
+          0.0310428196354234,
+          0.06668056724943695
+        ],
+        "angular_velocity_TV_per100steps": [
+          1.9581115000000626,
+          2.5070179902578533
+        ],
+        "inference_latency_ms": [
+          12.223572944481651,
+          13.611055132309582
+        ],
+        "steps": [
+          199.2795,
+          244.98049999999998
+        ],
+        "final_translation_px": [
+          2.7575604256556603,
+          20.68541761173591
+        ],
+        "final_rotation_deg": [
+          1.4333401467216946,
+          14.194421430038933
+        ],
+        "pusher_path_length_px": [
+          1320.2212074506426,
+          1608.309532975237
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.17542936025504735,
+          0.22976312426714726
+        ]
+      },
+      "failed_episodes": 23,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/A1",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round3_20261103/frozen/state_n164_k16_s0/best.pt",
+      "observation": "true5D state encoded6D"
+    },
+    "D0": {
+      "title": "官方外部预训练RGB-DP",
+      "role": "primary_external_reference",
+      "n": 50,
+      "checkpoint_sha256": "5c668509e311710b03f73fbf8ca7e8986224ce09337ce5ef924326ab68f28194",
+      "alias_of": null,
+      "canonical_model": "D0",
+      "point_estimates": {
+        "success": 0.52,
+        "max_coverage": 0.8133375088290768,
+        "final_coverage": 0.736760112727444,
+        "pusher_direction_reversals": 3.54,
+        "action_total_variation_px": 2352.4705307165027,
+        "coverage_cumulative_decline": 0.399397635849836,
+        "block_angular_velocity_total_variation_rad_s": 8.204189159336394,
+        "reversals_per100steps": 1.4127874587822646,
+        "action_TV_per100steps_px": 975.805922582723,
+        "coverage_decline_per100steps": 0.15724174967107216,
+        "angular_velocity_TV_per100steps": 3.4618877930933625,
+        "inference_latency_ms": 1280.7002980156894,
+        "steps": 240.16,
+        "final_translation_px": 29.08460171412276,
+        "final_rotation_deg": 19.657973916133848,
+        "pusher_path_length_px": 2087.6505686645683,
+        "angular_velocity_rms_rad_s": 0.24910290292837522
+      },
+      "ci95": {
+        "success": [
+          0.38511744890044614,
+          0.6520286471342196
+        ],
+        "max_coverage": [
+          0.7361370748342136,
+          0.8817368143446068
+        ],
+        "final_coverage": [
+          0.6409758307999587,
+          0.8253193517694729
+        ],
+        "pusher_direction_reversals": [
+          2.88,
+          4.24
+        ],
+        "action_total_variation_px": [
+          2119.06659333269,
+          2569.910502296768
+        ],
+        "coverage_cumulative_decline": [
+          0.3223233036747821,
+          0.47572411846144125
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          7.145239759260712,
+          9.282525889627486
+        ],
+        "reversals_per100steps": [
+          1.1950428092038612,
+          1.6331674433817052
+        ],
+        "action_TV_per100steps_px": [
+          935.1847012489661,
+          1014.4199194052401
+        ],
+        "coverage_decline_per100steps": [
+          0.13119221258207628,
+          0.1828249898882724
+        ],
+        "angular_velocity_TV_per100steps": [
+          3.0757189871850033,
+          3.8764253675640705
+        ],
+        "inference_latency_ms": [
+          1278.9810517893961,
+          1282.5941100189325
+        ],
+        "steps": [
+          218.4395,
+          259.98
+        ],
+        "final_translation_px": [
+          15.42172988960588,
+          44.75321105398641
+        ],
+        "final_rotation_deg": [
+          9.498683340083522,
+          31.404661404408262
+        ],
+        "pusher_path_length_px": [
+          1882.0951366915954,
+          2282.6005212588752
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.22210270546228694,
+          0.27784109017571024
+        ]
+      },
+      "failed_episodes": 24,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D0",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/public/D0_ema.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    },
+    "D1": {
+      "title": "标准RGB-DP",
+      "role": "primary",
+      "n": 50,
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "alias_of": null,
+      "canonical_model": "D1",
+      "point_estimates": {
+        "success": 0.68,
+        "max_coverage": 0.8755231018090961,
+        "final_coverage": 0.8463837541198345,
+        "pusher_direction_reversals": 2.62,
+        "action_total_variation_px": 2185.5665728089175,
+        "coverage_cumulative_decline": 0.30839316058849453,
+        "block_angular_velocity_total_variation_rad_s": 7.4887778810273,
+        "reversals_per100steps": 1.1871000473232614,
+        "action_TV_per100steps_px": 997.5162106832868,
+        "coverage_decline_per100steps": 0.12579065732058534,
+        "angular_velocity_TV_per100steps": 3.268230150319155,
+        "inference_latency_ms": 1328.236482308788,
+        "steps": 216.74,
+        "final_translation_px": 17.018576722880844,
+        "final_rotation_deg": 8.874008193571534,
+        "pusher_path_length_px": 1969.8683600489665,
+        "angular_velocity_rms_rad_s": 0.24879861604104359
+      },
+      "ci95": {
+        "success": [
+          0.5418970269185592,
+          0.7924178373934316
+        ],
+        "max_coverage": [
+          0.8090021167666551,
+          0.9299515223789953
+        ],
+        "final_coverage": [
+          0.7697707783113474,
+          0.9129125347198115
+        ],
+        "pusher_direction_reversals": [
+          1.92,
+          3.48
+        ],
+        "action_total_variation_px": [
+          1936.7859247385218,
+          2436.386650536488
+        ],
+        "coverage_cumulative_decline": [
+          0.2241125010375816,
+          0.3973578362790211
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          6.113288496151443,
+          9.003493057499394
+        ],
+        "reversals_per100steps": [
+          0.9144637190038035,
+          1.5009091663478726
+        ],
+        "action_TV_per100steps_px": [
+          955.1359487127368,
+          1038.4689816727564
+        ],
+        "coverage_decline_per100steps": [
+          0.09585002209689088,
+          0.1567339519828556
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.8779230079013587,
+          3.6926222755599234
+        ],
+        "inference_latency_ms": [
+          1326.6689834395609,
+          1330.3813142070635
+        ],
+        "steps": [
+          195.3795,
+          237.2
+        ],
+        "final_translation_px": [
+          5.187328840076184,
+          33.26683791236385
+        ],
+        "final_rotation_deg": [
+          2.7886869444800477,
+          17.329014963039157
+        ],
+        "pusher_path_length_px": [
+          1746.611632510215,
+          2191.728190221023
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.223025356985189,
+          0.2740722924071075
+        ]
+      },
+      "failed_episodes": 16,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D1",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D1_rgb_cnn_s42/best.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    },
+    "D3": {
+      "title": "预测关键点DP",
+      "role": "primary",
+      "n": 50,
+      "checkpoint_sha256": "5a41d505ca73397269f39d50c84a84501f0eaf7f223f1ec208e16325075f4514",
+      "alias_of": null,
+      "canonical_model": "D3",
+      "point_estimates": {
+        "success": 0.72,
+        "max_coverage": 0.9069682377478024,
+        "final_coverage": 0.8690237500297273,
+        "pusher_direction_reversals": 3.46,
+        "action_total_variation_px": 2087.1711219749855,
+        "coverage_cumulative_decline": 0.3333807238296847,
+        "block_angular_velocity_total_variation_rad_s": 6.85341667138485,
+        "reversals_per100steps": 1.4587742329361748,
+        "action_TV_per100steps_px": 997.9493045990415,
+        "coverage_decline_per100steps": 0.14181357641453726,
+        "angular_velocity_TV_per100steps": 3.1901426086025766,
+        "inference_latency_ms": 1286.8151657658077,
+        "steps": 207.78,
+        "final_translation_px": 14.867886578032678,
+        "final_rotation_deg": 6.6630641005719955,
+        "pusher_path_length_px": 1844.0953123540926,
+        "angular_velocity_rms_rad_s": 0.24481362947796753
+      },
+      "ci95": {
+        "success": [
+          0.5833487630404344,
+          0.8252582933408878
+        ],
+        "max_coverage": [
+          0.849158777551464,
+          0.9507322072874574
+        ],
+        "final_coverage": [
+          0.8014285497371613,
+          0.9250022445070176
+        ],
+        "pusher_direction_reversals": [
+          2.56,
+          4.52
+        ],
+        "action_total_variation_px": [
+          1841.5763271047151,
+          2333.687154473504
+        ],
+        "coverage_cumulative_decline": [
+          0.2401128103205905,
+          0.43029446714559766
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          5.453002876067758,
+          8.514928474487503
+        ],
+        "reversals_per100steps": [
+          1.1517199683091328,
+          1.8009423244495208
+        ],
+        "action_TV_per100steps_px": [
+          948.2249219751573,
+          1042.9236945214673
+        ],
+        "coverage_decline_per100steps": [
+          0.10620367599401058,
+          0.17769344197049045
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.75709812470026,
+          3.688061149757865
+        ],
+        "inference_latency_ms": [
+          1285.5363492507136,
+          1288.4447950299616
+        ],
+        "steps": [
+          186.38,
+          228.96099999999998
+        ],
+        "final_translation_px": [
+          3.4428497091513743,
+          29.78207656793283
+        ],
+        "final_rotation_deg": [
+          1.65192949368356,
+          14.275274160457505
+        ],
+        "pusher_path_length_px": [
+          1633.4678092611248,
+          2054.4492453292796
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.21911512731508442,
+          0.27131540899143436
+        ]
+      },
+      "failed_episodes": 14,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D3",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D3_predicted_keypoint_dp_s42/best.pt",
+      "observation": "two causal CNN-predicted9 keypoints+pusher; no true object pose"
+    },
+    "D1C": {
+      "title": "D1C开发选中模型",
+      "role": "primary_selected_pipeline",
+      "n": 50,
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "alias_of": "D1",
+      "canonical_model": "D1",
+      "point_estimates": {
+        "success": 0.68,
+        "max_coverage": 0.8755231018090961,
+        "final_coverage": 0.8463837541198345,
+        "pusher_direction_reversals": 2.62,
+        "action_total_variation_px": 2185.5665728089175,
+        "coverage_cumulative_decline": 0.30839316058849453,
+        "block_angular_velocity_total_variation_rad_s": 7.4887778810273,
+        "reversals_per100steps": 1.1871000473232614,
+        "action_TV_per100steps_px": 997.5162106832868,
+        "coverage_decline_per100steps": 0.12579065732058534,
+        "angular_velocity_TV_per100steps": 3.268230150319155,
+        "inference_latency_ms": 1328.236482308788,
+        "steps": 216.74,
+        "final_translation_px": 17.018576722880844,
+        "final_rotation_deg": 8.874008193571534,
+        "pusher_path_length_px": 1969.8683600489665,
+        "angular_velocity_rms_rad_s": 0.24879861604104359
+      },
+      "ci95": {
+        "success": [
+          0.5418970269185592,
+          0.7924178373934316
+        ],
+        "max_coverage": [
+          0.8090021167666551,
+          0.9299515223789953
+        ],
+        "final_coverage": [
+          0.7697707783113474,
+          0.9129125347198115
+        ],
+        "pusher_direction_reversals": [
+          1.92,
+          3.48
+        ],
+        "action_total_variation_px": [
+          1936.7859247385218,
+          2436.386650536488
+        ],
+        "coverage_cumulative_decline": [
+          0.2241125010375816,
+          0.3973578362790211
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          6.113288496151443,
+          9.003493057499394
+        ],
+        "reversals_per100steps": [
+          0.9144637190038035,
+          1.5009091663478726
+        ],
+        "action_TV_per100steps_px": [
+          955.1359487127368,
+          1038.4689816727564
+        ],
+        "coverage_decline_per100steps": [
+          0.09585002209689088,
+          0.1567339519828556
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.8779230079013587,
+          3.6926222755599234
+        ],
+        "inference_latency_ms": [
+          1326.6689834395609,
+          1330.3813142070635
+        ],
+        "steps": [
+          195.3795,
+          237.2
+        ],
+        "final_translation_px": [
+          5.187328840076184,
+          33.26683791236385
+        ],
+        "final_rotation_deg": [
+          2.7886869444800477,
+          17.329014963039157
+        ],
+        "pusher_path_length_px": [
+          1746.611632510215,
+          2191.728190221023
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.223025356985189,
+          0.2740722924071075
+        ]
+      },
+      "failed_episodes": 16,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D1",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D1C_rgb_cnn_cont_s42/best.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    },
+    "D2": {
+      "title": "D2开发选中模型",
+      "role": "primary_selected_pipeline",
+      "n": 50,
+      "checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+      "alias_of": "D1",
+      "canonical_model": "D1",
+      "point_estimates": {
+        "success": 0.68,
+        "max_coverage": 0.8755231018090961,
+        "final_coverage": 0.8463837541198345,
+        "pusher_direction_reversals": 2.62,
+        "action_total_variation_px": 2185.5665728089175,
+        "coverage_cumulative_decline": 0.30839316058849453,
+        "block_angular_velocity_total_variation_rad_s": 7.4887778810273,
+        "reversals_per100steps": 1.1871000473232614,
+        "action_TV_per100steps_px": 997.5162106832868,
+        "coverage_decline_per100steps": 0.12579065732058534,
+        "angular_velocity_TV_per100steps": 3.268230150319155,
+        "inference_latency_ms": 1328.236482308788,
+        "steps": 216.74,
+        "final_translation_px": 17.018576722880844,
+        "final_rotation_deg": 8.874008193571534,
+        "pusher_path_length_px": 1969.8683600489665,
+        "angular_velocity_rms_rad_s": 0.24879861604104359
+      },
+      "ci95": {
+        "success": [
+          0.5418970269185592,
+          0.7924178373934316
+        ],
+        "max_coverage": [
+          0.8090021167666551,
+          0.9299515223789953
+        ],
+        "final_coverage": [
+          0.7697707783113474,
+          0.9129125347198115
+        ],
+        "pusher_direction_reversals": [
+          1.92,
+          3.48
+        ],
+        "action_total_variation_px": [
+          1936.7859247385218,
+          2436.386650536488
+        ],
+        "coverage_cumulative_decline": [
+          0.2241125010375816,
+          0.3973578362790211
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          6.113288496151443,
+          9.003493057499394
+        ],
+        "reversals_per100steps": [
+          0.9144637190038035,
+          1.5009091663478726
+        ],
+        "action_TV_per100steps_px": [
+          955.1359487127368,
+          1038.4689816727564
+        ],
+        "coverage_decline_per100steps": [
+          0.09585002209689088,
+          0.1567339519828556
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.8779230079013587,
+          3.6926222755599234
+        ],
+        "inference_latency_ms": [
+          1326.6689834395609,
+          1330.3813142070635
+        ],
+        "steps": [
+          195.3795,
+          237.2
+        ],
+        "final_translation_px": [
+          5.187328840076184,
+          33.26683791236385
+        ],
+        "final_rotation_deg": [
+          2.7886869444800477,
+          17.329014963039157
+        ],
+        "pusher_path_length_px": [
+          1746.611632510215,
+          2191.728190221023
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.223025356985189,
+          0.2740722924071075
+        ]
+      },
+      "failed_episodes": 16,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D1",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/runs/D2_rgb_cnn_neargoal_s42/best.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    },
+    "D1C_last": {
+      "title": "D1C固定10000步末轮诊断",
+      "role": "predeclared_fixed_budget_diagnostic",
+      "n": 50,
+      "checkpoint_sha256": "69b667aa5db4af1dcdc3c91a81e166c96712aece2223125d29405962257b112c",
+      "alias_of": null,
+      "canonical_model": "D1C_last",
+      "point_estimates": {
+        "success": 0.62,
+        "max_coverage": 0.9160751479723777,
+        "final_coverage": 0.8422582406317494,
+        "pusher_direction_reversals": 3.44,
+        "action_total_variation_px": 2233.4263682804485,
+        "coverage_cumulative_decline": 0.450291548952483,
+        "block_angular_velocity_total_variation_rad_s": 7.602090740624241,
+        "reversals_per100steps": 1.3659246553495614,
+        "action_TV_per100steps_px": 979.2508478540117,
+        "coverage_decline_per100steps": 0.17507741663760062,
+        "angular_velocity_TV_per100steps": 3.221311716479189,
+        "inference_latency_ms": 1286.9360695066198,
+        "steps": 231.0,
+        "final_translation_px": 12.55092086695737,
+        "final_rotation_deg": 9.64776972447026,
+        "pusher_path_length_px": 2013.4235075186286,
+        "angular_velocity_rms_rad_s": 0.24260165191369543
+      },
+      "ci95": {
+        "success": [
+          0.4815044693099298,
+          0.7413721068980641
+        ],
+        "max_coverage": [
+          0.8828729575386822,
+          0.9436736265987071
+        ],
+        "final_coverage": [
+          0.7770090485234865,
+          0.8980819776911382
+        ],
+        "pusher_direction_reversals": [
+          2.68,
+          4.34
+        ],
+        "action_total_variation_px": [
+          2022.949208793422,
+          2431.4269367266597
+        ],
+        "coverage_cumulative_decline": [
+          0.3614820250824616,
+          0.5380500356155707
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          6.440482693735021,
+          8.874225725071362
+        ],
+        "reversals_per100steps": [
+          1.1060153538461783,
+          1.6769030046996705
+        ],
+        "action_TV_per100steps_px": [
+          944.3628353279943,
+          1013.8738346037709
+        ],
+        "coverage_decline_per100steps": [
+          0.14144195746439198,
+          0.20827309571435876
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.9015666031387837,
+          3.580210941624227
+        ],
+        "inference_latency_ms": [
+          1283.137062117839,
+          1291.3663885099809
+        ],
+        "steps": [
+          208.67950000000002,
+          251.54099999999997
+        ],
+        "final_translation_px": [
+          6.402002047057733,
+          20.414554644456018
+        ],
+        "final_rotation_deg": [
+          2.8143739385839157,
+          18.337990223089477
+        ],
+        "pusher_path_length_px": [
+          1827.059114545434,
+          2189.373526722296
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.21483563923293936,
+          0.27139059460114
+        ]
+      },
+      "failed_episodes": 19,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D1C_last",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/final/frozen/D1C_step10000.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    },
+    "D2_last": {
+      "title": "D2固定10000步末轮诊断",
+      "role": "predeclared_fixed_budget_diagnostic",
+      "n": 50,
+      "checkpoint_sha256": "a3b29df300c354d99f9817afc43cae7e4d4005cabe6176929cf67a9e68549ca0",
+      "alias_of": null,
+      "canonical_model": "D2_last",
+      "point_estimates": {
+        "success": 0.32,
+        "max_coverage": 0.8522093993405926,
+        "final_coverage": 0.833882014511057,
+        "pusher_direction_reversals": 3.64,
+        "action_total_variation_px": 1960.0446858744538,
+        "coverage_cumulative_decline": 0.2253332149971159,
+        "block_angular_velocity_total_variation_rad_s": 6.779040553722322,
+        "reversals_per100steps": 1.3626866730662834,
+        "action_TV_per100steps_px": 756.7457029392473,
+        "coverage_decline_per100steps": 0.08269774682352779,
+        "angular_velocity_TV_per100steps": 2.5975185740013056,
+        "inference_latency_ms": 1278.6259243616555,
+        "steps": 265.5,
+        "final_translation_px": 20.542022528036522,
+        "final_rotation_deg": 19.538038883482272,
+        "pusher_path_length_px": 1724.2487868723274,
+        "angular_velocity_rms_rad_s": 0.21179218331398045
+      },
+      "ci95": {
+        "success": [
+          0.20758216260656845,
+          0.45810297308144077
+        ],
+        "max_coverage": [
+          0.7918381286053224,
+          0.9018104609122976
+        ],
+        "final_coverage": [
+          0.7676690599983333,
+          0.8886978387693637
+        ],
+        "pusher_direction_reversals": [
+          2.92,
+          4.42
+        ],
+        "action_total_variation_px": [
+          1777.7565333864927,
+          2135.7860820211263
+        ],
+        "coverage_cumulative_decline": [
+          0.15799848369017197,
+          0.30139438894196063
+        ],
+        "block_angular_velocity_total_variation_rad_s": [
+          5.412432331293246,
+          8.422552090138641
+        ],
+        "reversals_per100steps": [
+          1.0981891648956508,
+          1.654769122952608
+        ],
+        "action_TV_per100steps_px": [
+          699.4480010519264,
+          812.8733104810627
+        ],
+        "coverage_decline_per100steps": [
+          0.05842923963486599,
+          0.10915445550833433
+        ],
+        "angular_velocity_TV_per100steps": [
+          2.1459579964175517,
+          3.134078762717336
+        ],
+        "inference_latency_ms": [
+          1277.93543396741,
+          1279.3901647790065
+        ],
+        "steps": [
+          246.17950000000002,
+          282.24
+        ],
+        "final_translation_px": [
+          8.492051944226018,
+          36.320287807184144
+        ],
+        "final_rotation_deg": [
+          8.818484020467512,
+          32.05318633633561
+        ],
+        "pusher_path_length_px": [
+          1552.4100747554232,
+          1889.2699466008294
+        ],
+        "angular_velocity_rms_rad_s": [
+          0.18272126626238258,
+          0.24099261173863787
+        ]
+      },
+      "failed_episodes": 34,
+      "raw_result_folder": "/home/catlab/pusht_act_20261101/round4_dp_20261104/outputs/final/D2_last",
+      "model_checkpoint": "/home/catlab/pusht_act_20261101/round4_dp_20261104/final/frozen/D2_step10000.pt",
+      "observation": "RGB[t-1,t]+pusher[t-1,t]"
+    }
+  },
+  "paired_contrasts": [
+    {
+      "a": "D0",
+      "b": "A0",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": 0.3,
+          "ci95": [
+            0.12,
+            0.48
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.18387441324327866,
+          "ci95": [
+            0.07759694954725212,
+            0.29069151792314923
+          ]
+        },
+        "final_coverage": {
+          "difference": 0.24765664131881276,
+          "ci95": [
+            0.11560470766537641,
+            0.38107722474420064
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": -8.98,
+          "ci95": [
+            -12.68,
+            -5.66
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": -104.41695072617532,
+          "ci95": [
+            -428.26474516878307,
+            219.5886543922735
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.01061822037473411,
+          "ci95": [
+            -0.10398961396565501,
+            0.1283903665329728
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": -1.5719809109737328,
+          "ci95": [
+            -3.5805824299758293,
+            0.34551222594067965
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": -2.884269404389467,
+          "ci95": [
+            -4.124260076086295,
+            -1.785904733657004
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 72.53731279244586,
+          "ci95": [
+            -5.102735248389427,
+            149.26537320140122
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.01772012015824414,
+          "ci95": [
+            -0.015405032755624168,
+            0.052106253552451895
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.01661382796455289,
+          "ci95": [
+            -0.6784365619175403,
+            0.6243381566175074
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": 1262.8584301422848,
+          "ci95": [
+            1261.3288816205265,
+            1264.529406284201
+          ]
+        },
+        "steps": {
+          "difference": -35.66,
+          "ci95": [
+            -59.600500000000004,
+            -12.659000000000015
+          ]
+        },
+        "final_translation_px": {
+          "difference": -50.56203399796972,
+          "ci95": [
+            -77.95152419729001,
+            -24.664376146609175
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": -18.687533197267136,
+          "ci95": [
+            -37.24340713570345,
+            -0.1637107965849978
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 228.42988010230266,
+          "ci95": [
+            -49.159040879670385,
+            497.72187747169664
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": 0.05788559838681093,
+          "ci95": [
+            0.027759160944786303,
+            0.08952764203103009
+          ]
+        }
+      }
+    },
+    {
+      "a": "D1",
+      "b": "A0",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": 0.46,
+          "ci95": [
+            0.3,
+            0.62
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.246060006223298,
+          "ci95": [
+            0.12371785179925722,
+            0.36629054365783886
+          ]
+        },
+        "final_coverage": {
+          "difference": 0.3572802827112034,
+          "ci95": [
+            0.2301114885722056,
+            0.4844304840114278
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": -9.9,
+          "ci95": [
+            -13.96,
+            -6.3
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": -271.32090863376027,
+          "ci95": [
+            -578.4183454080605,
+            34.30757632705156
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": -0.08038625488660733,
+          "ci95": [
+            -0.20660606950031762,
+            0.05297264167751932
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": -2.287392189282828,
+          "ci95": [
+            -4.765868602125399,
+            0.10123892293418853
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": -3.109956815848471,
+          "ci95": [
+            -4.472739048887117,
+            -1.897841210069873
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 94.24760089300966,
+          "ci95": [
+            22.72881673584934,
+            168.15089061076054
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": -0.013730972192242669,
+          "ci95": [
+            -0.05445436960102533,
+            0.029330114068603773
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.21027147073876098,
+          "ci95": [
+            -0.9554713079797786,
+            0.5147428945261101
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": 1310.3946144353833,
+          "ci95": [
+            1308.9961257089183,
+            1312.316764816002
+          ]
+        },
+        "steps": {
+          "difference": -59.08,
+          "ci95": [
+            -81.7,
+            -36.46
+          ]
+        },
+        "final_translation_px": {
+          "difference": -62.628058989211624,
+          "ci95": [
+            -94.29711625716882,
+            -31.875233350682425
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": -29.47149891982945,
+          "ci95": [
+            -46.743588195611366,
+            -12.613207046061616
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 110.64767148670043,
+          "ci95": [
+            -164.38032343037443,
+            383.43311409248616
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": 0.05758131149947931,
+          "ci95": [
+            0.0325080612545467,
+            0.08322651013635747
+          ]
+        }
+      }
+    },
+    {
+      "a": "D1",
+      "b": "A1",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": 0.14,
+          "ci95": [
+            -0.02,
+            0.3
+          ]
+        },
+        "max_coverage": {
+          "difference": -0.010157194826909598,
+          "ci95": [
+            -0.08802138011587664,
+            0.0683241484754841
+          ]
+        },
+        "final_coverage": {
+          "difference": -0.03472401243717519,
+          "ci95": [
+            -0.12376061187316792,
+            0.05190167705913946
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": -6.32,
+          "ci95": [
+            -9.3005,
+            -3.68
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": 341.1577516650001,
+          "ci95": [
+            66.10839001598637,
+            605.808783478453
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.19922216304810544,
+          "ci95": [
+            0.1191833033380521,
+            0.2820386009172383
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": 2.922474518591764,
+          "ci95": [
+            1.5362199605519078,
+            4.423586416626005
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": -2.2015421840908855,
+          "ci95": [
+            -3.194971930166185,
+            -1.3193760181160632
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 135.46018737836258,
+          "ci95": [
+            70.84895459199929,
+            196.86471934708086
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.07815819245407632,
+          "ci95": [
+            0.051626071264822535,
+            0.10524008919994675
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": 1.0334270637300214,
+          "ci95": [
+            0.6108019007882373,
+            1.4960127779458299
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": 1315.3739146714852,
+          "ci95": [
+            1313.8770919564242,
+            1317.3124502527744
+          ]
+        },
+        "steps": {
+          "difference": -5.72,
+          "ci95": [
+            -32.36,
+            20.320499999999992
+          ]
+        },
+        "final_translation_px": {
+          "difference": 6.4819442520999795,
+          "ci95": [
+            -9.29664830389548,
+            24.49767551465035
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 2.4996800546743185,
+          "ci95": [
+            -7.815411047482744,
+            12.963791635597133
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 507.38038833194895,
+          "ci95": [
+            270.4865239207195,
+            730.6021852835395
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": 0.04698600790585541,
+          "ci95": [
+            0.01754238866054369,
+            0.07794736596907668
+          ]
+        }
+      }
+    },
+    {
+      "a": "D3",
+      "b": "D1",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": 0.04,
+          "ci95": [
+            -0.12,
+            0.2
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.031445135938706355,
+          "ci95": [
+            -0.05262413452527628,
+            0.1146216385635631
+          ]
+        },
+        "final_coverage": {
+          "difference": 0.022639995909892983,
+          "ci95": [
+            -0.07278212141659379,
+            0.1178740173371116
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": 0.84,
+          "ci95": [
+            -0.4,
+            2.1
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": -98.39545083393259,
+          "ci95": [
+            -386.5936654155356,
+            184.5420017215056
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.024987563241190162,
+          "ci95": [
+            -0.09949866679494948,
+            0.14908241537247882
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": -0.6353612096424484,
+          "ci95": [
+            -2.54831799084031,
+            1.2828022450607552
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": 0.27167418561291407,
+          "ci95": [
+            -0.1831830887053899,
+            0.7265099555960082
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 0.43309391575477774,
+          "ci95": [
+            -54.12867867812657,
+            51.873693715510036
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.016022919093951923,
+          "ci95": [
+            -0.02347535619775846,
+            0.056743727572345665
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.07808754171657713,
+          "ci95": [
+            -0.6856804979867778,
+            0.5322539259682562
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": -41.42131654298028,
+          "ci95": [
+            -42.9947449436299,
+            -40.13657272182271
+          ]
+        },
+        "steps": {
+          "difference": -8.96,
+          "ci95": [
+            -33.62,
+            15.8
+          ]
+        },
+        "final_translation_px": {
+          "difference": -2.1506901448481646,
+          "ci95": [
+            -22.167256324601066,
+            17.641072558003636
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": -2.2109440929995383,
+          "ci95": [
+            -12.848586011400961,
+            8.149051956020184
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": -125.77304769487371,
+          "ci95": [
+            -375.4512531844623,
+            124.06721355691123
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": -0.003984986563076078,
+          "ci95": [
+            -0.028677919878914226,
+            0.018888651790378602
+          ]
+        }
+      }
+    },
+    {
+      "a": "D3",
+      "b": "A1",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": 0.18,
+          "ci95": [
+            -0.02,
+            0.36
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.02128794111179676,
+          "ci95": [
+            -0.055279922779749524,
+            0.09889912744908602
+          ]
+        },
+        "final_coverage": {
+          "difference": -0.012084016527282202,
+          "ci95": [
+            -0.08196668322004147,
+            0.05438079108396995
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": -5.48,
+          "ci95": [
+            -8.580499999999999,
+            -2.64
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": 242.76230083106756,
+          "ci95": [
+            -32.04506245596295,
+            528.9544160629192
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.22420972628929559,
+          "ci95": [
+            0.13089643648816435,
+            0.3225961102747891
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": 2.287113308949315,
+          "ci95": [
+            0.7788491581995471,
+            4.0664638376748945
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": -1.9298679984779716,
+          "ci95": [
+            -2.9197753949189402,
+            -1.0239617770216376
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 135.89328129411737,
+          "ci95": [
+            61.80268814335969,
+            209.34072541807123
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.09418111154802823,
+          "ci95": [
+            0.060152698724903864,
+            0.12913673871331602
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": 0.9553395220134445,
+          "ci95": [
+            0.4037916473407109,
+            1.5822151191487572
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": 1273.9525981285049,
+          "ci95": [
+            1272.7829891481344,
+            1275.1936419145245
+          ]
+        },
+        "steps": {
+          "difference": -14.68,
+          "ci95": [
+            -42.721,
+            13.960999999999986
+          ]
+        },
+        "final_translation_px": {
+          "difference": 4.331254107251814,
+          "ci95": [
+            -9.789268307946571,
+            20.366565523985773
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 0.28873596167477894,
+          "ci95": [
+            -8.788262363482724,
+            9.432624104519522
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 381.60734063707525,
+          "ci95": [
+            152.51623145644982,
+            618.0255950452305
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": 0.043001021342779326,
+          "ci95": [
+            0.01600216310653456,
+            0.07334908012939557
+          ]
+        }
+      }
+    },
+    {
+      "a": "D2",
+      "b": "D1C",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": true,
+      "metrics": {
+        "success": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_coverage": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "steps": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_translation_px": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "a": "D1C_last",
+      "b": "D1",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": -0.06,
+          "ci95": [
+            -0.26,
+            0.12
+          ]
+        },
+        "max_coverage": {
+          "difference": 0.04055204616328157,
+          "ci95": [
+            -0.010050510053170274,
+            0.10426319208845983
+          ]
+        },
+        "final_coverage": {
+          "difference": -0.004125513488084969,
+          "ci95": [
+            -0.08343049690411689,
+            0.07644764298431739
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": 0.82,
+          "ci95": [
+            -0.18,
+            1.84
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": 47.859795471531086,
+          "ci95": [
+            -234.67168570003548,
+            337.6829642569652
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": 0.1418983883639885,
+          "ci95": [
+            0.05784279746662287,
+            0.23161702090846953
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": 0.11331285959694189,
+          "ci95": [
+            -1.2851415527032968,
+            1.3349069862385674
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": 0.17882460802630024,
+          "ci95": [
+            -0.18024318507949827,
+            0.5357627683023333
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": -18.265362829275134,
+          "ci95": [
+            -58.96123364264014,
+            22.807111489251522
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": 0.04928675931701527,
+          "ci95": [
+            0.020911248867863552,
+            0.07883471440950991
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.04691843383996542,
+          "ci95": [
+            -0.44346401678884106,
+            0.30219605119519544
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": -41.300412802168324,
+          "ci95": [
+            -44.98381030515848,
+            -36.990247950306305
+          ]
+        },
+        "steps": {
+          "difference": 14.26,
+          "ci95": [
+            -10.341999999999999,
+            39.180499999999995
+          ]
+        },
+        "final_translation_px": {
+          "difference": -4.467655855923477,
+          "ci95": [
+            -21.66984326555012,
+            9.448915072836465
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 0.7737615308987285,
+          "ci95": [
+            -10.408713009599966,
+            11.65476440569262
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": 43.55514746966232,
+          "ci95": [
+            -204.84983876639902,
+            298.2083603270808
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": -0.006196964127348206,
+          "ci95": [
+            -0.02759785691591228,
+            0.014141058161320054
+          ]
+        }
+      }
+    },
+    {
+      "a": "D2_last",
+      "b": "D1C_last",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": -0.3,
+          "ci95": [
+            -0.48,
+            -0.12
+          ]
+        },
+        "max_coverage": {
+          "difference": -0.0638657486317853,
+          "ci95": [
+            -0.12486874720660382,
+            -0.013675314766811938
+          ]
+        },
+        "final_coverage": {
+          "difference": -0.008376226120692625,
+          "ci95": [
+            -0.09137808174546638,
+            0.07316191027570669
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": 0.2,
+          "ci95": [
+            -0.62,
+            1.04
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": -273.3816824059948,
+          "ci95": [
+            -461.21649008170544,
+            -87.75647726358466
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": -0.2249583339553672,
+          "ci95": [
+            -0.3090158819754909,
+            -0.1418750834239545
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": -0.8230501869019187,
+          "ci95": [
+            -2.0816610268102576,
+            0.7264520076178034
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": -0.0032379822832779626,
+          "ci95": [
+            -0.3090066418489064,
+            0.3041484828662399
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": -222.50514491476446,
+          "ci95": [
+            -282.8471563904392,
+            -165.49557105716835
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": -0.09237966981407285,
+          "ci95": [
+            -0.12215071884896485,
+            -0.06251494832899059
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.623793142477883,
+          "ci95": [
+            -1.0517794546196961,
+            -0.09763914233166768
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": -8.310145144964254,
+          "ci95": [
+            -12.913606436745052,
+            -4.341683847413602
+          ]
+        },
+        "steps": {
+          "difference": 34.5,
+          "ci95": [
+            12.16,
+            57.220499999999994
+          ]
+        },
+        "final_translation_px": {
+          "difference": 7.9911016610791545,
+          "ci95": [
+            -6.133297293698769,
+            24.89195087493373
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 9.890269159012009,
+          "ci95": [
+            -2.0442506803257507,
+            22.94491057579917
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": -289.17472064630147,
+          "ci95": [
+            -456.0173831474614,
+            -124.20870834425969
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": -0.030809468599714996,
+          "ci95": [
+            -0.05171499456816775,
+            -0.009524974266842142
+          ]
+        }
+      }
+    },
+    {
+      "a": "D2_last",
+      "b": "D1",
+      "n": 50,
+      "initial_states_identical": true,
+      "same_canonical_policy": false,
+      "metrics": {
+        "success": {
+          "difference": -0.36,
+          "ci95": [
+            -0.5,
+            -0.22
+          ]
+        },
+        "max_coverage": {
+          "difference": -0.023313702468503762,
+          "ci95": [
+            -0.08507483012121689,
+            0.041091089004705844
+          ]
+        },
+        "final_coverage": {
+          "difference": -0.012501739608777603,
+          "ci95": [
+            -0.0778789384657974,
+            0.05491307773242916
+          ]
+        },
+        "pusher_direction_reversals": {
+          "difference": 1.02,
+          "ci95": [
+            0.12,
+            1.86
+          ]
+        },
+        "action_total_variation_px": {
+          "difference": -225.52188693446374,
+          "ci95": [
+            -423.5935554236652,
+            -24.751902420110152
+          ]
+        },
+        "coverage_cumulative_decline": {
+          "difference": -0.08305994559137864,
+          "ci95": [
+            -0.18033439519109856,
+            0.00545181529966834
+          ]
+        },
+        "block_angular_velocity_total_variation_rad_s": {
+          "difference": -0.7097373273049769,
+          "ci95": [
+            -2.016500768740015,
+            0.5629858270879643
+          ]
+        },
+        "reversals_per100steps": {
+          "difference": 0.17558662574302228,
+          "ci95": [
+            -0.12590704008592857,
+            0.46010175087655064
+          ]
+        },
+        "action_TV_per100steps_px": {
+          "difference": -240.77050774403963,
+          "ci95": [
+            -305.16397921878036,
+            -178.34490984526292
+          ]
+        },
+        "coverage_decline_per100steps": {
+          "difference": -0.04309291049705759,
+          "ci95": [
+            -0.07572779231770654,
+            -0.013088364796611018
+          ]
+        },
+        "angular_velocity_TV_per100steps": {
+          "difference": -0.6707115763178486,
+          "ci95": [
+            -1.1140696124485496,
+            -0.2267450877794949
+          ]
+        },
+        "inference_latency_ms": {
+          "difference": -49.61055794713258,
+          "ci95": [
+            -51.40207443055579,
+            -48.4464995327629
+          ]
+        },
+        "steps": {
+          "difference": 48.76,
+          "ci95": [
+            26.8795,
+            71.52099999999999
+          ]
+        },
+        "final_translation_px": {
+          "difference": 3.523445805155678,
+          "ci95": [
+            -8.725543459391725,
+            16.931188256886976
+          ]
+        },
+        "final_rotation_deg": {
+          "difference": 10.664030689910735,
+          "ci95": [
+            -1.7942803817584532,
+            23.414882397650786
+          ]
+        },
+        "pusher_path_length_px": {
+          "difference": -245.6195731766391,
+          "ci95": [
+            -417.8895150490993,
+            -72.05394544581591
+          ]
+        },
+        "angular_velocity_rms_rad_s": {
+          "difference": -0.0370064327270632,
+          "ci95": [
+            -0.06148474502131328,
+            -0.013280251151697672
+          ]
+        }
+      }
+    }
+  ],
+  "canonical_models": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C_last",
+    "D2_last"
+  ],
+  "label_order": [
+    "A0",
+    "A1",
+    "D0",
+    "D1",
+    "D3",
+    "D1C",
+    "D2",
+    "D1C_last",
+    "D2_last"
+  ],
+  "unique_execution_episodes": 350,
+  "raw_frame_and_trace_alignment_verified": true,
+  "all_initial_states_and_initial_RGB_identical": true,
+  "statistics": {
+    "metrics": [
+      "success",
+      "max_coverage",
+      "final_coverage",
+      "pusher_direction_reversals",
+      "action_total_variation_px",
+      "coverage_cumulative_decline",
+      "block_angular_velocity_total_variation_rad_s",
+      "reversals_per100steps",
+      "action_TV_per100steps_px",
+      "coverage_decline_per100steps",
+      "angular_velocity_TV_per100steps",
+      "inference_latency_ms",
+      "steps",
+      "final_translation_px",
+      "final_rotation_deg",
+      "pusher_path_length_px",
+      "angular_velocity_rms_rad_s"
+    ],
+    "mean_intervals": "paired-index percentile bootstrap10000 resamples,95%",
+    "success_intervals": "Wilson95%",
+    "bootstrap_seed": 20261107,
+    "paired_contrasts": [
+      [
+        "D0",
+        "A0"
+      ],
+      [
+        "D1",
+        "A0"
+      ],
+      [
+        "D1",
+        "A1"
+      ],
+      [
+        "D3",
+        "D1"
+      ],
+      [
+        "D3",
+        "A1"
+      ],
+      [
+        "D2",
+        "D1C"
+      ],
+      [
+        "D1C_last",
+        "D1"
+      ],
+      [
+        "D2_last",
+        "D1C_last"
+      ],
+      [
+        "D2_last",
+        "D1"
+      ]
+    ],
+    "alias_degenerate_interval": "exact identity, not evidence that two newly trained policies generalized equally",
+    "inference": "single-training-seed exploratory, no multiplicity-adjusted confirmatory claims"
+  },
+  "limitations": [
+    "single training seed family",
+    "D0 external pretraining overlaps local held-out demonstrations",
+    "ACT single observation versus DP two observations; different capacity/training budgets",
+    "D3 also uses masked padded loss and keypoint supervision",
+    "D1C/D2 selected checkpoints are aliases of D1; fixed-last diagnostics are separate"
+  ],
+  "model_selection_after_test": false
+}

@@ -1,0 +1,19 @@
+{
+  "status": "needs_attention",
+  "stage": "obstacle_PPO",
+  "optimizer_updates": 0,
+  "physical_gpu": 2,
+  "running": {},
+  "updated_beijing": "2026-11-16T15:57:03.487589+08:00",
+  "coordinator_pid": 65570,
+  "completed_training": [],
+  "registered_training": [
+    "ppo",
+    "ACT_official",
+    "ACT_transfer",
+    "ACT_official_corrected",
+    "ACT_transfer_corrected"
+  ],
+  "error": "AssertionError('obstacle_PPO failed or missing completion marker; see /home/catlab/maniskill_pusht_obstacles_20261116/logs/obstacle_PPO.log')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/catlab/maniskill_pusht_obstacles_20261116/run_pipeline.py\", line 79, in <module>\n    main()\n  File \"/home/catlab/maniskill_pusht_obstacles_20261116/run_pipeline.py\", line 72, in main\n    assert code == 0 and (ROOT/marker).exists(), f'{stage} failed or missing completion marker; see {log}'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: obstacle_PPO failed or missing completion marker; see /home/catlab/maniskill_pusht_obstacles_20261116/logs/obstacle_PPO.log\n"
+}

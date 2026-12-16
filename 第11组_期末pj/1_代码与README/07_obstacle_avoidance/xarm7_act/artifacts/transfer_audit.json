@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checkpoint_sha256": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930",
+  "repository": "shashuo0104/act-pusht",
+  "revision": "83ebfe795dc05ecf493aa202734ddd73e835bb3f",
+  "original_core_strict_load": true,
+  "original_state_dimension": 2,
+  "original_action_dimension": 2,
+  "new_state_dimension": 17,
+  "new_action_dimension": 7,
+  "retained_core_tensors": 226,
+  "reinitialized_tensors": [
+    "action_head.bias",
+    "action_head.weight",
+    "encoder_robot_state_input_proj.bias",
+    "encoder_robot_state_input_proj.weight",
+    "vae_encoder_action_input_proj.bias",
+    "vae_encoder_action_input_proj.weight",
+    "vae_encoder_robot_state_input_proj.bias",
+    "vae_encoder_robot_state_input_proj.weight"
+  ],
+  "retained_scalar_values": 51603584,
+  "total_new_core_scalar_values": 51629703,
+  "discarded_PushT_state_and_action_normalizers": true,
+  "image_normalization_retained": true,
+  "cameras": "source front/wrist adapted to target fixed front/side; resolution240->128; sinusoidal spatial positions",
+  "architecture": "source hidden512,heads8,encoder4,decoder1,VAEencoder4,FFN3200,latent32,chunk50 retained",
+  "official_core_source_sha256": "48ba3a2620198154b7b63948d14ebf76fa50da53efba194aedd76d9392c955ae",
+  "optimizer_steps": 0,
+  "limitation": "Shared tensor compatibility verified; this is transferred PushT ACT, not a pretrained xArm7 controller"
+}

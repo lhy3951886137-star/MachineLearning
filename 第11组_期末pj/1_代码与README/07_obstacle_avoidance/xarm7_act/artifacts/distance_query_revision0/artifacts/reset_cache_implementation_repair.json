@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "checked_beijing": "2026-11-16T11:07:50.900281+08:00",
+  "scope": "Only reset collision validation uses a fully-refreshed MjData copy; actual physics state, camera, actuator/controller and actor computation untouched",
+  "archive": "/home/catlab/xarm7_act_20261116/artifacts/reset_cache_revision0",
+  "protocol_sha256_unchanged": "0cb75dac7a70fa6234bfd8d17cda741e0f74f73a937545764d0e81a7770bb28b",
+  "old_environment_sha256": "d4f154642e756c11ea6a82c2a557aea182c15678a82419ff64f6ae83dc6db41b",
+  "new_environment_sha256": "f6845546e2a706c3d2b7c3bab6337a70044b720ae8cbae5b0d8f5771d05bd66c",
+  "original_unseal_sha256": "fd6ac55a28e35cd764dcba663ae759699654465b75562bb42cee20c465921c14",
+  "old_source_manifest_sha256": "c0b2f97fe2ade30654f5050b751af6318a82e78929e90454749bf36a1378428f",
+  "new_source_manifest_sha256": "927c617b364be6f01c4cc012f56e4daf38de606d8a0afb4495c5c7296cf006df",
+  "all_original_layouts_unchanged": true,
+  "existing_seven_results_preserved": true,
+  "initialization_checks": [
+    {
+      "seed": 1300000,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.03381306703241977,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300001,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.05,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300002,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.05,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300003,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.042991043883237004,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300004,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.03407284155624786,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300005,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.04867763460052104,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300006,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.05,
+      "original_initial_qpos_and_RGB_identical": true,
+      "saved_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300007,
+      "reset_collision_free": true,
+      "refreshed_clearance_m": 0.04636161715262208,
+      "actor_actions_previously_executed": 0
+    }
+  ],
+  "model_or_actor_reruns": 0,
+  "models_or_thresholds_changed": false,
+  "optimizer_updates": 0
+}

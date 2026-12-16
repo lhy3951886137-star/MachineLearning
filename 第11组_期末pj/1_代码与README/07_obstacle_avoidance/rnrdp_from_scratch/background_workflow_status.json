@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "finished_beijing": "2026-11-16T22:22:36.915340+08:00",
+  "network_required": false,
+  "training_restarted": false,
+  "delivery": "rnrdp_delivery.tar.gz",
+  "delivery_sha256": "fa89e20bae82471da2daad9485ee10a68fa13174cdaa023961b39bc55d767c78",
+  "result": {
+    "success_rate": 0.35,
+    "collision_rate": 0.26,
+    "timeout_rate": 0.39
+  }
+}

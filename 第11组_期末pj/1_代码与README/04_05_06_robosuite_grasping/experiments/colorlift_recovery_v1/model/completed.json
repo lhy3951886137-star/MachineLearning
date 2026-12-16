@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "steps": 5000,
+  "seconds": 314.34897446632385,
+  "best_validation_score": 0.06391182653605938,
+  "sampling_counts": {
+    "approach": 8875,
+    "precise_align": 53972,
+    "closing_contact": 54122,
+    "recovery": 54124,
+    "lift_hold": 8907
+  }
+}

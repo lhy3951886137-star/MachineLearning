@@ -1,0 +1,90 @@
+{
+  "description": "Released RAIN",
+  "episodes": 100,
+  "successes": 43,
+  "success_rate": 0.43,
+  "success_wilson95": [
+    0.33733298524110106,
+    0.5278461045078768
+  ],
+  "collision_rate": 0.33,
+  "collision_wilson95": [
+    0.24563122734128034,
+    0.4269465620490947
+  ],
+  "timeout_rate": 0.24,
+  "mean_maximum_coverage": 0.625357577400282,
+  "mean_final_coverage": 0.5530666681285947,
+  "batch_statistics": [
+    {
+      "wall_seconds": 7.417725620034616,
+      "inference_batch_mean_ms": 2.3255526670254767,
+      "inference_batch_p95_ms": 17.58540682203602,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 127877120
+    },
+    {
+      "wall_seconds": 6.787600922980346,
+      "inference_batch_mean_ms": 2.891631444217637,
+      "inference_batch_p95_ms": 22.78605446626898,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 127913472
+    },
+    {
+      "wall_seconds": 3.9217805689550005,
+      "inference_batch_mean_ms": 2.271703064616304,
+      "inference_batch_p95_ms": 17.57823425286915,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 127949824
+    },
+    {
+      "wall_seconds": 6.833207294985186,
+      "inference_batch_mean_ms": 2.3532613427960314,
+      "inference_batch_p95_ms": 17.634832768817432,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 127986176
+    },
+    {
+      "wall_seconds": 6.614958680002019,
+      "inference_batch_mean_ms": 2.24160526326159,
+      "inference_batch_p95_ms": 17.407879151869565,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128022528
+    },
+    {
+      "wall_seconds": 6.943519925989676,
+      "inference_batch_mean_ms": 2.260043524147477,
+      "inference_batch_p95_ms": 17.280368853244,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128058880
+    },
+    {
+      "wall_seconds": 6.835223697009496,
+      "inference_batch_mean_ms": 2.252306170121301,
+      "inference_batch_p95_ms": 17.319654315360822,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128095232
+    },
+    {
+      "wall_seconds": 6.77591211796971,
+      "inference_batch_mean_ms": 2.2903440354275517,
+      "inference_batch_p95_ms": 17.38062151998747,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128131584
+    },
+    {
+      "wall_seconds": 6.649770118005108,
+      "inference_batch_mean_ms": 2.2811183729209006,
+      "inference_batch_p95_ms": 17.481314649921842,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128167936
+    },
+    {
+      "wall_seconds": 6.802389790012967,
+      "inference_batch_mean_ms": 2.274237420060672,
+      "inference_batch_p95_ms": 17.54719785240013,
+      "episodes": 10,
+      "max_memory_allocated_bytes": 128204288
+    }
+  ]
+}

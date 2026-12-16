@@ -1,0 +1,249 @@
+{
+  "results": {
+    "base": {
+      "n": 50,
+      "mean": {
+        "success": 0.0,
+        "collision": 1.0,
+        "obstacle_collision": 1.0,
+        "self_collision": 0.0,
+        "final_position_error_m": 0.33316332035702295,
+        "minimum_position_error_m": 0.33316332035702295,
+        "minimum_obstacle_clearance_m": -0.0019646310403599976,
+        "steps": 4.78,
+        "tcp_path_length_m": 0.06224126512553488,
+        "joint_command_TV_rad": 0.13986620810325331,
+        "mean_inference_ms": 29.259642319132887,
+        "p95_inference_ms": 32.206364764948376,
+        "wall_seconds": 0.07536067008972168
+      },
+      "ci95": {
+        "success": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "collision": [
+          0.9286524008666414,
+          1
+        ],
+        "obstacle_collision": [
+          0.9286524008666414,
+          1
+        ],
+        "self_collision": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "final_position_error_m": [
+          0.32015557736059214,
+          0.3463291163002355
+        ],
+        "minimum_position_error_m": [
+          0.32015557736059214,
+          0.3463291163002355
+        ],
+        "minimum_obstacle_clearance_m": [
+          -0.0023610273822467364,
+          -0.0015845423599022514
+        ],
+        "steps": [
+          4.2,
+          5.4
+        ],
+        "tcp_path_length_m": [
+          0.05238215805182161,
+          0.07266880407541652
+        ],
+        "joint_command_TV_rad": [
+          0.11880174901021429,
+          0.1629822061090435
+        ],
+        "mean_inference_ms": [
+          14.060543548422478,
+          48.07550949684809
+        ],
+        "p95_inference_ms": [
+          14.125424728849612,
+          55.699479942004835
+        ],
+        "wall_seconds": [
+          0.05694844472408295,
+          0.09811066794395445
+        ]
+      },
+      "alias_of": null
+    },
+    "finetune": {
+      "n": 50,
+      "mean": {
+        "success": 0.0,
+        "collision": 0.5,
+        "obstacle_collision": 0.5,
+        "self_collision": 0.0,
+        "final_position_error_m": 0.23068724133862253,
+        "minimum_position_error_m": 0.19263484347236118,
+        "minimum_obstacle_clearance_m": 0.01080165858349925,
+        "steps": 148.16,
+        "tcp_path_length_m": 0.685681624178446,
+        "joint_command_TV_rad": 2.2492798679834025,
+        "mean_inference_ms": 14.172666872719855,
+        "p95_inference_ms": 14.688009095785674,
+        "wall_seconds": 1.5680109691619872
+      },
+      "ci95": {
+        "success": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "collision": [
+          0.3664451431682858,
+          0.6335548568317142
+        ],
+        "obstacle_collision": [
+          0.3664451431682858,
+          0.6335548568317142
+        ],
+        "self_collision": [
+          6.938893903907228e-18,
+          0.07134759913335872
+        ],
+        "final_position_error_m": [
+          0.18737737356613982,
+          0.27583543174196135
+        ],
+        "minimum_position_error_m": [
+          0.149953681438042,
+          0.23646381969457428
+        ],
+        "minimum_obstacle_clearance_m": [
+          0.005434771211234214,
+          0.01649813751580415
+        ],
+        "steps": [
+          121.08,
+          175.28099999999998
+        ],
+        "tcp_path_length_m": [
+          0.5583019480676423,
+          0.8172457161367289
+        ],
+        "joint_command_TV_rad": [
+          1.8524911325712312,
+          2.653847365896224
+        ],
+        "mean_inference_ms": [
+          13.964057678917772,
+          14.485805080841125
+        ],
+        "p95_inference_ms": [
+          14.374838924354117,
+          15.165898579894565
+        ],
+        "wall_seconds": [
+          1.282450360417366,
+          1.8549712340831754
+        ]
+      },
+      "alias_of": null
+    }
+  },
+  "paired_difference_finetune_minus_base": {
+    "success": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "collision": {
+      "mean": -0.5,
+      "ci95": [
+        -0.64,
+        -0.36
+      ]
+    },
+    "obstacle_collision": {
+      "mean": -0.5,
+      "ci95": [
+        -0.64,
+        -0.36
+      ]
+    },
+    "self_collision": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "final_position_error_m": {
+      "mean": -0.10247607901840049,
+      "ci95": [
+        -0.15024953254833828,
+        -0.0540762696778918
+      ]
+    },
+    "minimum_position_error_m": {
+      "mean": -0.14052847688466186,
+      "ci95": [
+        -0.18759033791218163,
+        -0.09323702398057757
+      ]
+    },
+    "minimum_obstacle_clearance_m": {
+      "mean": 0.012766289623859249,
+      "ci95": [
+        0.007344352576764187,
+        0.01862174531688418
+      ]
+    },
+    "steps": {
+      "mean": 143.38,
+      "ci95": [
+        116.278,
+        170.64099999999996
+      ]
+    },
+    "tcp_path_length_m": {
+      "mean": 0.6234403590529112,
+      "ci95": [
+        0.495270702163562,
+        0.7554571426420945
+      ]
+    },
+    "joint_command_TV_rad": {
+      "mean": 2.1094136598801496,
+      "ci95": [
+        1.710907317488024,
+        2.51967030515619
+      ]
+    },
+    "mean_inference_ms": {
+      "mean": -15.086975446413028,
+      "ci95": [
+        -33.885156322875666,
+        -0.025096662330298
+      ]
+    },
+    "p95_inference_ms": {
+      "mean": -17.518355669162702,
+      "ci95": [
+        -40.95972400600876,
+        0.5208606628861152
+      ]
+    },
+    "wall_seconds": {
+      "mean": 1.4926502990722657,
+      "ci95": [
+        1.209631024122238,
+        1.7790840697288512
+      ]
+    }
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261116,
+  "same_initial_qpos_and_RGB": true,
+  "raw_frames_and_state_continuity": true,
+  "single_training_seed": true,
+  "exploratory": true
+}

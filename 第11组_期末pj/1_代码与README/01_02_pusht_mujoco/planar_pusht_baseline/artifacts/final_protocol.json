@@ -1,0 +1,235 @@
+{
+  "registered_utc": "2026-11-07T08:58:57.401426+00:00",
+  "configuration": {
+    "name": "Frozen final paired PushT comparison",
+    "cohort": [
+      910000,
+      910001,
+      910002,
+      910003,
+      910004,
+      910005,
+      910006,
+      910007,
+      910008,
+      910009,
+      910010,
+      910011,
+      910012,
+      910013,
+      910014,
+      910015,
+      910016,
+      910017,
+      910018,
+      910019,
+      910020,
+      910021,
+      910022,
+      910023,
+      910024,
+      910025,
+      910026,
+      910027,
+      910028,
+      910029,
+      910030,
+      910031,
+      910032,
+      910033,
+      910034,
+      910035,
+      910036,
+      910037,
+      910038,
+      910039,
+      910040,
+      910041,
+      910042,
+      910043,
+      910044,
+      910045,
+      910046,
+      910047,
+      910048,
+      910049
+    ],
+    "n": 50,
+    "label_order": [
+      "A0",
+      "A1",
+      "D0",
+      "D1",
+      "D3",
+      "D1C",
+      "D2",
+      "D1C_last",
+      "D2_last"
+    ],
+    "unique_evaluations": [
+      "A0",
+      "A1",
+      "D0",
+      "D1",
+      "D3",
+      "D1C_last",
+      "D2_last"
+    ],
+    "primary_labels": [
+      "A0",
+      "A1",
+      "D0",
+      "D1",
+      "D3",
+      "D1C",
+      "D2"
+    ],
+    "diagnostic_labels": [
+      "D1C_last",
+      "D2_last"
+    ],
+    "optimizer_steps": 0,
+    "training_complete": 5,
+    "physical_gpus": [
+      4,
+      7
+    ],
+    "maximum_parallel_evaluations": 2,
+    "two_device_queues": {
+      "4": [
+        "D0",
+        "D3",
+        "D2_last"
+      ],
+      "7": [
+        "A0",
+        "A1",
+        "D1",
+        "D1C_last"
+      ]
+    },
+    "fallback": "If pre-test device parity fails, evaluate ALL canonical models serially on physicalGPU4; no controller/model changes",
+    "controller": {
+      "K": 16,
+      "H": 8,
+      "DDPM_steps": 100,
+      "batch_size": 5,
+      "max_steps": 300,
+      "control_dt": 0.1,
+      "action": "absolute2D target[x,y] world512, clip0..512; no MPC/rate-limit/candidate scoring at deployment",
+      "DP_action_indices": "1:9",
+      "ACT_action_indices": "0:8",
+      "noise_seed": "20261104+batch offset for each canonical policy",
+      "simulator": "unchanged Env legacy=True, render_action=False, render_size96",
+      "precision": "FP32, no AMP/TF32, deterministic algorithms and cuDNN, math SDP"
+    },
+    "interface": {
+      "smoke_seeds": [
+        940000,
+        940001
+      ],
+      "smoke_steps": 16,
+      "optimizer_steps": 0,
+      "device_action_max_abs_error_px": 0.001,
+      "finite_actions": true,
+      "raw_frames_same_execution": true
+    },
+    "statistics": {
+      "metrics": [
+        "success",
+        "max_coverage",
+        "final_coverage",
+        "pusher_direction_reversals",
+        "action_total_variation_px",
+        "coverage_cumulative_decline",
+        "block_angular_velocity_total_variation_rad_s",
+        "reversals_per100steps",
+        "action_TV_per100steps_px",
+        "coverage_decline_per100steps",
+        "angular_velocity_TV_per100steps",
+        "inference_latency_ms",
+        "steps",
+        "final_translation_px",
+        "final_rotation_deg",
+        "pusher_path_length_px",
+        "angular_velocity_rms_rad_s"
+      ],
+      "mean_intervals": "paired-index percentile bootstrap10000 resamples,95%",
+      "success_intervals": "Wilson95%",
+      "bootstrap_seed": 20261107,
+      "paired_contrasts": [
+        [
+          "D0",
+          "A0"
+        ],
+        [
+          "D1",
+          "A0"
+        ],
+        [
+          "D1",
+          "A1"
+        ],
+        [
+          "D3",
+          "D1"
+        ],
+        [
+          "D3",
+          "A1"
+        ],
+        [
+          "D2",
+          "D1C"
+        ],
+        [
+          "D1C_last",
+          "D1"
+        ],
+        [
+          "D2_last",
+          "D1C_last"
+        ],
+        [
+          "D2_last",
+          "D1"
+        ]
+      ],
+      "alias_degenerate_interval": "exact identity, not evidence that two newly trained policies generalized equally",
+      "inference": "single-training-seed exploratory, no multiplicity-adjusted confirmatory claims"
+    },
+    "media": {
+      "record_all_cases": true,
+      "frames": "same-run96x96 pre/post RGB plus actual command/physics trace",
+      "failures": "encode every canonical failed episode, no simulator/policy rerun",
+      "fps": 10,
+      "display_scale": 4,
+      "codec": "libx264 via /usr/bin/ffmpeg",
+      "CPU_encoders": 2,
+      "paired_seeds": [
+        910000,
+        910001,
+        910002,
+        910003,
+        910004
+      ],
+      "paired_models": [
+        "D1",
+        "D3",
+        "D1C_last",
+        "D2_last"
+      ]
+    },
+    "checkpoints_frozen_before_unseal": true,
+    "final_reselection_allowed": false,
+    "candidates_enabled": false,
+    "candidate_decision_sha256": "a0167939ea01b50646cf10b8b81e266d6ac82d9d0d39bcd5e52888f0371b2f68",
+    "limitations": [
+      "single training seed family",
+      "D0 external pretraining overlaps local held-out demonstrations",
+      "ACT single observation versus DP two observations; different capacity/training budgets",
+      "D3 also uses masked padded loss and keypoint supervision",
+      "D1C/D2 selected checkpoints are aliases of D1; fixed-last diagnostics are separate"
+    ]
+  }
+}

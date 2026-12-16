@@ -1,0 +1,10 @@
+{
+  "index": 70,
+  "seed": 30000089,
+  "frames": 2053,
+  "partition": "train",
+  "rgb": "episode_0070_rgb.npy",
+  "metadata": "episode_0070.npz",
+  "max_replay_error": 0.0,
+  "rgb_bytes": 201818240
+}

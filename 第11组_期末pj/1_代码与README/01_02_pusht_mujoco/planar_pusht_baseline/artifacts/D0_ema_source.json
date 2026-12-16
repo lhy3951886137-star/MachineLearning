@@ -1,0 +1,5 @@
+{
+  "parent_sha256": "bac7221f7e34cd51162dc1972e1a39ffcddc87de1dc1780c44ffa61b88c4ff76",
+  "derived_sha256": "5c668509e311710b03f73fbf8ca7e8986224ce09337ce5ef924326ab68f28194",
+  "transformation": "strictly loaded official EMA weights/config only; no optimizer update"
+}

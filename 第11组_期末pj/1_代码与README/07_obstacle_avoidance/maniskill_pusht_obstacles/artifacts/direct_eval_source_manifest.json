@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "03ae9812162fd9e1d52286c95f2ce306d56617bcf9531f73e56afb90aa277e33",
+  "files": {
+    "direct_evaluate.py": "751cf63d19a53bc991f841979e6a0a61303764a1da904df84fb37060df361269",
+    "direct_env.py": "611d435664496982afd98bf59c99f74fa1e00fc08e57a10299f86f9e69546951",
+    "original_act.py": "a23503d4e59bb46406e5c3dca4179fa5102918bf2dc4006bd6930824c39a4743",
+    "common.py": "6023c6c8aa89615f1c7c10106af79229c95de870580f4b8316fc9b94c756db9c",
+    "obstacle_env.py": "3aef7e051b38eeded8db4de441e54becb2f891c9f885c0ab3c31ceb014e48417",
+    "legacy_control.py": "f202fa3c6638120e7f29c7c52f344d716b22de5cb049931ffe3664fc94545c89",
+    "official_ppo.py": "5dfe109c10b0f3a4244af91797485ca403d6bdefc5576fa63ce8a430dfae21f3",
+    "data_rollout.py": "4cff06009ea5d8a4b48ef2300b7aaef3281043b5ec0c01859a81c689a37d74e6",
+    "report.py": "e39bd4979c631bb20a1a909c6be71bfa65f6996502dec0b1daae8fd6112cfede",
+    "vendor/lerobot/modeling_act.py": "48ba3a2620198154b7b63948d14ebf76fa50da53efba194aedd76d9392c955ae",
+    "vendor/nonofficial_act/config.json": "6f182da9e1120ef9010e2214ec194e4eb4bb8503e6ca2d71924e33cfc911c72a",
+    "vendor/official_ppo.pt": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+    "vendor/nonofficial_act/model.safetensors": "0ab8605806082228ba0ac215d7cfda0c1d6f14dbf77a80eb7eb5c3927f8e8930"
+  },
+  "frozen_beijing": "2026-11-16T17:12:16.997100+08:00"
+}

@@ -1,0 +1,109 @@
+{
+  "status": "complete",
+  "optimizer_updates": 0,
+  "protocol_sha256": "51c4734dc9726fc61e500862653f48e5d4fb72440a075529aaccb926855ac84a",
+  "paired_initial_states_bitwise_equal": true,
+  "fingerprints": {
+    "official_PPO_pose_original": {
+      "before": "e6bfddf69283af4c3367a2191338a1d95486a73e3a898cf019390da7d5c483f1",
+      "after": "e6bfddf69283af4c3367a2191338a1d95486a73e3a898cf019390da7d5c483f1"
+    },
+    "ACT_UACT_proposal_C0": {
+      "before": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1",
+      "after": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1"
+    },
+    "RAIN_original": {
+      "before": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1",
+      "after": "d2996cfce424d1de3f26579841b467d8e95a1e8e17db885e3a60e0ba32e185b1"
+    }
+  },
+  "policies": {
+    "official_PPO_pose_original": {
+      "description": "Official reward-trained PPO; no demonstration-initialization claim",
+      "episodes": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "success_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "collision_rate": 0.0,
+      "collision_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout_rate": 0.5,
+      "mean_maximum_coverage": 0.7854545712471008,
+      "mean_final_coverage": 0.5751515328884125,
+      "batch_statistics": [
+        {
+          "wall_seconds": 1.5873752810293809,
+          "inference_batch_mean_ms": 0.3514391792123206,
+          "inference_batch_p95_ms": 0.3774719662032987,
+          "episodes": 2,
+          "max_memory_allocated_bytes": 89249792
+        }
+      ]
+    },
+    "ACT_UACT_proposal_C0": {
+      "description": "RAIN's released U-ACT proposal, no refinement; ACT-derived baseline",
+      "episodes": 2,
+      "successes": 0,
+      "success_rate": 0.0,
+      "success_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "collision_rate": 0.0,
+      "collision_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout_rate": 1.0,
+      "mean_maximum_coverage": 0.6357575953006744,
+      "mean_final_coverage": 0.49939393997192383,
+      "batch_statistics": [
+        {
+          "wall_seconds": 1.6105322320363484,
+          "inference_batch_mean_ms": 2.2915262496098876,
+          "inference_batch_p95_ms": 9.96744623116683,
+          "episodes": 2,
+          "max_memory_allocated_bytes": 92659200
+        }
+      ]
+    },
+    "RAIN_original": {
+      "description": "Released RAIN",
+      "episodes": 2,
+      "successes": 1,
+      "success_rate": 0.5,
+      "success_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "collision_rate": 0.0,
+      "collision_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout_rate": 0.5,
+      "mean_maximum_coverage": 0.8448484838008881,
+      "mean_final_coverage": 0.8448484838008881,
+      "batch_statistics": [
+        {
+          "wall_seconds": 1.9647810879978351,
+          "inference_batch_mean_ms": 2.6113767016795464,
+          "inference_batch_p95_ms": 17.67098256968893,
+          "episodes": 2,
+          "max_memory_allocated_bytes": 92875264
+        }
+      ]
+    }
+  },
+  "requested_algorithms_not_tested": {
+    "original_DP": "No eligible three-dimensional state PushT checkpoint available",
+    "RNR-DP": "Official source/data available; no public trained PushT checkpoint identified",
+    "A2A": "Official RoboVerse source available; no public trained ManiSkill PushT checkpoint identified",
+    "PPO_demonstration_initialization": "No such checkpoint supplied; official PPO is reported separately"
+  }
+}

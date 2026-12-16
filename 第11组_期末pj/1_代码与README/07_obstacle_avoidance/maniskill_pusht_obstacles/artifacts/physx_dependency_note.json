@@ -1,0 +1,7 @@
+{
+  "reason": "SAPIEN attempts to download a matching PhysX GPU library; server external network is unavailable. No simulation episodes or optimizer updates occurred. Fetch the identical release library locally and preload it from this experiment vendor directory.",
+  "pid": 62498,
+  "optimizer_updates": 0,
+  "completed_episodes": 0,
+  "updated_beijing": "2026-11-16T15:10:20.955711+08:00"
+}

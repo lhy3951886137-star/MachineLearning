@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "optimizer_updates": 0,
+  "CPU_only": true,
+  "checked_beijing": "2026-11-16T15:23:47.553388+08:00",
+  "branches": {
+    "official": {
+      "upstream_all_valid_output_error": 0.0,
+      "padded_target_invariance_error": 0.0,
+      "finite_prior": true,
+      "finite_loss_and_gradients": true,
+      "parameters": 40176835
+    },
+    "transfer": {
+      "upstream_all_valid_output_error": 0.0,
+      "padded_target_invariance_error": 0.0,
+      "finite_prior": true,
+      "finite_loss_and_gradients": true,
+      "parameters": 40176835
+    }
+  },
+  "official_branch": "Official state-ACT implementation, random initialization; no official pretrained ACT weight is claimed",
+  "transfer_branch": "Same target state-ACT architecture with explicit compatible tensor transfer from nonofficial 2D RGB ACT",
+  "observation": "Identical43D simulation state; no image input; not directly comparable to prior xArm7 RGB reaching experiment"
+}

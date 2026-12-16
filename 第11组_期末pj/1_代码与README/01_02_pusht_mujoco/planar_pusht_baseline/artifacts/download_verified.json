@@ -1,0 +1,1 @@
+{"status": "complete", "bytes": 4293295813, "sha256": "bac7221f7e34cd51162dc1972e1a39ffcddc87de1dc1780c44ffa61b88c4ff76", "url": "https://diffusion-policy.cs.columbia.edu/data/experiments/image/pusht/diffusion_policy_cnn/train_0/checkpoints/epoch=0500-test_mean_score=0.884.ckpt", "etag": "\"ffe67ec5-5f5ddb66ce2ee\"", "range_parts": 256}

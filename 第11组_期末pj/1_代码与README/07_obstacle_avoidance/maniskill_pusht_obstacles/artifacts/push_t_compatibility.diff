@@ -1,0 +1,46 @@
+--- original/mani_skill/envs/tasks/tabletop/push_t.py
+
++++ current/mani_skill/envs/tasks/tabletop/push_t.py
+
+@@ -1,4 +1,4 @@
+
+-from typing import Any, Dict
++from typing import Any
+ 
+ import numpy as np
+ import sapien
+@@ -489,12 +489,12 @@
+
+ 
+         return {"success": success}
+ 
+-    def _get_obs_extra(self, info: Dict):
++    def _get_obs_extra(self, info: dict):
+         # ee position is super useful for pandastick robot
+         obs = dict(
+             tcp_pose=self.agent.tcp.pose.raw_pose,
+         )
+-        if self._obs_mode in ["state", "state_dict"]:
++        if self.obs_mode_struct.use_state:
+             # state based gets info on goal position and t full pose - necessary to learn task
+             obs.update(
+                 goal_pos=self.goal_tee.pose.p,
+@@ -502,7 +502,7 @@
+
+             )
+         return obs
+ 
+-    def compute_dense_reward(self, obs: Any, action: Array, info: Dict):
++    def compute_dense_reward(self, obs: Any, action: Array, info: dict):
+         # reward for overlap of the tees
+ 
+         # legacy reward
+@@ -533,6 +533,6 @@
+
+         reward[info["success"]] = 3
+         return reward
+ 
+-    def compute_normalized_dense_reward(self, obs: Any, action: Array, info: Dict):
++    def compute_normalized_dense_reward(self, obs: Any, action: Array, info: dict):
+         max_reward = 3.0
+         return self.compute_dense_reward(obs=obs, action=action, info=info) / max_reward

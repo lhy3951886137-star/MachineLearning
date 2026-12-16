@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "90a241efdc28ec98f842da6741de4f5bf8fe7be3b1962abab1e0f2bb5b2e94e4",
+  "files": {
+    "recovery_oracle.py": "feb78d8ca38b4d0c8d9d0d303586434cf8003edcbb3b805919e08bacccd8f1f5",
+    "recovery_data.py": "7bf7946f392edcea8fc035624f9ea0ec678efbc5a923dd0af1ded9a3abfc659a",
+    "register_recovery.py": "fddf3af3dfc0d1ea137b6d21b32e68e0aabff0d6ca4894ae501dc2836fc93876",
+    "audit_recovery_interface.py": "97a982d3de4387f0b23a2048ecb40aaf6e6703152b73267326b5936d015c75ab",
+    "collect_continuous_recovery.py": "95ce98f92959b41ff428f257031bdbd2e114396fde24070abf0459be7122de31",
+    "audit_continuous_recovery.py": "14e688eaf4f715737f555ed706040ad6a88bf119ed24883277b5dd2365bc9f18",
+    "run_recovery_stage.py": "c2814487484acb0ef5bcfc101a97f4dc59bbcdde03673b4d0e6b84aad7a2229d",
+    "monitor_recovery.py": "8f8ad45b73b42653bf0183f77030d9b9467d298d99f013876e2c80607014a765"
+  },
+  "reference_files": {
+    "round3_20261103/oracle_mpc.py": "0e1d70438b6e0cebaac066dcad6945908dfa3568cee6bbfa704957d26957ee6f"
+  },
+  "original_source_manifest_sha256": "aa4e588bd11c6ce6284e0059ac7a6e2098e10dc8636fae9dc5633cb22395d21e",
+  "geometry_source_manifest_sha256": "32d41a83f05a1098ba5e55f25ed68dedcae86c5563360d88865f8d167866e59a"
+}

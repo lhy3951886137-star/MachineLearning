@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "steps": 10000,
+  "total_steps": 10000,
+  "arm": "D2",
+  "source_parent_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+  "best_step": 0,
+  "best_max_coverage": 0.9439276118545955,
+  "best_checkpoint_sha256": "f936a00408180a44b1a583366d93d3b16a661edf35cb146f7b437bcbb0e9ebb5",
+  "selected_parent_unchanged": true,
+  "normalizer_sha256": "ecb50bac0fb0b70f37feb025744b81e153d699ca5e0a55755bf3877a45f3fe1f",
+  "training_seed": 42,
+  "final_test_used": false
+}

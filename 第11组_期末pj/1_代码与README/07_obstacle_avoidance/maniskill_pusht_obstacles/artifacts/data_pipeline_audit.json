@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "recorded_fixture_rollouts": 16,
+  "recorded_replay_continuations": 16,
+  "actual_executed_controls": 816,
+  "observed_state_replay_error": 0.0,
+  "complete_physics_replay_error": 0.0,
+  "actual_trace_continuity": true,
+  "parent_balanced_windows": true,
+  "finite_CPU_ACT_gradients": true,
+  "optimizer_updates": 0,
+  "sources_excluded_from_training_and_final": true,
+  "checked_beijing": "2026-11-16T16:16:39.068661+08:00"
+}

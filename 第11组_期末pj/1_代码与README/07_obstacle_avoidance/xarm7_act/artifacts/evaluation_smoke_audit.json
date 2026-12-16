@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checked_beijing": "2026-11-16T10:38:58.255157+08:00",
+  "smoke_seed": 1999001,
+  "steps": 8,
+  "raw_frame_command_continuity": true,
+  "JSON_roundtrip": true,
+  "H264_video_export": true,
+  "layout_generation_independent_of_previous_actor": true,
+  "formal_layouts_used": false,
+  "optimizer_steps": 0
+}

@@ -1,0 +1,617 @@
+{
+  "status": "complete",
+  "kind": "native_validation_not_obstacle_test",
+  "checkpoint_sha256": "4d8309258fcfb014b6622ce45370e96d9e96095e9d14d976c292efcc05cd9640",
+  "iteration": 10000,
+  "episodes": 100,
+  "successes": 0,
+  "success_rate": 0.0,
+  "mean_maximum_coverage": 0.3686909089237452,
+  "optimizer_updates": 0,
+  "fingerprints": {
+    "before": "756e8f8ac9f02ed317c842f784ac50ed6aaa6ddf4dfc3f3e0859e7c0e457c5a8",
+    "after": "756e8f8ac9f02ed317c842f784ac50ed6aaa6ddf4dfc3f3e0859e7c0e457c5a8"
+  },
+  "rows": [
+    {
+      "seed": 971116100,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.6327272653579712
+    },
+    {
+      "seed": 971116101,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.39030301570892334
+    },
+    {
+      "seed": 971116102,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.49696969985961914
+    },
+    {
+      "seed": 971116103,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3333333432674408
+    },
+    {
+      "seed": 971116104,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.18424242734909058
+    },
+    {
+      "seed": 971116105,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3199999928474426
+    },
+    {
+      "seed": 971116106,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.26424241065979004
+    },
+    {
+      "seed": 971116107,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.7442424297332764
+    },
+    {
+      "seed": 971116108,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.23151515424251556
+    },
+    {
+      "seed": 971116109,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.40484848618507385
+    },
+    {
+      "seed": 971116110,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.54666668176651
+    },
+    {
+      "seed": 971116111,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.34909090399742126
+    },
+    {
+      "seed": 971116112,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3393939435482025
+    },
+    {
+      "seed": 971116113,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.11151514947414398
+    },
+    {
+      "seed": 971116114,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.2072727233171463
+    },
+    {
+      "seed": 971116115,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.18545454740524292
+    },
+    {
+      "seed": 971116116,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.23636363446712494
+    },
+    {
+      "seed": 971116117,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3418181836605072
+    },
+    {
+      "seed": 971116118,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3078787922859192
+    },
+    {
+      "seed": 971116119,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.09575757384300232
+    },
+    {
+      "seed": 971116120,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.2545454502105713
+    },
+    {
+      "seed": 971116121,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3418181836605072
+    },
+    {
+      "seed": 971116122,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3393939435482025
+    },
+    {
+      "seed": 971116123,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3733333349227905
+    },
+    {
+      "seed": 971116124,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3357575833797455
+    },
+    {
+      "seed": 971116125,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.15515151619911194
+    },
+    {
+      "seed": 971116126,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.875151515007019
+    },
+    {
+      "seed": 971116127,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4678787887096405
+    },
+    {
+      "seed": 971116128,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.44363635778427124
+    },
+    {
+      "seed": 971116129,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4787878692150116
+    },
+    {
+      "seed": 971116130,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.7636363506317139
+    },
+    {
+      "seed": 971116131,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.18424242734909058
+    },
+    {
+      "seed": 971116132,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5163636207580566
+    },
+    {
+      "seed": 971116133,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5709090828895569
+    },
+    {
+      "seed": 971116134,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.34303030371665955
+    },
+    {
+      "seed": 971116135,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.40484848618507385
+    },
+    {
+      "seed": 971116136,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5054545402526855
+    },
+    {
+      "seed": 971116137,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3393939435482025
+    },
+    {
+      "seed": 971116138,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.1066666692495346
+    },
+    {
+      "seed": 971116139,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4424242377281189
+    },
+    {
+      "seed": 971116140,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4848484992980957
+    },
+    {
+      "seed": 971116141,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3103030323982239
+    },
+    {
+      "seed": 971116142,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4654545485973358
+    },
+    {
+      "seed": 971116143,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4460605978965759
+    },
+    {
+      "seed": 971116144,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.324848473072052
+    },
+    {
+      "seed": 971116145,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.2242424190044403
+    },
+    {
+      "seed": 971116146,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.19272726774215698
+    },
+    {
+      "seed": 971116147,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.44969695806503296
+    },
+    {
+      "seed": 971116148,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.16969697177410126
+    },
+    {
+      "seed": 971116149,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3163636326789856
+    },
+    {
+      "seed": 971116150,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.10181818157434464
+    },
+    {
+      "seed": 971116151,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.162424236536026
+    },
+    {
+      "seed": 971116152,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5769696831703186
+    },
+    {
+      "seed": 971116153,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3418181836605072
+    },
+    {
+      "seed": 971116154,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.07999999821186066
+    },
+    {
+      "seed": 971116155,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.2521212100982666
+    },
+    {
+      "seed": 971116156,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.10060606151819229
+    },
+    {
+      "seed": 971116157,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.16121211647987366
+    },
+    {
+      "seed": 971116158,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.6981818079948425
+    },
+    {
+      "seed": 971116159,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.7842424511909485
+    },
+    {
+      "seed": 971116160,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5866666436195374
+    },
+    {
+      "seed": 971116161,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.1175757572054863
+    },
+    {
+      "seed": 971116162,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.44969695806503296
+    },
+    {
+      "seed": 971116163,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.14787878096103668
+    },
+    {
+      "seed": 971116164,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3030303120613098
+    },
+    {
+      "seed": 971116165,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.41818180680274963
+    },
+    {
+      "seed": 971116166,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.14909091591835022
+    },
+    {
+      "seed": 971116167,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.1345454603433609
+    },
+    {
+      "seed": 971116168,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.046060606837272644
+    },
+    {
+      "seed": 971116169,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.22303029894828796
+    },
+    {
+      "seed": 971116170,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.8448485136032104
+    },
+    {
+      "seed": 971116171,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3006060719490051
+    },
+    {
+      "seed": 971116172,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.44969695806503296
+    },
+    {
+      "seed": 971116173,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.578181803226471
+    },
+    {
+      "seed": 971116174,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3224242329597473
+    },
+    {
+      "seed": 971116175,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.8884848356246948
+    },
+    {
+      "seed": 971116176,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.25090909004211426
+    },
+    {
+      "seed": 971116177,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5587878823280334
+    },
+    {
+      "seed": 971116178,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4230303168296814
+    },
+    {
+      "seed": 971116179,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.6678788065910339
+    },
+    {
+      "seed": 971116180,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5478788018226624
+    },
+    {
+      "seed": 971116181,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.16121211647987366
+    },
+    {
+      "seed": 971116182,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.15636363625526428
+    },
+    {
+      "seed": 971116183,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.015757575631141663
+    },
+    {
+      "seed": 971116184,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3442424237728119
+    },
+    {
+      "seed": 971116185,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5915151238441467
+    },
+    {
+      "seed": 971116186,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3369697034358978
+    },
+    {
+      "seed": 971116187,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.18060606718063354
+    },
+    {
+      "seed": 971116188,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.45818182826042175
+    },
+    {
+      "seed": 971116189,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.23151515424251556
+    },
+    {
+      "seed": 971116190,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.5321212410926819
+    },
+    {
+      "seed": 971116191,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.4012121260166168
+    },
+    {
+      "seed": 971116192,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3333333432674408
+    },
+    {
+      "seed": 971116193,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.33212122321128845
+    },
+    {
+      "seed": 971116194,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.3975757658481598
+    },
+    {
+      "seed": 971116195,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.48848485946655273
+    },
+    {
+      "seed": 971116196,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.41333332657814026
+    },
+    {
+      "seed": 971116197,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.37090909481048584
+    },
+    {
+      "seed": 971116198,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.7503030300140381
+    },
+    {
+      "seed": 971116199,
+      "success": 0,
+      "steps": 200,
+      "maximum_coverage": 0.355151504278183
+    }
+  ]
+}

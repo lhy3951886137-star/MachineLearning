@@ -1,0 +1,52 @@
+{
+  "steps": 100000,
+  "micro_batch": 16,
+  "accumulation": 4,
+  "effective_batch": 64,
+  "lr": 0.0001,
+  "warmup": 1000,
+  "weight_decay": 0.001,
+  "ema_decay": 0.995,
+  "eval_every": 10000,
+  "eval_scenes": 50,
+  "checkpoint_every": 2000,
+  "seed": 25,
+  "horizon": 16,
+  "n_obs_steps": 2,
+  "n_action_steps": 4,
+  "ddpm_steps": 100,
+  "ddim_steps": 16,
+  "crop": [
+    116,
+    116
+  ],
+  "resolution": [
+    128,
+    128
+  ],
+  "keypoints": 32,
+  "group_norm": true,
+  "separate_encoders": true,
+  "pretrained": null,
+  "bf16": true,
+  "policy_inputs": [
+    "robot_xy[2]",
+    "birdview",
+    "robot0_eye_in_hand"
+  ],
+  "privileged_inputs": [],
+  "source_sha256": {
+    "vision_train.py": "3ee25064c9bd77dd4cce493632aa8fa14ea5cc6a4d2588173419b294edddf456",
+    "vision_model.py": "81564b3094925b2c8be90c8f0f8669c88cbdf5ee8d042ac8c74d331e36a9ca16",
+    "vision_env.py": "cb3eda22b393b72d193d1848516639e5e14601a38c09f217c09add9745ee8960",
+    "vision_data.py": "73240725f00e8681c33296d80211018da54451cab8ece12730cf456dc877411e",
+    "vision_runtime.py": "8315cbf0f58430f140be283aed4406b6935701082073e501817ef146d8a13a3c",
+    "vision_io.py": "211df25cd5eb2cdb4407295a0b9c38914b97ee3113cbe136ee6232b196fcf41a",
+    "precision_env.py": "03450ee65f66f5c83fa322e4d8299593d3b81bc8a6c137a8487e86c38bfa7388",
+    "round4/assets/t_precision.xml": "5ac542504865592252d365a7403270b13ce3ea4b4d3f6d769d0ca668d8dd1ee0",
+    "push_t_env.py": "6ee4e956b0675e3737b453cdef0c693ca33156027fdb2a566266624505275065",
+    "assets/t_block.xml": "99012aa622f6fac0ddff1d09ce0d69be65553e1d19051db83b6a00b486ede7a8",
+    "round3_models.py": "e2223353edfb0f95e8f3fcfe1ea682661e42f24d132dafaf983c45b8f5c54544"
+  },
+  "dataset_sha256": "3d69d152cd817db5133ed8bdf6072b6424c3fe2f3bc25a790f8055e01eb13bed"
+}

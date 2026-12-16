@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-07T10:26:13.650199+00:00",
+  "videos_first_and_last_frames_decoded": 174,
+  "fps": 10,
+  "failure_size": [
+    384,
+    432
+  ],
+  "paired_size": [
+    768,
+    864
+  ],
+  "same_run_media_only": true,
+  "no_policy_or_simulator_rerun": true,
+  "archive_sha256": "55ea128f215aece3ed79a004512cd1a44f7ae8a56da4e6438f7e9bb57227d277",
+  "preview": "/home/catlab/pusht_act_20261101/round4_dp_20261104/final/paired_910000_t10s_preview.png",
+  "preview_seed": 910000,
+  "preview_frame": 100
+}

@@ -1,0 +1,11 @@
+{
+  "split": "obstacle_val",
+  "accepted": 32,
+  "target": 32,
+  "attempted": 37,
+  "attempt_budget": 96,
+  "actual_accepted_actions": 2667,
+  "elapsed_seconds": 37.26055359840393,
+  "updated_beijing": "2026-11-16T10:50:45.928760+08:00",
+  "physical_gpu": 2
+}

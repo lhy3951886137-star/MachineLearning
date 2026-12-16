@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "online_vs_cache_max_world_px": 4.57763671875e-05,
+  "action_normalizer_roundtrip_world_px": 1.52587890625e-05,
+  "first_action_index": 1,
+  "prediction_horizon": 16,
+  "execute_steps": 8,
+  "ddpm_steps": 100,
+  "training_padding_masked": true,
+  "finite_loss_and_gradients": true,
+  "optimizer_steps_in_audit": 0,
+  "feature_cache_sha256": "3947a0df4a983f61a6563f2d83d5d4aef4637aaa3b6d513117b55ac85b079c7c",
+  "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+  "sealed_test_features_not_computed": true,
+  "normalization_fit": "train164 predicted features and original actions only",
+  "final_test_used": false
+}

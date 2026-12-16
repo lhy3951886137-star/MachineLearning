@@ -1,0 +1,15 @@
+{
+  "policy": "RNRDP_scratch_official_state",
+  "seed": 261116023,
+  "success": 1,
+  "collision": 0,
+  "robot_collision": 0,
+  "tee_collision": 0,
+  "steps": 28,
+  "maximum_coverage": 0.9042423963546753,
+  "final_coverage": 0.9042423963546753,
+  "peak_obstacle_impulse_Ns": 0.0,
+  "timeout": 0,
+  "initial_state_sha256": "4bd75a8cdbfcd60c445083e6f701212273b99ca52f4f81c5bd9d0234303fef50",
+  "optimizer_updates": 0
+}

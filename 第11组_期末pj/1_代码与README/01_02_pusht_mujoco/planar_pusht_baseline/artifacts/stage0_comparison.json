@@ -1,0 +1,222 @@
+{
+  "summaries": {
+    "A0": {
+      "n": 50,
+      "success": 0.36,
+      "max_coverage": 0.7071775662936605,
+      "final_coverage": 0.5885984027358131,
+      "final_translation_px": 54.41431683137818,
+      "final_rotation_deg": 42.85171793426895,
+      "inference_calls": 32.98,
+      "inference_latency_ms": 14.715572648510884,
+      "pusher_direction_reversals": 11.78,
+      "action_total_variation_px": 2221.3975582789803,
+      "coverage_cumulative_decline": 0.32490588474342935,
+      "block_angular_velocity_total_variation_rad_s": 9.407508562290046,
+      "pusher_path_length_px": 1666.8958024159217,
+      "reversals_per100steps": 4.077800477426058,
+      "action_TV_per100steps_px": 853.5206066843552,
+      "coverage_decline_per100steps": 0.11583593808144114,
+      "angular_velocity_TV_per100steps": 3.539820343453202,
+      "angular_velocity_rms_rad_s": 0.19363032471862635,
+      "high_coverage_steps": 31.16,
+      "steps": 260.42,
+      "initial_coverage_verified": 1.0,
+      "physics_angular_velocity_TV_rad_s": 12.270967119934257
+    },
+    "A1": {
+      "n": 50,
+      "success": 0.54,
+      "max_coverage": 0.8517367512830667,
+      "final_coverage": 0.8408959291969343,
+      "final_translation_px": 13.839695327462954,
+      "final_rotation_deg": 7.0154368768688915,
+      "inference_calls": 29.22,
+      "inference_latency_ms": 8.921785347406555,
+      "pusher_direction_reversals": 9.68,
+      "action_total_variation_px": 1846.7410389346076,
+      "coverage_cumulative_decline": 0.13925364170149304,
+      "block_angular_velocity_total_variation_rad_s": 4.828656388722981,
+      "pusher_path_length_px": 1484.689713497546,
+      "reversals_per100steps": 3.568246113334693,
+      "action_TV_per100steps_px": 846.3352283697293,
+      "coverage_decline_per100steps": 0.059033900637035924,
+      "angular_velocity_TV_per100steps": 2.24092282766579,
+      "angular_velocity_rms_rad_s": 0.19508849121813074,
+      "high_coverage_steps": 78.12,
+      "steps": 229.82,
+      "initial_coverage_verified": 1.0,
+      "physics_angular_velocity_TV_rad_s": 6.291422417963616
+    },
+    "D0": {
+      "n": 50,
+      "success": 0.5,
+      "max_coverage": 0.8310613380747689,
+      "final_coverage": 0.7503362511083753,
+      "final_translation_px": 31.174189840334613,
+      "final_rotation_deg": 27.105025574549515,
+      "inference_calls": 31.64,
+      "inference_latency_ms": 1233.6786737277196,
+      "pusher_direction_reversals": 3.56,
+      "action_total_variation_px": 2365.354720983106,
+      "coverage_cumulative_decline": 0.49973453271306945,
+      "block_angular_velocity_total_variation_rad_s": 8.685566414948111,
+      "pusher_path_length_px": 2098.3150661834366,
+      "reversals_per100steps": 1.373300566751694,
+      "action_TV_per100steps_px": 943.1983205669366,
+      "coverage_decline_per100steps": 0.18836028648133907,
+      "angular_velocity_TV_per100steps": 3.378415228003858,
+      "angular_velocity_rms_rad_s": 0.2256354299588088,
+      "high_coverage_steps": 41.52,
+      "steps": 249.74,
+      "initial_coverage_verified": 1.0,
+      "physics_angular_velocity_TV_rad_s": 10.124140923424255
+    }
+  },
+  "paired_differences": [
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "success",
+      "difference": 0.14,
+      "ci95": [
+        -0.04,
+        0.32
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "max_coverage",
+      "difference": 0.12388377178110838,
+      "ci95": [
+        0.03400214504124456,
+        0.2237412100952245
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "final_coverage",
+      "difference": 0.16173784837256222,
+      "ci95": [
+        0.04316549802119556,
+        0.28166683093257616
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "pusher_direction_reversals",
+      "difference": -8.22,
+      "ci95": [
+        -11.960500000000001,
+        -4.699500000000003
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "action_total_variation_px",
+      "difference": 143.95716270412547,
+      "ci95": [
+        -168.0027340419795,
+        481.91726776146726
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "coverage_cumulative_decline",
+      "difference": 0.17482864796964004,
+      "ci95": [
+        0.036495610460527315,
+        0.30703008526874004
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A0",
+      "metric": "block_angular_velocity_total_variation_rad_s",
+      "difference": -0.7219421473419321,
+      "ci95": [
+        -3.818534491278638,
+        1.9330213663501683
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "success",
+      "difference": -0.04,
+      "ci95": [
+        -0.26,
+        0.18
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "max_coverage",
+      "difference": -0.02067541320829771,
+      "ci95": [
+        -0.10802984855167987,
+        0.06440443199022287
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "final_coverage",
+      "difference": -0.09055967808855904,
+      "ci95": [
+        -0.19055503214860578,
+        0.01417240958890698
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "pusher_direction_reversals",
+      "difference": -6.12,
+      "ci95": [
+        -9.96,
+        -2.7190000000000056
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "action_total_variation_px",
+      "difference": 518.613682048498,
+      "ci95": [
+        230.49161440269145,
+        771.9732964309592
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "coverage_cumulative_decline",
+      "difference": 0.3604808910115765,
+      "ci95": [
+        0.24021143866188044,
+        0.47571310792484184
+      ]
+    },
+    {
+      "model": "D0",
+      "reference": "A1",
+      "metric": "block_angular_velocity_total_variation_rad_s",
+      "difference": 3.8569100262251306,
+      "ci95": [
+        2.4272045858546156,
+        5.358600561753756
+      ]
+    }
+  ],
+  "n_initial_states": 50,
+  "initial_states_identical": true,
+  "cohort": "830000 acceptance / diagnostic, not final test",
+  "caveat": "D0 is an external pretrained model with overlapping original demonstrations and its own normalizer; not a same-data causal algorithm comparison"
+}

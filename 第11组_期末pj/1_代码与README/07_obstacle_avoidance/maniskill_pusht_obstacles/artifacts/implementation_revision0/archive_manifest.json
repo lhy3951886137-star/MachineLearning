@@ -1,0 +1,18 @@
+{
+  "common.py": "6023c6c8aa89615f1c7c10106af79229c95de870580f4b8316fc9b94c756db9c",
+  "train_ppo.py": "a3c5c995580a7472dbf0c5b156d6ac6bc0c5e08ec1c226051d77cacd49b350d7",
+  "run_pipeline.py": "804ce2fbc9173bb339c5ccc66941fb9527bfc680efdcb38f99764408031391ea",
+  "obstacle_env.py": "391f2595ea7635a16552e132319930ff7cab81a8a02606b99bbe93ffdec87ce8",
+  "data_rollout.py": "2d201b69c42312ef3de6a2c4eb2becc7436da7aae583aabdc52cce258f62e277",
+  "smoke_data_pipeline.py": "d138c78e1f3f19337c2959ccc1980f0e01ee74e8119c2f3804e5c9bbf6c74891",
+  "runs/ppo/progress.json": "dffe09bb0259dd3766d737b5185dd0c84de4611a2b3cbef353acb10c28d89c06",
+  "runs/ppo/best_validation.json": "d83bb0fb88409a2712dc7891978f3fe59744d90b6e43131ace99bf4b5b9b5648",
+  "runs/ppo/best.pt": "8703288a36521d02e9443130c032e79e7afc07e49dc64a12a401e72d0347b388",
+  "logs/obstacle_PPO.log": "ddcb4c28bb552a2f1ac3697d473f0d399b22a597c584440c77506c9d8ae9c247",
+  "logs/coordinator.log": "1b10f72c02d07662aa437195f10c334b80ac494a879a77d78af52689c66001b3",
+  "logs/data_pipeline_audit.log": "0305fa524213e241b2f63d4a010c0c508964d085886c82374f8c788f67811945",
+  "artifacts/rl_protocol.json": "7a750d23e3d7b1d726a50897439672c365e577fcca3f8b2ac7cc42a0335eca22",
+  "artifacts/rl_source_manifest.json": "1d43a4a8389322497e1b56ae33bcd21a4ddf334b78ea0a6d50978709353ec6b6",
+  "artifacts/rl_registration.json": "2e6532f29da02b649af6d5225751fccad25c9b48c44fafbf64478ddea2020148",
+  "artifacts/status.json": "1e8aa6ac7128e01f0be9713544e29148bf4228314fdd859cc6fed4be303252f7"
+}

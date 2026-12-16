@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checked_after_launching_ssh_connection_closed": true,
+  "processes": {
+    "pipeline": {
+      "pid": 89532,
+      "parent_pid": 1,
+      "process_group": 89532,
+      "session": 89532,
+      "controlling_tty": 0,
+      "stdout": "/home/catlab/rnrdp_from_scratch_20261116/logs/pipeline.log",
+      "stderr": "/home/catlab/rnrdp_from_scratch_20261116/logs/pipeline.log"
+    },
+    "finisher": {
+      "pid": 94097,
+      "parent_pid": 1,
+      "process_group": 94097,
+      "session": 94097,
+      "controlling_tty": 0,
+      "stdout": "/home/catlab/rnrdp_from_scratch_20261116/logs/offline_finisher.log",
+      "stderr": "/home/catlab/rnrdp_from_scratch_20261116/logs/offline_finisher.log"
+    }
+  },
+  "training_not_restarted": true,
+  "training_source_hashes_unchanged": true,
+  "all_required_data_dependencies_and_assets_already_on_server": true,
+  "client_network_or_chat_connection_required": false,
+  "server_must_remain_running": true,
+  "current_training_status": {
+    "status": "training",
+    "iteration": 62000,
+    "maximum_iterations": 100000,
+    "mean_recent_loss": 0.027495063561946153,
+    "lr": 3.187298933606878e-05,
+    "elapsed_seconds": 3851.0845510990475,
+    "updates_per_second": 16.09936088842974,
+    "best_native_validation_success_rate": 0.52,
+    "best_iteration": 60000,
+    "max_memory_allocated_bytes": 981733376
+  },
+  "background_workflow": {
+    "status": "waiting_for_existing_training_and_test",
+    "pipeline_pid": 89532,
+    "finisher_pid": 94097,
+    "started_beijing": "2026-11-16T21:42:58.264038+08:00",
+    "network_required": false,
+    "training_restarted": false
+  },
+  "verified_beijing": "2026-11-16T21:44:07.933620+08:00",
+  "project_filesystem": "/home/catlab ext4   /dev/nvme0n1p1[/student/lhy]",
+  "network_filesystem_detected": false
+}

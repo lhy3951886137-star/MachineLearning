@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "initial_weights_match_random_seed_reconstruction": true,
+  "trained_weights_differ_from_initial_weights": true,
+  "maximum_trained_action_error_vs_unmodified_official_rollout": 0.0,
+  "fixed_observation_actions_compared": 80,
+  "weights_unchanged_during_interface_audit": true,
+  "deployed_fingerprint": "00f4810810dbb891516f128af74ba0945978e8e65217dfafb14c116c003f1742"
+}

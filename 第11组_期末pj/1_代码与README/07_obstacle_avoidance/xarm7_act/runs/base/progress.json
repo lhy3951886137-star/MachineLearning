@@ -1,0 +1,14 @@
+{
+  "stage": "base",
+  "step": 3000,
+  "total_steps": 3000,
+  "masked_action_L1": 0.08598403632640839,
+  "KL": 0.0038464758545160294,
+  "loss": 0.12444879114627838,
+  "gradient_norm": 9.418990135192871,
+  "elapsed_seconds": 252.81015133857727,
+  "updated_beijing": "2026-11-16T10:46:07.973517+08:00",
+  "physical_gpu": 2,
+  "best_step": 2500,
+  "best_validation_prior_L1": 0.12048795488145617
+}

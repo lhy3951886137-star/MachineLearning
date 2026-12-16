@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "required": 0.85,
+  "selected": {
+    "checkpoint": "C:\\Users\\LHY\\Desktop\\self\\round4\\runs\\precision_diffusion_100k\\best.pt",
+    "sha256": "21eee80e5e93869cafd7c9549935cf4f6fe0c3bfb665332ce058ce45658670e0",
+    "step": 80000,
+    "execution": 4,
+    "development_success": 0.92
+  },
+  "candidates": [
+    {
+      "execution": 8,
+      "success_rate": 0.92,
+      "successes": 46,
+      "n": 50,
+      "success_ci95": [
+        0.8116149745493629,
+        0.9684509967442093
+      ],
+      "mean_max_coverage": 0.9434297956154922,
+      "failed_distance_at_max_mm": 8.97194272660249,
+      "failed_angle_at_max_deg": 3.0058336185354713,
+      "step": 80000,
+      "validation_loss": 0.021155148698017
+    },
+    {
+      "execution": 4,
+      "success_rate": 0.92,
+      "successes": 46,
+      "n": 50,
+      "success_ci95": [
+        0.8116149745493629,
+        0.9684509967442093
+      ],
+      "mean_max_coverage": 0.9468075335681887,
+      "failed_distance_at_max_mm": 6.674907981840951,
+      "failed_angle_at_max_deg": 2.228342028525371
+    }
+  ],
+  "confirmation": {
+    "success_rate": 0.92,
+    "successes": 46,
+    "n": 50,
+    "success_ci95": [
+      0.8116149745493629,
+      0.9684509967442093
+    ],
+    "mean_max_coverage": 0.946009531930985,
+    "failed_distance_at_max_mm": 6.355960871614732,
+    "failed_angle_at_max_deg": 2.9955151014107617
+  },
+  "vision_started": false
+}

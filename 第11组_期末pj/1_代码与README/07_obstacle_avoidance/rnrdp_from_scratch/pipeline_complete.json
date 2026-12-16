@@ -1,0 +1,6 @@
+{
+  "status": "complete",
+  "training": true,
+  "obstacle_episodes": 100,
+  "finished_beijing": "2026-11-16T22:22:27.443345+08:00"
+}

@@ -1,0 +1,20 @@
+{
+  "phase": "continuous_privileged_expert",
+  "partition": "quality",
+  "parent_seeds": [
+    921010,
+    921011,
+    921012,
+    921013,
+    921014
+  ],
+  "control_step": 48,
+  "max_control_steps": 96,
+  "expert_steps": 141,
+  "completed_in_batch": 5,
+  "batch_size": 5,
+  "updated_unix": 1794026118.2775152,
+  "elapsed_seconds": 56.405922412872314,
+  "expert_beta": 1.0,
+  "training_started": false
+}

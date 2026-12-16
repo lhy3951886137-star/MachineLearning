@@ -1,0 +1,12 @@
+{
+  "status": "pretraining_design_preflight",
+  "files": {
+    "common.py": "d43bd0b44d8598e23a3ffd97e6301e7ec1b2e12ceaa4750b52b3c08c4a82f642",
+    "environment.py": "b7630d31dc5722088bd9aed6eab377aaf8acab8ad53e5aa54f458e3d32e2970e",
+    "expert.py": "d621f4afa5a8c847822bfa1c6aa043c11b13d4943baf09b12607bbe5d44d6fed",
+    "preflight.py": "5fae1022fe4fc47c9c9c8ad865ede41122028f96f0d3b8d813d39d4ed4036dfd",
+    "artifacts/preflight_physics.json": "08ddee0cdbb3ca467494002d051cf4c1c9294e8f3d64868f150fd663088aa4d6"
+  },
+  "optimizer_steps": 0,
+  "reason": "One teacher trajectory reached target but collided; increase teacher clearance and reduce command speed. Physical collision threshold remains zero."
+}

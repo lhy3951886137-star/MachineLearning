@@ -1,0 +1,7 @@
+{
+  "reason": "Test harness installed CPU normalizer AFTER moving core to CUDA; production trainer already installs normalizer BEFORE .cuda()",
+  "first_error": "Expected all tensors on same device cuda:0 and cpu",
+  "fix": "Use the production ordering: set normalizer, then move complete core to CUDA",
+  "source_changes": false,
+  "optimizer_steps": 0
+}

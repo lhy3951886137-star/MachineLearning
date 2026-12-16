@@ -1,0 +1,21 @@
+{
+  "step": 10000,
+  "total_steps": 10000,
+  "loss": 0.0013086043763905764,
+  "noise_MSE_common_original": 0.0006688412395305932,
+  "noise_MSE_second_half": 0.0019483674550428987,
+  "second_half_source": "continuous_expert_recovery",
+  "original_sample_draws": 320000,
+  "recovery_sample_draws": 320000,
+  "original_equivalent_epochs": 16.43554185927067,
+  "lr": 0.0,
+  "best_development_max_coverage": 0.9439276118545955,
+  "best_step": 0,
+  "elapsed_seconds": 2026.0510494709015,
+  "updated_unix": 1794040061.9900458,
+  "physical_gpu": 4,
+  "arm": "D2",
+  "model": "D2_rgb_cnn_neargoal_s42",
+  "training_seed": 42,
+  "loss_type": "per_sequence_valid_action_masked_epsilon_MSE"
+}

@@ -1,0 +1,8 @@
+{
+  "seed": 1200166,
+  "split": "obstacle_train",
+  "accepted": false,
+  "reason": "teacher_or_layout_rejected",
+  "error": "AssertionError()",
+  "steps": 0
+}

@@ -1,0 +1,27 @@
+{
+  "description": "RAIN's released U-ACT proposal, no refinement; ACT-derived baseline",
+  "episodes": 2,
+  "successes": 0,
+  "success_rate": 0.0,
+  "success_wilson95": [
+    0.0,
+    0.6576197724933469
+  ],
+  "collision_rate": 0.0,
+  "collision_wilson95": [
+    0.0,
+    0.6576197724933469
+  ],
+  "timeout_rate": 1.0,
+  "mean_maximum_coverage": 0.6357575953006744,
+  "mean_final_coverage": 0.49939393997192383,
+  "batch_statistics": [
+    {
+      "wall_seconds": 1.6105322320363484,
+      "inference_batch_mean_ms": 2.2915262496098876,
+      "inference_batch_p95_ms": 9.96744623116683,
+      "episodes": 2,
+      "max_memory_allocated_bytes": 92659200
+    }
+  ]
+}

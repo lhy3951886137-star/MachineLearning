@@ -1,0 +1,6 @@
+{
+  "steps": 100000,
+  "best_validation_success": 0.88,
+  "best_validation_coverage": 0.9475459444746712,
+  "seconds": 23062.875
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "archive_sha256": "fa89e20bae82471da2daad9485ee10a68fa13174cdaa023961b39bc55d767c78",
+  "checkpoint_sha256": "c3f1aa99fd941eaf65c86da9ef1c6df2c00504584620280a54c7395463901541",
+  "episode_traces_verified": 100,
+  "video_hashes_verified": 3,
+  "preserved_local_conflicts_with_server_copy": []
+}

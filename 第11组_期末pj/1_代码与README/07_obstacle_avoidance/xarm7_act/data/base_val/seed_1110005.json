@@ -1,0 +1,92 @@
+{
+  "seed": 1110005,
+  "split": "base_val",
+  "accepted": true,
+  "layout": {
+    "seed": 1110005,
+    "obstacles": false,
+    "start": [
+      0.06104946636631878,
+      -0.16560578343368182,
+      0.08767230915229624,
+      0.8684743360932968,
+      -0.08666976249296865,
+      1.1028627144068808,
+      -0.09637952551333202
+    ],
+    "goal": [
+      0.4569310441365137,
+      0.1719392881707545,
+      0.6304229300341462
+    ],
+    "goal_q": [
+      0.17193235742715754,
+      -0.4221386051187929,
+      0.18174210107525626,
+      1.2762995474131116,
+      -0.03947141724978837,
+      1.0248253287405753,
+      -0.09637952551333202
+    ],
+    "boxes": [
+      {
+        "position": [
+          4,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          5,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      },
+      {
+        "position": [
+          6,
+          4,
+          4
+        ],
+        "yaw": 0.0
+      }
+    ],
+    "generation_attempt": 2,
+    "direct_path_blocked": false
+  },
+  "planner": {
+    "waypoints": 2,
+    "command_steps": 29,
+    "planner": "RRT-Connect; deterministic shortcuts; actual actuator execution required"
+  },
+  "steps": 40,
+  "any_collision": false,
+  "last": {
+    "position_error_m": 0.013077556006795407,
+    "obstacle_collision": false,
+    "self_collision": false,
+    "minimum_obstacle_clearance_m": 0.05,
+    "success": true,
+    "step": 40,
+    "actual_command": [
+      0.17218760998609195,
+      -0.42435512205507886,
+      0.1806325147941835,
+      1.2747339438386682,
+      -0.03739850663872263,
+      1.0248438728765177,
+      -0.09637964337525366
+    ],
+    "tcp": [
+      0.45525977836254294,
+      0.17038052611360893,
+      0.6175466105804813
+    ]
+  },
+  "reason": "qualified",
+  "raw_sha256": "234286488138e83bd54389f1cb2686e3901e234f622c8abd633e0ee795081ace",
+  "labels": "actual continuous executed7-joint actuator targets; no stitched counterfactual or isolated correction labels"
+}

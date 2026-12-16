@@ -1,0 +1,69 @@
+{
+  "url": "https://huggingface.co/datasets/haosulab/ManiSkill_Demonstrations/resolve/d674485bbffdd533914e52d272fdda34c0515608/demos/PushT-v1/rl/ppo_pd_ee_delta_pos_ckpt.pt",
+  "path": "C:\\Users\\LHY\\Desktop\\推T训练\\research_act_posttraining_20261116\\checkpoints\\maniskill_ppo_pd_ee_delta_pos_ckpt.pt",
+  "bytes": 1128482,
+  "sha256": "310ca96750e285573a424dca270a732bccd74bf44f09f26e0fe81016899aa340",
+  "format": "torch.load(weights_only=True)",
+  "tensors": {
+    "actor_logstd": [
+      1,
+      3
+    ],
+    "critic.0.weight": [
+      256,
+      31
+    ],
+    "critic.0.bias": [
+      256
+    ],
+    "critic.2.weight": [
+      256,
+      256
+    ],
+    "critic.2.bias": [
+      256
+    ],
+    "critic.4.weight": [
+      256,
+      256
+    ],
+    "critic.4.bias": [
+      256
+    ],
+    "critic.6.weight": [
+      1,
+      256
+    ],
+    "critic.6.bias": [
+      1
+    ],
+    "actor_mean.0.weight": [
+      256,
+      31
+    ],
+    "actor_mean.0.bias": [
+      256
+    ],
+    "actor_mean.2.weight": [
+      256,
+      256
+    ],
+    "actor_mean.2.bias": [
+      256
+    ],
+    "actor_mean.4.weight": [
+      256,
+      256
+    ],
+    "actor_mean.4.bias": [
+      256
+    ],
+    "actor_mean.6.weight": [
+      3,
+      256
+    ],
+    "actor_mean.6.bias": [
+      3
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "upstream_commit": "baab60ede2e89167c1b7aaed41a9aa8e690a9d1e",
+  "upstream_kinematics_sha256": "7f7a90a7c898e27a629618cbcc2b536d25feb9c8743c9e46b4882b8a39917e96",
+  "original_delta_IK_max_error_rad": 0.0,
+  "optimizer_updates": 0,
+  "checked_beijing": "2026-11-16T16:22:29.117827+08:00",
+  "changed": "Restore translation-only3D pseudoinverse; current default6D damped IK is incompatible with this published policy"
+}

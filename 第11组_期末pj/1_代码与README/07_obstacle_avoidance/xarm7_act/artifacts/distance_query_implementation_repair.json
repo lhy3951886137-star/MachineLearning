@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "checked_beijing": "2026-11-16T11:16:07.594764+08:00",
+  "archive": "/home/catlab/xarm7_act_20261116/artifacts/distance_query_revision0",
+  "native_distance_query_issue": "https://github.com/google-deepmind/mujoco/issues/3383",
+  "scope": "Read-only reset validation: canonical contact threshold0 unchanged; every robot-obstacle convex pair must have a positive engine-independent support-gap/SAT certificate",
+  "certificate_unit_audit": {
+    "status": "PASS",
+    "overlap_and_touch_rejected": true,
+    "separated_boxes_positive_certificate": true
+  },
+  "initialization_checks": [
+    {
+      "seed": 1300000,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.03198410110156119,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300001,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.003259489529817805,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300002,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.017278753635900305,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300003,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.03881715228828431,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300004,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.008602966918174748,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300005,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.041136966952699305,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300006,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.019986144317672455,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300007,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.0020494972909672615,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300008,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.006627994813469873,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300009,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.002396240913485004,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300010,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.01994904531705438,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300011,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.01784860515265954,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300012,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.018306813511397124,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300013,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.007170467959609586,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300014,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.003419189106122933,
+      "original_initial_qpos_and_RGB_identical": true,
+      "original_result_bytes_unchanged": true
+    },
+    {
+      "seed": 1300015,
+      "all_obstacle_pairs_separated": true,
+      "positive_certificates": 51,
+      "minimum_proven_lower_bound_m": 0.0002988982402013507,
+      "actor_actions_executed": 0
+    }
+  ],
+  "existing15_results_unchanged": true,
+  "all16_layouts_unchanged": true,
+  "original_protocol_sha256": "0cb75dac7a70fa6234bfd8d17cda741e0f74f73a937545764d0e81a7770bb28b",
+  "old_source_manifest_sha256": "927c617b364be6f01c4cc012f56e4daf38de606d8a0afb4495c5c7296cf006df",
+  "new_source_manifest_sha256": "a9f88852003076b6fc1547f9cfc79a64f3cdf735b7bc2935d71eccc357a54b1e",
+  "physical_backend_or_controller_changed": false,
+  "model_changed": false,
+  "actor_reruns": 0,
+  "optimizer_updates": 0,
+  "minimum_distance_metric_note": "Native mj_geomDistance measurements can contain false zeros; treat clearance as diagnostic only, not an exact geometric clearance claim"
+}

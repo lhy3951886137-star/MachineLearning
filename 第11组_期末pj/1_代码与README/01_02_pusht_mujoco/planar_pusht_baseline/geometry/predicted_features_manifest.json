@@ -1,0 +1,19 @@
+{
+  "predictor_sha256": "37be4bf269446012d47945455cfc75d9fb38e3ecdebc15014d0f73dfbf555593",
+  "feature_cache_sha256": "3947a0df4a983f61a6563f2d83d5d4aef4637aaa3b6d513117b55ac85b079c7c",
+  "shape": [
+    25650,
+    20
+  ],
+  "inputs": [
+    "RGB",
+    "pusher_xy"
+  ],
+  "partitions": [
+    "train",
+    "validation"
+  ],
+  "test_rows": "NaN; not computed",
+  "features": "CNN-predicted9xy then measured pusher2xy; no truth keypoints",
+  "final_test_used": false
+}

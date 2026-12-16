@@ -1,0 +1,15 @@
+{
+  "policy": "RAIN_original",
+  "seed": 261116023,
+  "success": 1,
+  "collision": 0,
+  "robot_collision": 0,
+  "tee_collision": 0,
+  "steps": 82,
+  "maximum_coverage": 0.9078788161277771,
+  "final_coverage": 0.9078788161277771,
+  "peak_obstacle_impulse_Ns": 0.0,
+  "timeout": 0,
+  "initial_state_sha256": "4bd75a8cdbfcd60c445083e6f701212273b99ca52f4f81c5bd9d0234303fef50",
+  "optimizer_updates": 0
+}

@@ -1,0 +1,30 @@
+{
+  "architecture": "colorlift.conditional.ConditionalACT",
+  "checkpoint": "model/policy.pt",
+  "colors": {
+    "red": 0,
+    "yellow": 1,
+    "blue": 2
+  },
+  "RGB_cameras": [
+    "color_front",
+    "color_side"
+  ],
+  "RGB_shape": [
+    2,
+    128,
+    128,
+    3
+  ],
+  "state_dim": 16,
+  "learned_color_embedding_dim": 32,
+  "OSC_kp": 260,
+  "control_hz": 20,
+  "approach_z": 0.865,
+  "grasp_z": 0.818,
+  "lift_z": 0.875,
+  "query_every": 3,
+  "action_label": "world XYZ + four-phase logits",
+  "actual_OSC": "normalized xyz increments, zero rotation, gripper command",
+  "usage": "CUDA_VISIBLE_DEVICES=4 MUJOCO_EGL_DEVICE_ID=4 python -m colorlift.conditional_demo --gpu 4 --color red --seed 76000 --tag demo"
+}

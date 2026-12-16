@@ -1,0 +1,15 @@
+{
+  "architecture": "colorlift.conditional.ConditionalACT(max_chunk=4, pretrained=False)",
+  "checkpoint": "model/policy.pt",
+  "color_IDs": {
+    "red": 0,
+    "yellow": 1,
+    "blue": 2
+  },
+  "input": "two RGB cameras +16 robot/phase values +color embedding",
+  "horizon": "forecast capacity4, contact/recovery supervision2, execute2 before replanning",
+  "controller": "RecoveryExecutor, target-independent clearance gate",
+  "example": "CUDA_VISIBLE_DEVICES=1 MUJOCO_EGL_DEVICE_ID=1 python -m colorlift.recovery_demo --gpu 1 --color red --disturbed --seed 83000 --tag demo",
+  "teacher_data_on_server": "/home/catlab/mujoco_robosuite/experiments/colorlift_recovery_v1/data",
+  "delivery": "All videos/CSV/metadata and macro labels included. Raw RGB/mask trajectory NPZ files stay on server; six pilot NPZ examples included."
+}

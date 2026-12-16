@@ -1,0 +1,16 @@
+# Unified requirements for Task 1 (Normal Push-T) & Task 2 (Random 360° Push-T)
+# Install PyTorch + torchvision matching your CUDA version first:
+#   https://pytorch.org/get-started/locally/
+# Reference tested versions: Python 3.12, PyTorch 2.11.0+cu128, torchvision, MuJoCo 3.3.7, robosuite 1.5.2
+
+robosuite==1.5.2
+mujoco==3.3.7
+numpy==1.26.4
+scipy==1.17.1
+h5py==3.16.0
+shapely==2.2.0
+diffusers==0.35.1
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+Pillow>=10.0.0
+matplotlib>=3.8.0

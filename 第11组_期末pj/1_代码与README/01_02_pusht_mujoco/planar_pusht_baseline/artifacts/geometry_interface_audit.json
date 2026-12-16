@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "train_frames": 20618,
+  "validation_frames": 2816,
+  "sealed_test_frames_read": 0,
+  "keypoint_shape": [
+    9,
+    2
+  ],
+  "coordinate_system": "512world pixels; image96 factor96/512; padding16",
+  "canonical_keypoints_train_only": [
+    [
+      9.269786355586447,
+      90.04097371303664
+    ],
+    [
+      -60.98347204067699,
+      -1.1867302591465112
+    ],
+    [
+      60.91275545336373,
+      -1.3933632097803361
+    ],
+    [
+      -0.27050380469347424,
+      25.5436248336174
+    ],
+    [
+      -14.06492750548876,
+      122.8158537591865
+    ],
+    [
+      39.002738383079844,
+      32.85740442589076
+    ],
+    [
+      -39.96641438678184,
+      32.72965528901653
+    ],
+    [
+      -16.824344029664804,
+      62.86317894350347
+    ],
+    [
+      23.54146149546731,
+      -1.7002876979829686
+    ]
+  ],
+  "pose_vs_recorded_keypoints": [
+    {
+      "pose_index_offset": -1,
+      "rmse_world_px": 5.02227032082359
+    },
+    {
+      "pose_index_offset": 0,
+      "rmse_world_px": 0.010196947425521376
+    },
+    {
+      "pose_index_offset": 1,
+      "rmse_world_px": 4.961994030373743
+    }
+  ],
+  "moving_train_frames": 8873,
+  "render_rgb_mae_by_frame_offset": {
+    "-1": 0.6797417534722222,
+    "0": 0.077667236328125,
+    "1": 0.6635691324869792
+  },
+  "render_restore_order": "angle before position",
+  "sequence_alignment_checks": 100,
+  "normalizer_roundtrip_max_world_px": 3.0517578125e-05,
+  "labels_sha256": "413086dcfd4af72679def336fc9e3a05b3a47f2ed89141cec0775c4e09a30b6e",
+  "geometry_protocol_sha256": "03a8dc6531f9013003bf25455e854cacb9afc53c22b60a7a2b900d86c2e52731",
+  "frozen_source_manifest_sha256": "32d41a83f05a1098ba5e55f25ed68dedcae86c5563360d88865f8d167866e59a",
+  "invalid_padding_loss_and_gradient_masked": true,
+  "truth_actor_input_rejected": true,
+  "random_model_forward_backward_finite": true,
+  "optimizer_steps_in_audit": 0,
+  "final_test_used": false
+}

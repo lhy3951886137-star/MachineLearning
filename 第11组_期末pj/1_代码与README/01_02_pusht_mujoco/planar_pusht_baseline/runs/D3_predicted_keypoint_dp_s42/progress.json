@@ -1,0 +1,15 @@
+{
+  "step": 930250,
+  "total_steps": 930250,
+  "epoch": 3050,
+  "total_epochs": 3050,
+  "loss": 0.0001869458210421726,
+  "lr": 0.0,
+  "best_development_max_coverage": 0.9621930814243964,
+  "best_epoch": 650,
+  "elapsed_seconds": 92434.82684445381,
+  "updated_unix": 1794018237.55266,
+  "physical_gpu": 4,
+  "model": "D3_predicted_keypoint_diffusion",
+  "training_seed": 42
+}

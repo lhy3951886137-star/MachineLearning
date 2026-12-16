@@ -1,0 +1,24 @@
+{
+  "label": "D3_keypoint_cnn_s42",
+  "architecture": "GroupNorm heatmap U-Net channels32/64/128/256; 9 ordered keypoints",
+  "input": "single96RGB only, white padding16, output128 heatmaps; no external weights",
+  "target": "recorded data/keypoint world coordinates; train164 labels only",
+  "seed": 42,
+  "epochs": 120,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "lr": 0.0003,
+  "weight_decay": 1e-05,
+  "scheduler": "cosine,100 update warmup",
+  "heatmap_sigma_render_px": 1.5,
+  "coordinate_loss_weight": 10,
+  "checkpoint_selection": "lowest mean validation keypoint Euclidean error",
+  "validation_gate": {
+    "mean_world_px_max": 8.0,
+    "p95_world_px_max": 20.0
+  },
+  "total_steps": 38760,
+  "train_frames": 20618,
+  "validation_frames": 2816,
+  "external_weights": false
+}

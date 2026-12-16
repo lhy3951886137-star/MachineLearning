@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "sequence_alignment_checks": 24,
+  "padding_loss_and_gradient_masked": true,
+  "truth_actor_input_rejected": true,
+  "normalizer_roundtrip_px": 0.0,
+  "prefix_replay_state_error": 0.0,
+  "prefix_replay_RGB_mae": 0.0,
+  "physics_cases": [
+    {
+      "seed": 929900,
+      "position_error_px": 0.12796074324862758,
+      "angle_error_rad": 0.001232849017073434,
+      "target_change_px": 19.999999999999993,
+      "candidate_count": 101
+    },
+    {
+      "seed": 929901,
+      "position_error_px": 0.1233667649678212,
+      "angle_error_rad": 0.0012041255872989876,
+      "target_change_px": 19.999999999999993,
+      "candidate_count": 101
+    }
+  ],
+  "mean_one_step_position_error_px": 0.1256637541082244,
+  "planning_seconds": 7.997293472290039,
+  "output_shape": [
+    2,
+    8,
+    2
+  ],
+  "optimizer_steps": 0,
+  "recovery_training_samples_used": 0,
+  "audit_fixture_not_training": true,
+  "final_test_used": false
+}

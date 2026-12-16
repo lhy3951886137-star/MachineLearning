@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "reason": "InferenceMode tensors leaked into mutable physics state and masked actions. Validation must use no_grad around environment stepping; no learning hyperparameter change.",
+  "failed_environment_steps": 2097152,
+  "failed_iteration": 64,
+  "last_durably_logged_optimizer_updates": 7072,
+  "lost_trained_parameters": true,
+  "usable_checkpoint": "Only unchanged step0 parent; no trained checkpoint survived",
+  "next_attempt": "Restart from exact same official weights/seed with original20971520-step protocol; aborted compute separately reported, no claim of an uninterrupted run",
+  "original_protocol_sha256": "7a750d23e3d7b1d726a50897439672c365e577fcca3f8b2ac7cc42a0335eca22",
+  "archived_files": 16,
+  "updated_beijing": "2026-11-16T16:18:05.482006+08:00",
+  "implementation_revision": 1,
+  "source_changes": [
+    "train_ppo.py",
+    "obstacle_env.py"
+  ],
+  "fixes": [
+    "Use no_grad around physical evaluation, never inference tensors in mutable physics buffers",
+    "Refresh new qpos forward kinematics before sampling cube clearance; previous episode TCP cache must not affect layouts",
+    "Rebuild scene for every paired evaluation/collection replay to clear previous contact-solver warm starts",
+    "Save progress/checkpoint every PPO iteration; preserve failure checkpoint and actual executed step counter"
+  ],
+  "repaired_actor_step0_reference": {
+    "n": 40,
+    "success": 0.625,
+    "collision": 0.3499999940395355,
+    "maximum_coverage": 0.7443939447402954,
+    "terminal_coverage": 0.720575749874115
+  },
+  "invalid_old_obstacle_metrics": "Revision0 initial67.5% used stale robot-pose layout filtering; do not compare it with repaired results",
+  "protocol_unchanged": true,
+  "reward_budget_thresholds_unchanged": true,
+  "repeated_validation": "80 episodes, identical initial observations and all repeated summary values",
+  "actual_prefix_replay_state_error": 0,
+  "actual_prefix_replay_physics_error": 0,
+  "extra_aborted_environment_steps": 2097152,
+  "original_source_and_partial_attempt": "artifacts/implementation_revision0"
+}

@@ -1,0 +1,32 @@
+{
+  "enabled": false,
+  "status": "not_registered_in_this_round",
+  "reason": "Recovery data did not pass its preregistered efficacy gate; both selected continuations revert to identical frozen D1. No audited deployable future-trajectory scorer was registered.",
+  "development_only": true,
+  "selected_checkpoints_identical": true,
+  "selected_pair_note": "zero differences and intervals reflect the SAME weights, not independently improved trained policies",
+  "fixed_last_10000_development": {
+    "success": {
+      "D2_last_minus_D1C_last": -0.1,
+      "ci95": [
+        -0.4,
+        0.15
+      ]
+    },
+    "max_coverage": {
+      "D2_last_minus_D1C_last": -0.04412714732713711,
+      "ci95": [
+        -0.11077797387228988,
+        0.004552943841842467
+      ]
+    },
+    "final_coverage": {
+      "D2_last_minus_D1C_last": -0.02630512448246719,
+      "ci95": [
+        -0.06442189338109292,
+        0.005352745743824261
+      ]
+    }
+  },
+  "final_test_used": false
+}

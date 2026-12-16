@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "required": 0.85,
+  "selected": {
+    "checkpoint": "C:\\Users\\LHY\\Desktop\\self\\stage2\\runs\\vision_diffusion\\best.pt",
+    "sha256": "8c54df3b7e234f34f04e65414dd783a45aa75b6fa3a31ff6c348e4a40ab8d88d",
+    "step": 50000,
+    "n_action_steps": 4,
+    "num_inference_steps": 16,
+    "development_success": 0.88
+  },
+  "confirmation": {
+    "success_rate": 0.9,
+    "successes": 45,
+    "n": 50,
+    "success_ci95": [
+      0.7863950966521162,
+      0.956524876008429
+    ],
+    "mean_max_coverage": 0.9461486921559654
+  },
+  "stage3_started": false
+}

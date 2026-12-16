@@ -1,0 +1,11 @@
+{
+  "uid": "base_0363",
+  "source_group": "base",
+  "seed": 30000474,
+  "frames": 1433,
+  "partition": "train",
+  "rgb_rel": "full_random_rgb_all/base_0363_rgb.npy",
+  "meta_rel": "full_random_rgb_all/base_0363.npz",
+  "max_replay_error": 0.0,
+  "rgb_bytes": 140869760
+}

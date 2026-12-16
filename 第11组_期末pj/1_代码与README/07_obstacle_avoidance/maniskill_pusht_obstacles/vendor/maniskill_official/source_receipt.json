@@ -1,0 +1,36 @@
+{
+  "repository": "mani-skill/ManiSkill",
+  "revision": "62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3",
+  "files": [
+    {
+      "path": "examples/baselines/act/act/detr/detr_vae.py",
+      "url": "https://raw.githubusercontent.com/mani-skill/ManiSkill/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3/examples/baselines/act/act/detr/detr_vae.py",
+      "bytes": 6899,
+      "sha256": "ed8b83c498172c486594c58f5e078dd4392de8983685ee87a99166825a468b37"
+    },
+    {
+      "path": "examples/baselines/act/act/detr/transformer.py",
+      "url": "https://raw.githubusercontent.com/mani-skill/ManiSkill/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3/examples/baselines/act/act/detr/transformer.py",
+      "bytes": 12986,
+      "sha256": "5bc6700b6be400e7c974592ffc8a2b92d1f6f2cf4831198f7cb8f1de4a59bd4c"
+    },
+    {
+      "path": "examples/baselines/act/act/detr/backbone.py",
+      "url": "https://raw.githubusercontent.com/mani-skill/ManiSkill/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3/examples/baselines/act/act/detr/backbone.py",
+      "bytes": 4871,
+      "sha256": "2c890315cbf19567a4cf104d30da20daca3dcdb5ae5fc965c500674ae9707b12"
+    },
+    {
+      "path": "examples/baselines/act/act/detr/position_encoding.py",
+      "url": "https://raw.githubusercontent.com/mani-skill/ManiSkill/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3/examples/baselines/act/act/detr/position_encoding.py",
+      "bytes": 3390,
+      "sha256": "6461b7da106498df00f3e8db6edc7cd020ea86060861fc4983dba4fd163e6bf9"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/mani-skill/ManiSkill/62ff3a5896b4d5b4cf0ac4c8d79afe600c9404a3/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ]
+}

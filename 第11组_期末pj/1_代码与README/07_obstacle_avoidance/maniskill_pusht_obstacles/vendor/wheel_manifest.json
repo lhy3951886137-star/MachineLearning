@@ -1,0 +1,1028 @@
+[
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "da6e2eaa1c050b2da329b3915f7749eec43bde934a380bd209ea1ecd7f4151be"
+    },
+    "digests": {
+      "blake2b_256": "4a44cac08a55040c45f31e18cdc09a9dcc74bbd053fa36eb78c527d0318862bb",
+      "md5": "a3a079ee50bd02bb8540b34d706cad72",
+      "sha256": "685de2f03c300b1ede49881a1bf6306ad062082d39c8d3be8b8e85603f32e33a"
+    },
+    "downloads": -1,
+    "filename": "mani_skill-3.0.1-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "a3a079ee50bd02bb8540b34d706cad72",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 101729066,
+    "upload_time": "2026-04-21T05:52:19",
+    "upload_time_iso_8601": "2026-04-21T05:52:19.889336Z",
+    "url": "https://files.pythonhosted.org/packages/4a/44/cac08a55040c45f31e18cdc09a9dcc74bbd053fa36eb78c527d0318862bb/mani_skill-3.0.1-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "mani-skill",
+    "version": "3.0.1",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/4a/44/cac08a55040c45f31e18cdc09a9dcc74bbd053fa36eb78c527d0318862bb/mani_skill-3.0.1-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "631481cb05e52e76e64bcc1218a8897ab1be63043b864add6aa5bb662a3716e8"
+    },
+    "digests": {
+      "blake2b_256": "8edd78e25ff9733bbe0dcdc5ea6c06e2dbeb73e696f0f43e946711110fa279fc",
+      "md5": "686149196611d56a4b2f28fb79899653",
+      "sha256": "9a5eb4dc2efdf9b451cdd77a955d45578a5d81474d4e98089bbc36eeb4a07e45"
+    },
+    "downloads": -1,
+    "filename": "sapien-3.0.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "686149196611d56a4b2f28fb79899653",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.7",
+    "size": 51304469,
+    "upload_time": "2026-03-10T08:34:25",
+    "upload_time_iso_8601": "2026-03-10T08:34:25.424208Z",
+    "url": "https://files.pythonhosted.org/packages/8e/dd/78e25ff9733bbe0dcdc5ea6c06e2dbeb73e696f0f43e946711110fa279fc/sapien-3.0.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "sapien",
+    "version": "3.0.3",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/8e/dd/78e25ff9733bbe0dcdc5ea6c06e2dbeb73e696f0f43e946711110fa279fc/sapien-3.0.3-cp311-cp311-manylinux_2_28_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "bd2fa6622bd4c956210f8b8209760587b68af65bdef9f211eaabadc60febee5f"
+    },
+    "digests": {
+      "blake2b_256": "a84d3cbfd81ed84db450dbe73a89afcd8bc405273918415649ac6683356afe92",
+      "md5": "502b8e05d70c048f5a3865bdb63040da",
+      "sha256": "61c3384b5575985bb7f85e43213bcb40f36fcdff388cae6bc229304c71f2843e"
+    },
+    "downloads": -1,
+    "filename": "gymnasium-0.29.1-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "502b8e05d70c048f5a3865bdb63040da",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 953939,
+    "upload_time": "2023-08-21T13:07:29",
+    "upload_time_iso_8601": "2023-08-21T13:07:29.934122Z",
+    "url": "https://files.pythonhosted.org/packages/a8/4d/3cbfd81ed84db450dbe73a89afcd8bc405273918415649ac6683356afe92/gymnasium-0.29.1-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "gymnasium",
+    "version": "0.29.1",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/a8/4d/3cbfd81ed84db450dbe73a89afcd8bc405273918415649ac6683356afe92/gymnasium-0.29.1-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "b09734a7fed44e84b4c8161934ce532dff1e779ec6822d415644d117f6381070"
+    },
+    "digests": {
+      "blake2b_256": "3ad0edc009c27b406c4f9cbc79274d6e46d634d139075492ad055e3d68445925",
+      "md5": "eb0cdd03e1ee2eb45c57c7340c98cf48",
+      "sha256": "666dbfb6ec68962c033a450943ded891bed2d54e6755e35e5835d63f4f6931d5"
+    },
+    "downloads": -1,
+    "filename": "numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "eb0cdd03e1ee2eb45c57c7340c98cf48",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.9",
+    "size": 18252005,
+    "upload_time": "2024-02-05T23:53:15",
+    "upload_time_iso_8601": "2024-02-05T23:53:15.637779Z",
+    "url": "https://files.pythonhosted.org/packages/3a/d0/edc009c27b406c4f9cbc79274d6e46d634d139075492ad055e3d68445925/numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "numpy",
+    "version": "1.26.4",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/3a/d0/edc009c27b406c4f9cbc79274d6e46d634d139075492ad055e3d68445925/numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "f8067f8509849ad2a63a81e5dd587fd70ae57503f571dfa6c7703b456df39deb"
+    },
+    "digests": {
+      "blake2b_256": "401d6a557841440c7d6ba98fa58717406ad59dcb0b15190bf9b7e3430791a81e",
+      "md5": "9ee24874e847f2ef16e3a89c6e1151ea",
+      "sha256": "06c045092eb03c376cc75abc7c82fa583dc10757b9f0b6e863627aafe14d6d95"
+    },
+    "downloads": -1,
+    "filename": "mplib-0.1.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "9ee24874e847f2ef16e3a89c6e1151ea",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.7",
+    "size": 12050097,
+    "upload_time": "2024-03-07T20:32:40",
+    "upload_time_iso_8601": "2024-03-07T20:32:40.217695Z",
+    "url": "https://files.pythonhosted.org/packages/40/1d/6a557841440c7d6ba98fa58717406ad59dcb0b15190bf9b7e3430791a81e/mplib-0.1.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "mplib",
+    "version": "0.1.1",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/40/1d/6a557841440c7d6ba98fa58717406ad59dcb0b15190bf9b7e3430791a81e/mplib-0.1.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "27317d804f8ffede83727a7b7739956992cae29c85e1861e8666561984637062"
+    },
+    "digests": {
+      "blake2b_256": "5dcd9c8d9ad2046ea5758ebf34350e1e300ffd8eb327925c1df64a9f21e99f20",
+      "md5": "b46b38865cf4e0d4ae8b05cf4792553f",
+      "sha256": "301a53e6400743965490ce6ae5d0d3ef11e220e04e1943f48e3fffd4003b1253"
+    },
+    "downloads": -1,
+    "filename": "pytorch_kinematics-0.7.6-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "b46b38865cf4e0d4ae8b05cf4792553f",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.6",
+    "size": 60302,
+    "upload_time": "2025-10-12T20:38:48",
+    "upload_time_iso_8601": "2025-10-12T20:38:48.663921Z",
+    "url": "https://files.pythonhosted.org/packages/5d/cd/9c8d9ad2046ea5758ebf34350e1e300ffd8eb327925c1df64a9f21e99f20/pytorch_kinematics-0.7.6-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "pytorch-kinematics",
+    "version": "0.7.6",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/5d/cd/9c8d9ad2046ea5758ebf34350e1e300ffd8eb327925c1df64a9f21e99f20/pytorch_kinematics-0.7.6-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "bb1ff9613217037f753ad85673982415960c447ee0311e344a4cbd7c352d52da"
+    },
+    "digests": {
+      "blake2b_256": "24354398bc89c8f1f398d893b3fcc81a8ede0da7bfa8be5ad070874689219d71",
+      "md5": "048e3c0ce5bef44dee2f28991435f832",
+      "sha256": "9942c7bf4c1040b3d97e53d178f96b4562b2f28cce6dc3955ca1d3e13ea5c137"
+    },
+    "downloads": -1,
+    "filename": "arm_pytorch_utilities-0.5.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "048e3c0ce5bef44dee2f28991435f832",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.6",
+    "size": 41061,
+    "upload_time": "2026-03-10T22:03:58",
+    "upload_time_iso_8601": "2026-03-10T22:03:58.097338Z",
+    "url": "https://files.pythonhosted.org/packages/24/35/4398bc89c8f1f398d893b3fcc81a8ede0da7bfa8be5ad070874689219d71/arm_pytorch_utilities-0.5.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "arm-pytorch-utilities",
+    "version": "0.5.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/24/35/4398bc89c8f1f398d893b3fcc81a8ede0da7bfa8be5ad070874689219d71/arm_pytorch_utilities-0.5.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "c15b189b95b7e517444588a2136e07be069c6c9d9f14079745e297fd31fb614c"
+    },
+    "digests": {
+      "blake2b_256": "5c7b6e29f8600d0df90ffce98850130e5ac993e1e29101fa655e38f6c0f60393",
+      "md5": "27794e3ee1bc379c724f7168304cb794",
+      "sha256": "50a1ee2f62e55f88c20069849aa12265a007aeaea6893f3d23ad4e40173c5c89"
+    },
+    "downloads": -1,
+    "filename": "pytorch_seed-0.2.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "27794e3ee1bc379c724f7168304cb794",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.6",
+    "size": 4201,
+    "upload_time": "2023-02-15T18:34:27",
+    "upload_time_iso_8601": "2023-02-15T18:34:27.098274Z",
+    "url": "https://files.pythonhosted.org/packages/5c/7b/6e29f8600d0df90ffce98850130e5ac993e1e29101fa655e38f6c0f60393/pytorch_seed-0.2.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "pytorch-seed",
+    "version": "0.2.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/5c/7b/6e29f8600d0df90ffce98850130e5ac993e1e29101fa655e38f6c0f60393/pytorch_seed-0.2.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "6afa87a73299a7c813933835b14939d5ca7304a4d515937ad5d8a9815cfa7457"
+    },
+    "digests": {
+      "blake2b_256": "9435386550fd60316d1e37eccdda609b074113298f23cef5bddb2049823fe666",
+      "md5": "dedcf0749f1cc922ffd70b7eab849814",
+      "sha256": "053f7c3f5128ca2e9aceb66892b1a3c8936d02c686e707bee96e19deef4bc4a0"
+    },
+    "downloads": -1,
+    "filename": "dacite-1.9.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "dedcf0749f1cc922ffd70b7eab849814",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 16600,
+    "upload_time": "2025-02-05T09:27:24",
+    "upload_time_iso_8601": "2025-02-05T09:27:24.345287Z",
+    "url": "https://files.pythonhosted.org/packages/94/35/386550fd60316d1e37eccdda609b074113298f23cef5bddb2049823fe666/dacite-1.9.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "dacite",
+    "version": "1.9.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/94/35/386550fd60316d1e37eccdda609b074113298f23cef5bddb2049823fe666/dacite-1.9.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "e56a90384dacebea802ade6fc5c5ec70901e1211b10adc0e680c1a3b4d51a0b6"
+    },
+    "digests": {
+      "blake2b_256": "617af38385f1b2d5f54221baf1db3d6371dc6eef8041d95abff39576c694e9d9",
+      "md5": "3e7f5ac8d47064fbe232929d38db1662",
+      "sha256": "1c70399d9e9473ecc23311fd947f727f7c69ed0b063244828c383aa1aefa5941"
+    },
+    "downloads": -1,
+    "filename": "transforms3d-0.4.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "3e7f5ac8d47064fbe232929d38db1662",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.6",
+    "size": 1376759,
+    "upload_time": "2024-06-20T11:09:19",
+    "upload_time_iso_8601": "2024-06-20T11:09:19.430117Z",
+    "url": "https://files.pythonhosted.org/packages/61/7a/f38385f1b2d5f54221baf1db3d6371dc6eef8041d95abff39576c694e9d9/transforms3d-0.4.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "transforms3d",
+    "version": "0.4.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/61/7a/f38385f1b2d5f54221baf1db3d6371dc6eef8041d95abff39576c694e9d9/transforms3d-0.4.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "d36a977022d312994c516c569028eb03334f71c16933605a5dd28141ba0761b2"
+    },
+    "digests": {
+      "blake2b_256": "ec81951a108396aa850a096be95cd9ccd38ef9f33ae35b40b512be975e2c994d",
+      "md5": "1e79abb610080cc3d34d52b6854bba6a",
+      "sha256": "bdafda66d5c8a9564d7d82f5673c06f8b4fc51c86de959fafee0e169fcfea12a"
+    },
+    "downloads": -1,
+    "filename": "trimesh-4.10.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "1e79abb610080cc3d34d52b6854bba6a",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 736626,
+    "upload_time": "2025-11-24T19:57:49",
+    "upload_time_iso_8601": "2025-11-24T19:57:49.158740Z",
+    "url": "https://files.pythonhosted.org/packages/ec/81/951a108396aa850a096be95cd9ccd38ef9f33ae35b40b512be975e2c994d/trimesh-4.10.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "trimesh",
+    "version": "4.10.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/ec/81/951a108396aa850a096be95cd9ccd38ef9f33ae35b40b512be975e2c994d/trimesh-4.10.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "9a9597bff0f8ad924943c71e0358c81257cc2b304f6841155515ce8bc169342f"
+    },
+    "digests": {
+      "blake2b_256": "60ece34d546cfd9c5b906d1d534bb75557be9f2b179609d60bb9e97ec07e8ead",
+      "md5": "fcdfd7925b41f7211076df7932e28755",
+      "sha256": "1904bffb0e4d5e16c5eb50c518c89a368a44d56405f79b316c58e1206c102e87"
+    },
+    "downloads": -1,
+    "filename": "tyro-0.8.14-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "fcdfd7925b41f7211076df7932e28755",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 109833,
+    "upload_time": "2024-10-23T10:04:42",
+    "upload_time_iso_8601": "2024-10-23T10:04:42.534720Z",
+    "url": "https://files.pythonhosted.org/packages/60/ec/e34d546cfd9c5b906d1d534bb75557be9f2b179609d60bb9e97ec07e8ead/tyro-0.8.14-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "tyro",
+    "version": "0.8.14",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/60/ec/e34d546cfd9c5b906d1d534bb75557be9f2b179609d60bb9e97ec07e8ead/tyro-0.8.14-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "81b219f3c9c43eb0fbc52809bc93e0636070c3b482946d88ba768d75b8cf80fd"
+    },
+    "digests": {
+      "blake2b_256": "55e22537ebcff11c1ee1ff17d8d0b6f4db75873e3b0fb32c2d4a2ee31ecb310a",
+      "md5": "95db69ffa617b9a59ea724a6b32c5b99",
+      "sha256": "cf2569abd23dce8099b300f9b4fa8191e9582dda731fd533daf54c4551658708"
+    },
+    "downloads": -1,
+    "filename": "docstring_parser-0.17.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "95db69ffa617b9a59ea724a6b32c5b99",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 36896,
+    "upload_time": "2025-07-21T07:35:00",
+    "upload_time_iso_8601": "2025-07-21T07:35:00.684056Z",
+    "url": "https://files.pythonhosted.org/packages/55/e2/2537ebcff11c1ee1ff17d8d0b6f4db75873e3b0fb32c2d4a2ee31ecb310a/docstring_parser-0.17.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "docstring-parser",
+    "version": "0.17.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/55/e2/2537ebcff11c1ee1ff17d8d0b6f4db75873e3b0fb32c2d4a2ee31ecb310a/docstring_parser-0.17.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "32e303e788e24c12e498b09c40e691e7134d7892d082528e46a551e740750284"
+    },
+    "digests": {
+      "blake2b_256": "1ba9e3aee762739c1d7528da1c3e06d518503f8b6c439c35549b53735ba52ead",
+      "md5": "9d374d1cf315bfe0dad9eb480882f632",
+      "sha256": "b5f562281b6bfa1f5492470464730ef001646128b180769880468bd84b68b09e"
+    },
+    "downloads": -1,
+    "filename": "typeguard-4.4.4-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "9d374d1cf315bfe0dad9eb480882f632",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 34874,
+    "upload_time": "2025-06-18T09:56:05",
+    "upload_time_iso_8601": "2025-06-18T09:56:05.999526Z",
+    "url": "https://files.pythonhosted.org/packages/1b/a9/e3aee762739c1d7528da1c3e06d518503f8b6c439c35549b53735ba52ead/typeguard-4.4.4-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "typeguard",
+    "version": "4.4.4",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/1b/a9/e3aee762739c1d7528da1c3e06d518503f8b6c439c35549b53735ba52ead/typeguard-4.4.4-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "2b79e528ac3607a376a18607c750f3254a6829bdaa96ef6c2170536fc05b9684"
+    },
+    "digests": {
+      "blake2b_256": "74033271b7bb470fbab4adf5bd30b0d32143909d96f3608d815b447357f47f2b",
+      "md5": "d9874a0aed44dbb0657cfa615036bf55",
+      "sha256": "858a5805f6c137bb0cda4f282d27d08fd44ca487ab4a6a36d2a400263cd0b5c1"
+    },
+    "downloads": -1,
+    "filename": "shtab-1.7.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "d9874a0aed44dbb0657cfa615036bf55",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 14214,
+    "upload_time": "2025-04-12T20:28:01",
+    "upload_time_iso_8601": "2025-04-12T20:28:01.820560Z",
+    "url": "https://files.pythonhosted.org/packages/74/03/3271b7bb470fbab4adf5bd30b0d32143909d96f3608d815b447357f47f2b/shtab-1.7.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "shtab",
+    "version": "1.7.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/74/03/3271b7bb470fbab4adf5bd30b0d32143909d96f3608d815b447357f47f2b/shtab-1.7.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "222fe35ac48d4a6c59c49a59ca471bb9f7111bcf88f33897190bac074fd5c35f"
+    },
+    "digests": {
+      "blake2b_256": "257ab0178788f8dc6cafce37a212c99565fa1fe7872c70c6c9c1e1a372d9d88f",
+      "md5": "674956a9658c21afdf19464bb226822f",
+      "sha256": "76bc51fe2e57d2b1be1f96c524b890b816e334ab4c1e45888799bfaab0021edd"
+    },
+    "downloads": -1,
+    "filename": "rich-14.2.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "674956a9658c21afdf19464bb226822f",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8.0",
+    "size": 243393,
+    "upload_time": "2025-10-09T14:16:51",
+    "upload_time_iso_8601": "2025-10-09T14:16:51.245187Z",
+    "url": "https://files.pythonhosted.org/packages/25/7a/b0178788f8dc6cafce37a212c99565fa1fe7872c70c6c9c1e1a372d9d88f/rich-14.2.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "rich",
+    "version": "14.2.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/25/7a/b0178788f8dc6cafce37a212c99565fa1fe7872c70c6c9c1e1a372d9d88f/rich-14.2.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "42ef617587acd8a008b0ea1187b248f999bba9e2eba7f71c1f7e85be5955b8a9"
+    },
+    "digests": {
+      "blake2b_256": "0161d4b89fec821f72385526e1b9d9a3a0385dda4a72b206d28049e2c7cd39b8",
+      "md5": "eb9e8967c822a69e300f2de4b85ff13f",
+      "sha256": "8908cb2e02fb3b93b7eb0f2827125cb699869470432cc885f019b8fd0fccff77"
+    },
+    "downloads": -1,
+    "filename": "gitpython-3.1.45-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "eb9e8967c822a69e300f2de4b85ff13f",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 208168,
+    "upload_time": "2025-07-24T03:45:52",
+    "upload_time_iso_8601": "2025-07-24T03:45:52.517068Z",
+    "url": "https://files.pythonhosted.org/packages/01/61/d4b89fec821f72385526e1b9d9a3a0385dda4a72b206d28049e2c7cd39b8/gitpython-3.1.45-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "GitPython",
+    "version": "3.1.45",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/01/61/d4b89fec821f72385526e1b9d9a3a0385dda4a72b206d28049e2c7cd39b8/gitpython-3.1.45-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "9670d2dc866039d6b7c91f52cd81c7f224cd7467f7685c7c29e6c4691d1bf3d9"
+    },
+    "digests": {
+      "blake2b_256": "a0615c78b91c3143ed5c14207f463aecfc8f9dbb5092fb2869baf37c273b2705",
+      "md5": "662e9c84460d11983aba4b49c3354549",
+      "sha256": "67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf"
+    },
+    "downloads": -1,
+    "filename": "gitdb-4.0.12-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "662e9c84460d11983aba4b49c3354549",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 62794,
+    "upload_time": "2025-01-02T07:20:43",
+    "upload_time_iso_8601": "2025-01-02T07:20:43.624964Z",
+    "url": "https://files.pythonhosted.org/packages/a0/61/5c78b91c3143ed5c14207f463aecfc8f9dbb5092fb2869baf37c273b2705/gitdb-4.0.12-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "gitdb",
+    "version": "4.0.12",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/a0/61/5c78b91c3143ed5c14207f463aecfc8f9dbb5092fb2869baf37c273b2705/gitdb-4.0.12-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "dc152933fa0dddb9632c2e560c7f5bc5ea3926a5d5f80195438129c350b98766"
+    },
+    "digests": {
+      "blake2b_256": "04bed09147ad1ec7934636ad912901c5fd7667e1c858e19d355237db0d0cd5e4",
+      "md5": "1a8eaba35da37e91943659f5cb7f2787",
+      "sha256": "b30115f0def7d7531d22a0fb6502488d879e75b260a9db4d0819cfb25403af5e"
+    },
+    "downloads": -1,
+    "filename": "smmap-5.0.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "1a8eaba35da37e91943659f5cb7f2787",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 24303,
+    "upload_time": "2025-01-02T07:14:38",
+    "upload_time_iso_8601": "2025-01-02T07:14:38.724480Z",
+    "url": "https://files.pythonhosted.org/packages/04/be/d09147ad1ec7934636ad912901c5fd7667e1c858e19d355237db0d0cd5e4/smmap-5.0.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "smmap",
+    "version": "5.0.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/04/be/d09147ad1ec7934636ad912901c5fd7667e1c858e19d355237db0d0cd5e4/smmap-5.0.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "bb07fdce31f3c0ebb716a97cec663d2d7b1c3918a415ff5120299b354a5babe9"
+    },
+    "digests": {
+      "blake2b_256": "052cffc08c54c05cdce6fbed2aeebc46348dbe180c6d2c541c7af7ba0aa5f5f8",
+      "md5": "ce660ee47dbf26559261291eddff1f8c",
+      "sha256": "14de931035a41961f7c056361dc7f980762a143d05791ef5794a751a2caf05ae"
+    },
+    "downloads": -1,
+    "filename": "Farama_Notifications-0.0.4-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "ce660ee47dbf26559261291eddff1f8c",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": null,
+    "size": 2511,
+    "upload_time": "2023-02-27T18:28:39",
+    "upload_time_iso_8601": "2023-02-27T18:28:39.447990Z",
+    "url": "https://files.pythonhosted.org/packages/05/2c/ffc08c54c05cdce6fbed2aeebc46348dbe180c6d2c541c7af7ba0aa5f5f8/Farama_Notifications-0.0.4-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "farama-notifications",
+    "version": "0.0.4",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/05/2c/ffc08c54c05cdce6fbed2aeebc46348dbe180c6d2c541c7af7ba0aa5f5f8/Farama_Notifications-0.0.4-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "3d0263bfe9ee4f23b244bdcaff73acbe7a1957ebf82743b6ae42693adc48d721"
+    },
+    "digests": {
+      "blake2b_256": "8839799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6",
+      "md5": "3c4e26021f143360686037dc17ba6423",
+      "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a"
+    },
+    "downloads": -1,
+    "filename": "cloudpickle-3.1.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "3c4e26021f143360686037dc17ba6423",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 22228,
+    "upload_time": "2025-11-03T09:25:25",
+    "upload_time_iso_8601": "2025-11-03T09:25:25.534602Z",
+    "url": "https://files.pythonhosted.org/packages/88/39/799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6/cloudpickle-3.1.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "cloudpickle",
+    "version": "3.1.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/88/39/799be3f2f0f38cc727ee3b4f1445fe6d5e4133064ec2e4115069418a5bb6/cloudpickle-3.1.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "fe7d581363ed20b204701623da8f90dd8a3b9995e9a9290b616788d80356adbf"
+    },
+    "digests": {
+      "blake2b_256": "a6f8dae3421624fcc87a89d42e1898a798bc7ff72c61f38973a65d60df8f124c",
+      "md5": "c039346025f1d4587ac732408cc839d5",
+      "sha256": "cead1fa41fc54b1e61089fa57452e8834f798cb1dc7a09ba3524f1eb08e0317a"
+    },
+    "downloads": -1,
+    "filename": "safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "c039346025f1d4587ac732408cc839d5",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp38",
+    "requires_python": ">=3.7",
+    "size": 471642,
+    "upload_time": "2025-02-26T09:15:00",
+    "upload_time_iso_8601": "2025-02-26T09:15:00.544425Z",
+    "url": "https://files.pythonhosted.org/packages/a6/f8/dae3421624fcc87a89d42e1898a798bc7ff72c61f38973a65d60df8f124c/safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "safetensors",
+    "version": "0.5.3",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/a6/f8/dae3421624fcc87a89d42e1898a798bc7ff72c61f38973a65d60df8f124c/safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "997488da71a99af7983682408ede4e00313912db9b58590ebf50ce9f8bd74799"
+    },
+    "digests": {
+      "blake2b_256": "5a786bd33186c8863b36e084f294fc0a5e5eefe77af95f0663ef33809cc1c8aa",
+      "md5": "47bd8f1a390832f278105564a2a445dc",
+      "sha256": "0cef4feae82709eed352cd7e97ae062ef6ae9c7b5dbe3663f104cd2c0e8d94ba"
+    },
+    "downloads": -1,
+    "filename": "lxml-5.4.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "47bd8f1a390832f278105564a2a445dc",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.6",
+    "size": 4876520,
+    "upload_time": "2025-04-23T01:45:34",
+    "upload_time_iso_8601": "2025-04-23T01:45:34.191209Z",
+    "url": "https://files.pythonhosted.org/packages/5a/78/6bd33186c8863b36e084f294fc0a5e5eefe77af95f0663ef33809cc1c8aa/lxml-5.4.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "lxml",
+    "version": "5.4.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/5a/78/6bd33186c8863b36e084f294fc0a5e5eefe77af95f0663ef33809cc1c8aa/lxml-5.4.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "f7ea1d141e6c7aee2918f704bfb13c8b2c4d179d7fb8a9da3468cb021cf696da"
+    },
+    "digests": {
+      "blake2b_256": "75e42c27590dfc9992f73aabbeb9241ae20220bd9452df27483b6e56d3975cc5",
+      "md5": "b338b38420725dc51b1affedeb657ff6",
+      "sha256": "3ad2a3decf9aaba3d29c8f537ac4b243e36bef957511b4766cb0057d32b0be85"
+    },
+    "downloads": -1,
+    "filename": "PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "b338b38420725dc51b1affedeb657ff6",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.8",
+    "size": 762952,
+    "upload_time": "2024-08-06T20:32:14",
+    "upload_time_iso_8601": "2024-08-06T20:32:14.124356Z",
+    "url": "https://files.pythonhosted.org/packages/75/e4/2c27590dfc9992f73aabbeb9241ae20220bd9452df27483b6e56d3975cc5/PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "PyYAML",
+    "version": "6.0.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/75/e4/2c27590dfc9992f73aabbeb9241ae20220bd9452df27483b6e56d3975cc5/PyYAML-6.0.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1"
+    },
+    "digests": {
+      "blake2b_256": "076caa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4",
+      "md5": "f0f8408ec7056772fe2872cc31b55640",
+      "sha256": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61"
+    },
+    "downloads": -1,
+    "filename": "defusedxml-0.7.1-py2.py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "f0f8408ec7056772fe2872cc31b55640",
+    "packagetype": "bdist_wheel",
+    "python_version": "py2.py3",
+    "requires_python": ">=2.7, !=3.0.*, !=3.1.*, !=3.2.*, !=3.3.*, !=3.4.*",
+    "size": 25604,
+    "upload_time": "2021-03-08T10:59:24",
+    "upload_time_iso_8601": "2021-03-08T10:59:24.450195Z",
+    "url": "https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "defusedxml",
+    "version": "0.7.1",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "0d1ed805f21ed49b12ffe903dc0141b79c191bf979ed858a81fde94ab2960e28"
+    },
+    "digests": {
+      "blake2b_256": "44f45f3f22e762ad1965f01122b42dae5bf0e009286e2dba601ce1d0dba72424",
+      "md5": "3f5a8a71d3b4a916fc32b7cce6b7fb9e",
+      "sha256": "3749498bfa91e8cde2ddc2c1db92c79981f40e66434c20133b39e5928ac9bcc5"
+    },
+    "downloads": -1,
+    "filename": "huggingface_hub-0.33.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "3f5a8a71d3b4a916fc32b7cce6b7fb9e",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8.0",
+    "size": 515373,
+    "upload_time": "2025-07-02T06:26:03",
+    "upload_time_iso_8601": "2025-07-02T06:26:03.072000Z",
+    "url": "https://files.pythonhosted.org/packages/44/f4/5f3f22e762ad1965f01122b42dae5bf0e009286e2dba601ce1d0dba72424/huggingface_hub-0.33.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "huggingface-hub",
+    "version": "0.33.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/44/f4/5f3f22e762ad1965f01122b42dae5bf0e009286e2dba601ce1d0dba72424/huggingface_hub-0.33.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "b853727d47b4c1ede81d61be48f5020430166241c24f5241550691660e3f0f94"
+    },
+    "digests": {
+      "blake2b_256": "150786397573efefff941e100367bbda0b21496ffcdb34db7ab51912994c32a2",
+      "md5": "9c1fb66cb41a6b681b1e694b5da99e4f",
+      "sha256": "6b6bceb6361c80c1cc42b5a7b4e3efd90e64630bcf11224dcac50ef30a47e435"
+    },
+    "downloads": -1,
+    "filename": "hf_xet-1.1.10-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "9c1fb66cb41a6b681b1e694b5da99e4f",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp37",
+    "requires_python": ">=3.8",
+    "size": 3186960,
+    "upload_time": "2025-09-12T20:10:19",
+    "upload_time_iso_8601": "2025-09-12T20:10:19.336059Z",
+    "url": "https://files.pythonhosted.org/packages/15/07/86397573efefff941e100367bbda0b21496ffcdb34db7ab51912994c32a2/hf_xet-1.1.10-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "hf-xet",
+    "version": "1.1.10",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/15/07/86397573efefff941e100367bbda0b21496ffcdb34db7ab51912994c32a2/hf_xet-1.1.10-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "bd8fa37e4e4c26c6d61b2da399b81dc1f3ca1b81b41476eca6ff9abff8796c41"
+    },
+    "digests": {
+      "blake2b_256": "d8a8ec37169be4e2b7063b9076ed3fe0661e87335fbca665eed3f48c415cb234",
+      "md5": "5029752010557274faa28f87a0b1f8c7",
+      "sha256": "58907de35a845abd13dcb227f18298f3b5dd94a72d04c9e594e77711e95c0b51"
+    },
+    "downloads": -1,
+    "filename": "nvidia_ml_py-12.570.86-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "5029752010557274faa28f87a0b1f8c7",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": null,
+    "size": 44442,
+    "upload_time": "2025-01-24T21:50:37",
+    "upload_time_iso_8601": "2025-01-24T21:50:37.701045Z",
+    "url": "https://files.pythonhosted.org/packages/d8/a8/ec37169be4e2b7063b9076ed3fe0661e87335fbca665eed3f48c415cb234/nvidia_ml_py-12.570.86-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "nvidia-ml-py",
+    "version": "12.570.86",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/d8/a8/ec37169be4e2b7063b9076ed3fe0661e87335fbca665eed3f48c415cb234/nvidia_ml_py-12.570.86-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "f2802aade2612091b45951f265af29174f90c3236f68cc8ccdeb646941e62969"
+    },
+    "digests": {
+      "blake2b_256": "40444a5f08c96eb108af5cb50b41f76142f0afa346dfa99d5296fe7202a11854",
+      "md5": "b1ddaf6d315cebf520844bbc6ae7f3f5",
+      "sha256": "024ca478df22e9340661486f85298cff5f6dcdba14f3813e8830015b9ed1948f"
+    },
+    "downloads": -1,
+    "filename": "tabulate-0.9.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "b1ddaf6d315cebf520844bbc6ae7f3f5",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 35252,
+    "upload_time": "2022-10-06T17:21:44",
+    "upload_time_iso_8601": "2022-10-06T17:21:44.262497Z",
+    "url": "https://files.pythonhosted.org/packages/40/44/4a5f08c96eb108af5cb50b41f76142f0afa346dfa99d5296fe7202a11854/tabulate-0.9.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "tabulate",
+    "version": "0.9.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/40/44/4a5f08c96eb108af5cb50b41f76142f0afa346dfa99d5296fe7202a11854/tabulate-0.9.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "ca0953ffb4bf3ecad241a55381929061fa26694943fa957be1fffd2ddd118e86"
+    },
+    "digests": {
+      "blake2b_256": "a4ed1f1afb2e9e7f38a545d628f864d562a5ae64fe6f7a10e28ffb9b185b4e89",
+      "md5": "81e5564d3a71f9c382f2ab8600c4f2ac",
+      "sha256": "789cfdc3ed28c78b67a06acb8126751ced69a3d5f79c095a98298cd8a760ccec"
+    },
+    "downloads": -1,
+    "filename": "importlib_resources-6.5.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "81e5564d3a71f9c382f2ab8600c4f2ac",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 37461,
+    "upload_time": "2025-01-03T18:51:54",
+    "upload_time_iso_8601": "2025-01-03T18:51:54.306634Z",
+    "url": "https://files.pythonhosted.org/packages/a4/ed/1f1afb2e9e7f38a545d628f864d562a5ae64fe6f7a10e28ffb9b185b4e89/importlib_resources-6.5.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "importlib-resources",
+    "version": "6.5.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/a4/ed/1f1afb2e9e7f38a545d628f864d562a5ae64fe6f7a10e28ffb9b185b4e89/importlib_resources-6.5.2-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "2493839e0751761f27d39aa6d5c5dfd1df839c45da8f328aba4ae4102868b825"
+    },
+    "digests": {
+      "blake2b_256": "df80fc9d01d5ed37ba4c42ca2b55b4339ae6e200b456be3a1aaddf4a9fa99b8c",
+      "md5": "a1d550024d901e4adec89453c657b4aa",
+      "sha256": "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273"
+    },
+    "downloads": -1,
+    "filename": "pyperclip-1.11.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "a1d550024d901e4adec89453c657b4aa",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": null,
+    "size": 11063,
+    "upload_time": "2025-09-26T14:40:36",
+    "upload_time_iso_8601": "2025-09-26T14:40:36.069557Z",
+    "url": "https://files.pythonhosted.org/packages/df/80/fc9d01d5ed37ba4c42ca2b55b4339ae6e200b456be3a1aaddf4a9fa99b8c/pyperclip-1.11.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "pyperclip",
+    "version": "1.11.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/df/80/fc9d01d5ed37ba4c42ca2b55b4339ae6e200b456be3a1aaddf4a9fa99b8c/pyperclip-1.11.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "658ee8454c1e2e76fb8c2127116f61156b3b22941b3559c00389dca70038581a"
+    },
+    "digests": {
+      "blake2b_256": "f99b335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54",
+      "md5": "83d50f7980b330c48f3bfe86372adcca",
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6"
+    },
+    "downloads": -1,
+    "filename": "requests-2.32.3-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "83d50f7980b330c48f3bfe86372adcca",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 64928,
+    "upload_time": "2024-05-29T15:37:47",
+    "upload_time_iso_8601": "2024-05-29T15:37:47.027275Z",
+    "url": "https://files.pythonhosted.org/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "requests",
+    "version": "2.32.3",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/f9/9b/335f9764261e915ed497fcdeb11df5dfd6f7bf257d4a6a2a686d80da4d54/requests-2.32.3-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "99a6244c866dd1afa59040be84c6566c206670667225c60e791938fe7b93acd7"
+    },
+    "digests": {
+      "blake2b_256": "a7c2fe1e52489ae3122415c51f387e221dd0773709bad6c6cdaa599e8a2c5185",
+      "md5": "ad350c7f4abae4203b487780de9ad034",
+      "sha256": "e6b01673c0fa6a13e374b50871808eb3bf7046c4b125b216f6bf1cc604cff0dc"
+    },
+    "downloads": -1,
+    "filename": "urllib3-2.5.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "ad350c7f4abae4203b487780de9ad034",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.9",
+    "size": 129795,
+    "upload_time": "2025-06-18T14:07:40",
+    "upload_time_iso_8601": "2025-06-18T14:07:40.390656Z",
+    "url": "https://files.pythonhosted.org/packages/a7/c2/fe1e52489ae3122415c51f387e221dd0773709bad6c6cdaa599e8a2c5185/urllib3-2.5.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "urllib3",
+    "version": "2.5.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/a7/c2/fe1e52489ae3122415c51f387e221dd0773709bad6c6cdaa599e8a2c5185/urllib3-2.5.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "cf8b06ddfa2c6cfde7be2b9bfd352949bef5cf46cf9aca775dae9921ab4651ee"
+    },
+    "digests": {
+      "blake2b_256": "e5481549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32",
+      "md5": "f9b6740cffcf397b47bc7fb7782b1354",
+      "sha256": "f6c12493cfb1b06ba2ff328595af9350c65d6644968e5d3a2ffd78699af217a5"
+    },
+    "downloads": -1,
+    "filename": "certifi-2025.8.3-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "f9b6740cffcf397b47bc7fb7782b1354",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 161216,
+    "upload_time": "2025-08-03T03:07:45",
+    "upload_time_iso_8601": "2025-08-03T03:07:45.777225Z",
+    "url": "https://files.pythonhosted.org/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "certifi",
+    "version": "2025.8.3",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "5114796720df4353c2106864628a23a9f8b645ad2d6aedbefa58701b85d27e32"
+    },
+    "digests": {
+      "blake2b_256": "76c6c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3",
+      "md5": "ce22685f1b296fb33e5fda362870685d",
+      "sha256": "946d195a0d259cbba61165e88e65941f16e9b36ea6ddb97f00452bae8b1287d3"
+    },
+    "downloads": -1,
+    "filename": "idna-3.10-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "ce22685f1b296fb33e5fda362870685d",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.6",
+    "size": 70442,
+    "upload_time": "2024-09-15T18:07:37",
+    "upload_time_iso_8601": "2024-09-15T18:07:37.964349Z",
+    "url": "https://files.pythonhosted.org/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "idna",
+    "version": "3.10",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/76/c6/c88e154df9c4e1a2a66ccf0005a88dfb2650c1dffb6f5ce603dfbd452ce3/idna-3.10-py3-none-any.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "9c134eb243d4b5ca87b5a48f3da25a7e35eb96270f70f2202c5ce92504e0bda0"
+    },
+    "digests": {
+      "blake2b_256": "87dfb7737ff046c974b183ea9aa111b74185ac8c3a326c6262d413bd5a1b8c69",
+      "md5": "9b55e9388be836e474e9aa05111cfb37",
+      "sha256": "0e78314bdc32fa80696f72fa16dc61168fda4d6a0c014e0380f9d02f0e5d8a07"
+    },
+    "downloads": -1,
+    "filename": "charset_normalizer-3.4.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "has_sig": false,
+    "md5_digest": "9b55e9388be836e474e9aa05111cfb37",
+    "packagetype": "bdist_wheel",
+    "python_version": "cp311",
+    "requires_python": ">=3.7",
+    "size": 150295,
+    "upload_time": "2025-08-09T07:55:59",
+    "upload_time_iso_8601": "2025-08-09T07:55:59.147144Z",
+    "url": "https://files.pythonhosted.org/packages/87/df/b7737ff046c974b183ea9aa111b74185ac8c3a326c6262d413bd5a1b8c69/charset_normalizer-3.4.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "charset-normalizer",
+    "version": "3.4.3",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/87/df/b7737ff046c974b183ea9aa111b74185ac8c3a326c6262d413bd5a1b8c69/charset_normalizer-3.4.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+  },
+  {
+    "comment_text": null,
+    "core-metadata": {
+      "sha256": "d3e90c1382903520863f37d210581073c32151de5c986f8b3b4d3b045937fdfc"
+    },
+    "digests": {
+      "blake2b_256": "42d71ec15b46af6af88f19b8e5ffea08fa375d433c998b8a7639e76935c14f1f",
+      "md5": "261d52f83b11ca9280c84c7692de7c9d",
+      "sha256": "355216845c60bd96232cd8d8c40e8f9765cc86f46880e43a8fd22dc1a1a8cab1"
+    },
+    "downloads": -1,
+    "filename": "markdown_it_py-3.0.0-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "261d52f83b11ca9280c84c7692de7c9d",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.8",
+    "size": 87528,
+    "upload_time": "2023-06-03T06:41:11",
+    "upload_time_iso_8601": "2023-06-03T06:41:11.019475Z",
+    "url": "https://files.pythonhosted.org/packages/42/d7/1ec15b46af6af88f19b8e5ffea08fa375d433c998b8a7639e76935c14f1f/markdown_it_py-3.0.0-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "markdown-it-py",
+    "version": "3.0.0",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/42/d7/1ec15b46af6af88f19b8e5ffea08fa375d433c998b8a7639e76935c14f1f/markdown_it_py-3.0.0-py3-none-any.whl"
+  },
+  {
+    "comment_text": "",
+    "core-metadata": {
+      "sha256": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+    },
+    "digests": {
+      "blake2b_256": "b33889ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4",
+      "md5": "7db14dc5d739bfca141f035953620659",
+      "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+    },
+    "downloads": -1,
+    "filename": "mdurl-0.1.2-py3-none-any.whl",
+    "has_sig": false,
+    "md5_digest": "7db14dc5d739bfca141f035953620659",
+    "packagetype": "bdist_wheel",
+    "python_version": "py3",
+    "requires_python": ">=3.7",
+    "size": 9979,
+    "upload_time": "2022-08-14T12:40:09",
+    "upload_time_iso_8601": "2022-08-14T12:40:09.779676Z",
+    "url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+    "yanked": false,
+    "yanked_reason": null,
+    "package": "mdurl",
+    "version": "0.1.2",
+    "mirror_url": "https://pypi.tuna.tsinghua.edu.cn/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl"
+  }
+]
